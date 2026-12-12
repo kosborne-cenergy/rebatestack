@@ -6,7 +6,7 @@ import changesJson from "../data/changes.json";
 import type { Budget } from "./budget";
 import { withBudget } from "./budget";
 import type { ChangeItem, Goal, RunInput } from "./types";
-import { domainsFor, placeFor, sourceById } from "./registry";
+import { domainsFor, isDocument, isLocaleCopy, placeFor, sourceById } from "./registry";
 import { hostOf, search, type SearchHit } from "./tavily";
 
 type StoredChange = ChangeItem & { only_zip3?: string[]; only_property_type?: RunInput["property_type"][] };
@@ -121,6 +121,10 @@ export function watchDomains(sources: string[]): string[] {
   return [...new Set([...ALWAYS_WATCH, ...local])];
 }
 
+/** Trace rail shows web pages only: translated copies (/es/, /zh-hant/...) and PDFs / Office files are left out
+ *  of the trace. They are still classified, so a real announcement in a PDF can still reach "New for you". */
+export const showInTrace = (url: string): boolean => !isLocaleCopy(url) && !isDocument(url);
+
 /** What the live news search did, for the trace rail (PRD must-have: the trace streams the restricted /search). */
 export interface NewsTrace {
   /** Called once per page the search returned (ok=true), in result order. */
@@ -156,7 +160,7 @@ export async function liveChanges(
   const res = r.value;
   if (!res.ok) return fail(`news search failed: ${res.error}`);
   const hits = res.results.map((h) => h.url);
-  for (const u of hits) trace?.onUrl?.(u, true);
+  for (const u of hits.filter(showInTrace)) trace?.onUrl?.(u, true);
   const items = res.results.map((h) => classifyHit(h, input, sources)).filter((x): x is ChangeItem => x !== null);
   return { items, hits, domains };
 }
