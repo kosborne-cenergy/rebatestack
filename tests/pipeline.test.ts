@@ -22,12 +22,12 @@ async function run(over: Partial<RunInput>, deps: PipelineDeps = defaultDeps) {
 
 const ids = (xs: { program: { program_id: string } }[]) => xs.map((x) => x.program.program_id).sort();
 
-test("Anaheim 92805 owner/single-family: $1,600 = APU + GO ZERO; HEEHRA and §25C excluded", async () => {
+test("Anaheim 92805 owner/single-family: $2,100 = APU + GO ZERO HVAC + GO ZERO water heater; HEEHRA and §25C excluded", async () => {
   const { report } = await run({});
-  assert.equal(report.total, 1600);
-  assert.deepEqual(ids(report.stack), ["apu-heat-pump", "aqmd-go-zero-sf"]);
+  assert.equal(report.total, 2100);
+  assert.deepEqual(ids(report.stack), ["apu-heat-pump", "aqmd-go-zero-sf", "aqmd-go-zero-single-family-water-heater"]);
   assert.deepEqual(ids(report.excluded), ["heehra-sf", "irs-25c"]);
-  assert.equal(report.by_level.utility_air.total, 1600);
+  assert.equal(report.by_level.utility_air.total, 2100);
   assert.equal(report.needs_address_check, false);
   assert.ok(report.jurisdiction.some((j) => j.name === "Anaheim Public Utilities"));
   assert.ok(report.sources_checked.includes("anaheim-pu"));
@@ -35,10 +35,10 @@ test("Anaheim 92805 owner/single-family: $1,600 = APU + GO ZERO; HEEHRA and §25
   assert.ok(report.read_at && report.registry_refreshed_at);
 });
 
-test("Irvine 92618: $1,000 GO ZERO only; TECH/SCE trap excluded", async () => {
+test("Irvine 92618: $1,500 GO ZERO HVAC + water heater; TECH/SCE trap excluded", async () => {
   const { report } = await run({ zip: "92618" });
-  assert.equal(report.total, 1000);
-  assert.deepEqual(ids(report.stack), ["aqmd-go-zero-sf"]);
+  assert.equal(report.total, 1500);
+  assert.deepEqual(ids(report.stack), ["aqmd-go-zero-sf", "aqmd-go-zero-single-family-water-heater"]);
   const trap = report.excluded.find((e) => e.program.program_id === "tech-sce-hvac");
   assert.ok(trap, "tech-sce-hvac should be excluded");
   assert.equal(trap.reason, "closed");
@@ -89,8 +89,8 @@ test("deps are injectable: a recheck that changes a program flows into the final
   };
   const { report, events } = await run({}, deps);
   const first = events.find((e) => e.type === "report" && !e.final) as { report: Report };
-  assert.equal(first.report.total, 1600);
-  assert.equal(report.total, 1000);
-  assert.equal(events.filter((e) => e.type === "url").length, 2);
+  assert.equal(first.report.total, 2100);
+  assert.equal(report.total, 1500);
+  assert.equal(events.filter((e) => e.type === "url").length, 3);
   assert.ok(report.excluded.some((e) => e.program.program_id === "apu-heat-pump" && e.reason === "waitlisted"));
 });

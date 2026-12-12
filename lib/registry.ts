@@ -32,7 +32,33 @@ export interface Source {
   role?: string;
 }
 
-export const SOURCES: Source[] = (registryJson as unknown as { sources: Source[] }).sources;
+/** Extra sources proposed by data lanes (data/sources.<lane>.json): water agencies, seismic, wildfire, financing...
+ *  Read at load; a file that fails to parse, or an id already in ca-sources.json, is skipped (the curated registry wins). */
+function extraSources(base: Source[]): Source[] {
+  const dir = path.join(process.cwd(), "data");
+  const seen = new Set(base.map((s) => s.id));
+  const out: Source[] = [];
+  let files: string[] = [];
+  try {
+    files = fs.readdirSync(dir).filter((f) => /^sources\.[\w-]+\.json$/.test(f)).sort();
+  } catch {
+    return out;
+  }
+  for (const f of files) {
+    try {
+      const raw = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+      const list: Source[] = Array.isArray(raw) ? raw : (raw?.sources ?? []);
+      for (const s of list) if (s && typeof s.id === "string" && s.covers && !seen.has(s.id)) { seen.add(s.id); out.push(s); }
+    } catch {
+      /* skip unreadable file */
+    }
+  }
+  return out;
+}
+
+const CURATED: Source[] = (registryJson as unknown as { sources: Source[] }).sources;
+export const EXTRA_SOURCES: Source[] = extraSources(CURATED);
+export const SOURCES: Source[] = [...CURATED, ...EXTRA_SOURCES];
 const BY_ID = new Map(SOURCES.map((s) => [s.id, s]));
 export const sourceById = (id: string): Source | undefined => BY_ID.get(id);
 
@@ -141,17 +167,25 @@ export function sourcesFor(place: Place, input?: Pick<RunInput, "goal" | "applic
   const covers = (s: Source) =>
     (place.county !== undefined && s.covers.counties?.includes(place.county)) || (place.city !== undefined && s.covers.cities?.includes(place.city));
 
-  for (const s of SOURCES) if (s.layer === "county" && covers(s)) add(s.id);
-  for (const s of SOURCES) if (s.layer === "city" && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "county" && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "city" && covers(s)) add(s.id);
   // Utilities only when resolved to one; a tie reads neither, so no one gets another utility's rebate.
   if (place.electric.length === 1) add(place.electric[0]);
   if (place.gas.length === 1) add(place.gas[0]);
   // Regional energy network: SoCalREN for SCE customers.
   if (place.electric.length === 1 && place.electric[0] === "sce") add("socalren");
   // Community choice aggregators (CleanPowerSF, SD Community Power): generation + their own rebates, by member city.
-  for (const s of SOURCES) if (s.layer === "cca" && covers(s)) add(s.id);
-  for (const s of SOURCES) if (s.layer === "program_administrator" && s.covers.counties && covers(s)) add(s.id);
-  for (const s of SOURCES) if (s.layer === "air_district" && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "cca" && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "program_administrator" && s.covers.counties && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "air_district" && covers(s)) add(s.id);
+  // Lane-proposed sources (water agencies, seismic, wildfire, financing): any layer, by statewide flag or county/city cover,
+  // and only for the goals they serve (default: home upgrades), so a water agency never joins a heat-pump search.
+  for (const s of EXTRA_SOURCES) {
+    const goals: Goal[] = s.goals?.length ? s.goals : ["smb_efficiency"];
+    if (input?.goal && !goals.includes(input.goal)) continue;
+    if (!input?.goal) continue;
+    if (s.covers.statewide || s.covers.counties?.includes("*") || covers(s)) add(s.id);
+  }
   return out;
 }
 

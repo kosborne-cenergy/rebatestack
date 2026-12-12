@@ -21,6 +21,7 @@ import {
 import { Discovered } from "./Discovered";
 
 const TRAP_TAG: Record<TrapLabel, string> = {
+  "No cost / financing": "check",
   "Closed / ended": "closed",
   Conflict: "closed",
   "Not eligible": "check",
@@ -97,6 +98,11 @@ function MoneyCard({ c, tracked, onTrack }: { c: ProgramCard; tracked: boolean; 
         <span className="tag open">✓ Open</span>
         <span className="tag">{c.levelLabel}</span>
         {c.recheck && <span className={`tag ${c.recheck.startsWith("Changed") ? "check" : "open"}`}>{c.recheck}</span>}
+        {c.foundLive && (
+          <span className="tag info" title="Read live from the official page in this run (Tavily + Claude); the amount quote was checked against the page">
+            Found live this run
+          </span>
+        )}
       </div>
       <div className="amt">+ {money(c.value)}</div>
       <div className="math">{c.amountText}</div>
@@ -210,7 +216,7 @@ export function Traps({ report }: { report: Report }) {
           g.items.map((t) => (
             <article className="card" key={`${g.label}-${t.id}`}>
               <div className="tags">
-                <span className={`tag ${TRAP_TAG[t.reasonLabel]}`}>✕ {t.reasonLabel}</span>
+                <span className={`tag ${TRAP_TAG[t.reasonLabel]}`}>{t.reasonLabel === "No cost / financing" ? "✓" : "✕"} {t.reasonLabel}</span>
               </div>
               <h3>{t.title}</h3>
               <p>{t.detail}</p>

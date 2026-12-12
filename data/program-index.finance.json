@@ -1,0 +1,390 @@
+{
+  "built_at": "2026-12-12T22:00:00.000Z",
+  "sources": 5,
+  "programs": [
+    {
+      "amount": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T22:00:00.000Z",
+      "program_id": "tax-ca-solar-new-construction-exclusion",
+      "name": "Tax — California solar property-tax new construction exclusion (Rev. & Tax. Code §73)",
+      "agency": "California State Board of Equalization (applied by your county assessor)",
+      "level": "state",
+      "goal": "solar_battery",
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": "2026-12-12",
+      "deadline": "2026-12-31",
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "building permit (owner adding solar: no claim form)",
+          "BOE-64-SES (initial purchaser of a new building only)"
+        ],
+        "window": "Owner adding solar: no filing, the assessor applies it from the building permit. Initial purchaser of a new home with solar: file BOE-64-SES with the county assessor."
+      },
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "When an active solar energy system is installed, it is not assessed, meaning that the existing assessment will not increase.",
+          "url": "https://www.boe.ca.gov/proptaxes/active-solar-energy-system",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The statute is now scheduled to sunset on January 1, 2027.",
+          "url": "https://www.boe.ca.gov/proptaxes/active-solar-energy-system",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "the new construction exclusion applies to any active solar energy system new construction in process or completed before January 1, 2027",
+          "url": "https://www.boe.ca.gov/proptaxes/pdf/lta24031.pdf",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "Senate Bill 710 amends sections 73(i)(1) and (i)(2) to make a technical change to the new construction exclusion, which will become inoperative, rather than repealed, on January 1, 2027.",
+          "url": "https://www.boe.ca.gov/proptaxes/pdf/lta26034.pdf",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "After the exclusion becomes inoperative, any solar energy system previously excluded as new construction will remain excluded from property tax until the property changes ownership.",
+          "url": "https://www.boe.ca.gov/proptaxes/pdf/lta26034.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "No. The system is excluded whether it is leased or owned.",
+          "url": "https://www.boe.ca.gov/proptaxes/active-solar-energy-system/frequently-asked-questions.htm",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "An active solar energy system does not include: - solar swimming pool heaters - hot tub heaters",
+          "url": "https://www.boe.ca.gov/proptaxes/active-solar-energy-system",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "There is no form or filing required to receive the exclusion.",
+          "url": "https://www.boe.ca.gov/proptaxes/active-solar-energy-system/frequently-asked-questions.htm",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "the initial purchaser of a building with an active solar energy system may qualify for a reduction in the assessed value of the property",
+          "url": "https://www.sdarcc.gov/content/arcc/home/divisions/assessor/property-tax-savings/other-re-tax-savings.html",
+          "verified": true
+        }
+      ],
+      "notes": "Tax benefit, not a rebate: adding a qualifying solar system does not raise your property-tax assessment, so there is no dollar amount to count. Available only for systems completed before January 1, 2027: BOE's Sept 1, 2026 letter to assessors (LTA 2026/034) says the exclusion becomes inoperative on that date, and systems already excluded stay excluded until the property changes ownership. Solar pool and hot-tub heaters do not qualify. Leased or owned systems both qualify. The page sets no housing-type limit; listed here for residential owners.",
+      "source_id": "ca-boe"
+    },
+    {
+      "amount": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T22:00:00.000Z",
+      "program_id": "fin-gogreen-home",
+      "name": "Financing — GoGreen Home energy loans (CAEATFA)",
+      "agency": "CAEATFA (State Treasurer's Office) — GoGreen Home",
+      "level": "state",
+      "goal": "smb_efficiency",
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "application": {
+        "who_submits": "unknown",
+        "documents": [],
+        "portal_url": "https://www.gogreenfinancing.com/energy-efficiency-home-loans-california/finance-options"
+      },
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "GoGreen Home offers a credit enhancement to mitigate the risk of default, which enables participating lenders to offer lower rates, longer payback terms and higher loan amounts, and to approve a broader base of borrowers for energy upgrade loans.",
+          "url": "https://www.treasurer.ca.gov/caeatfa/gogreen/home",
+          "verified": true
+        },
+        {
+          "field": "terms",
+          "quote": "Get the energy upgrades you want, add solar + battery storage, and use up to 30% of the financing for other improvements.",
+          "url": "https://www.gogreenfinancing.com/energy-efficiency-home-loans-california",
+          "verified": true
+        },
+        {
+          "field": "terms",
+          "quote": "0% APR for loan terms up to 10 years",
+          "url": "https://www.gogreenfinancing.com/heat-pump-promotion/",
+          "verified": true
+        },
+        {
+          "field": "terms",
+          "quote": "Designed for qualifying households in designated Priority Populations communities",
+          "url": "https://www.gogreenfinancing.com/heat-pump-promotion/",
+          "verified": true
+        },
+        {
+          "field": "eligible_measures",
+          "quote": "All improvements financed through GoGreen Home lenders must include eligible energy-efficiency measures (EEEMS) for at least 70% of the total construction scope of work.",
+          "url": "https://www.sdge.com/residential/savings-center/rebates/financing-options",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Property is a single-family home, townhome, condo, duplex, triplex, fourplex, manufactured home or mobile home with a site-built foundation.",
+          "url": "https://www.gogreenfinancing.com/energy-efficiency-home-loans-california",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Property must receive electric and/or natural gas from PG&E, SDG&E, SCE, SoCalGas, or City of Palo Alto Utilities.",
+          "url": "https://www.gogreenfinancing.com/energy-efficiency-home-loans-california",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Both property owners and tenants (with written permission from the owner) may qualify.",
+          "url": "https://www.gogreenfinancing.com/energy-efficiency-home-loans-california",
+          "verified": true
+        }
+      ],
+      "notes": "Financing, not a rebate: a loan you repay, so it never adds dollars to your total. Participating credit unions set the rate; their posted APRs vary by lender and term, with non-solar upgrades up to 15 years and bundled solar + battery up to 20 years. At least 70% of the work must be eligible energy measures; up to 30% may be other improvements. A 0% heat-pump offer (0% APR up to 10 years, $30,000 project maximum) is limited to qualifying households in Priority Populations communities. Housing: single-family, townhome, condo, 2-4 unit buildings and manufactured homes on a foundation (multifamily here means 2-4 units only).",
+      "source_id": "caeatfa-gogreen"
+    },
+    {
+      "amount": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T22:00:00.000Z",
+      "program_id": "fin-pace-residential",
+      "name": "Financing — Residential PACE (repaid on your property-tax bill)",
+      "agency": "PACE program administrators licensed by the CA Department of Financial Protection and Innovation",
+      "level": "regulator",
+      "goal": "smb_efficiency",
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "Homeowners should know the money borrowed and associated costs are added to your property taxes for the term of the PACE contract.",
+          "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know",
+          "verified": true
+        },
+        {
+          "field": "terms",
+          "quote": "This financing amount is then repaid over 5 to 20 years (up to 25 years for qualifying solar projects), with an assessment or special tax added to the property tax bill.",
+          "url": "https://development.saccounty.gov/content/cd/us/en/sacramento-county-financing-options-for-clean-energy-improvement.html",
+          "verified": true
+        },
+        {
+          "field": "consumer_protection",
+          "quote": "PACE program administrators must determine the property owner’s reasonable ability to pay when approving financing",
+          "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know",
+          "verified": true
+        },
+        {
+          "field": "consumer_protection",
+          "quote": "The “Key Terms” oral confirmation is required before the property owner signs the financing contract.",
+          "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know",
+          "verified": true
+        },
+        {
+          "field": "consumer_protection",
+          "quote": "amount financed is no more than 15 percent of the value of the property up to the first $700,000 and is less than 10 percent of the remaining value of the property above $700,000",
+          "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know",
+          "verified": true
+        },
+        {
+          "field": "consumer_protection",
+          "quote": "PACE contracts are signed financing agreements that are difficult to void.",
+          "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know",
+          "verified": true
+        },
+        {
+          "field": "consumer_protection",
+          "quote": "Before signing a contract, be sure to check the license of both the contractor and the lender.",
+          "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know",
+          "verified": true
+        },
+        {
+          "field": "availability",
+          "quote": "the County of San Diego currently participates in five different programs that allow for the financing of energy efficient projects, water efficiency projects and renewable energy upgrades that can be repaid through annual property tax bills.",
+          "url": "https://www.sandiegocounty.gov/content/sdc/pace.html",
+          "verified": true
+        }
+      ],
+      "notes": "Financing, not a rebate: PACE is a loan repaid as an assessment on your property-tax bill, so it never adds dollars to your total. California consumer protections (DFPI): the administrator must confirm the key terms with you orally before you sign and must determine your reasonable ability to pay; the amount financed is capped at 15% of the property value up to the first $700,000 and under 10% of the value above that; contracts are difficult to void, and DFPI says to check the license of both the contractor and the lender. Which PACE programs operate depends on your city or county (San Diego and Sacramento County pages list their providers). Repayment terms vary by program (Sacramento County: 5 to 20 years, up to 25 for qualifying solar).",
+      "source_id": "ca-dfpi"
+    },
+    {
+      "amount": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T22:00:00.000Z",
+      "program_id": "fin-socalgas-on-bill-multifamily",
+      "name": "Financing — SoCalGas Zero-Percent On-Bill Financing (multifamily owners, common areas)",
+      "agency": "SoCalGas",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "On-Bill Financing offers interest free financing for the purchase and installation of equipment covered by SoCalGas’ energy efficiency programs.",
+          "url": "https://www.socalgas.com/sites/default/files/2025-03/SCG-OBF-Flyer.pdf",
+          "verified": true
+        },
+        {
+          "field": "terms",
+          "quote": "Zero-percent unsecured loans • No origination fee • No prepayment penalty • Loan repayment conveniently added to your SoCalGas bill",
+          "url": "https://www.socalgas.com/sites/default/files/2025-03/SCG-OBF-Flyer.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Available for SoCalGas non-residential customers (including taxpayer-funded institutional customers) and owners of multifamily units who do not reside on the premise.",
+          "url": "https://www.socalgas.com/sites/default/files/2025-03/SCG-OBF-Flyer.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Multi-Family • Common area measures only",
+          "url": "https://www.socalgas.com/sites/default/files/2025-03/SCG-OBF-Flyer.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Customers must have an active account with SoCalGas for a minimum of two years with the same business.",
+          "url": "https://www.socalgas.com/sites/default/files/2025-03/SCG-OBF-Flyer.pdf",
+          "verified": true
+        }
+      ],
+      "notes": "Financing, not a rebate: a 0% loan repaid on your SoCalGas bill, so it never adds dollars to your total. Residential owners qualify only as owners of multifamily units who do not live on the premises, and only for common-area measures; single-family homeowners are not listed as eligible. Equipment must qualify for a SoCalGas energy-efficiency program, and the estimated savings must repay the loan within the term.",
+      "source_id": "socalgas"
+    },
+    {
+      "amount": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T22:00:00.000Z",
+      "program_id": "fin-sdge-on-bill-affordable-multifamily",
+      "name": "Financing — SDG&E on-bill repayment for affordable multifamily owners",
+      "agency": "SDG&E",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "This convenient option lets you repay the loan through your monthly utility bill, so you can enjoy the immediate benefits of energy efficiency while spreading the cost of upgrades over time.",
+          "url": "https://www.sdge.com/residential/savings-center/rebates/financing-options",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "We can help set up privately financed loans for master-metered, multifamily affordable housing property owners looking to improve the total value of their property.",
+          "url": "https://www.sdge.com/residential/savings-center/rebates/financing-options",
+          "verified": true
+        }
+      ],
+      "notes": "Financing, not a rebate: a privately financed loan repaid through your monthly SDG&E bill, so it never adds dollars to your total. For owners of master-metered, affordable multifamily housing only. No rate, term or loan size is published on this page.",
+      "source_id": "sdge"
+    }
+  ]
+}

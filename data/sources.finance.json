@@ -1,0 +1,82 @@
+{
+  "_about": "PROPOSED registry sources for data/program-index.finance.json (Lane C, tax + financing). Same Source shape as data/ca-sources.json, NOT merged into it: a reviewer adds these to the registry by PR. Until then the finance records that point at them (ca-boe, caeatfa-gogreen, ca-dfpi) are not matched to any ZIP by lib/pipeline.ts filterIndex. scope_quote is a verbatim line from a saved page (fixtures/finance/pages.json) showing the statewide reach; tests/finance-index.test.ts checks it.",
+  "sources": [
+    {
+      "id": "ca-boe",
+      "name": "California State Board of Equalization (property tax)",
+      "layer": "state",
+      "domain": "boe.ca.gov",
+      "covers": { "statewide": true },
+      "goals": ["solar_battery"],
+      "program_paths": ["/proptaxes/active-solar-energy-system.*", "/proptaxes/pdf/lta.*"],
+      "announcement_paths": ["/proptaxes/pdf/lta.*", "/legdiv/.*"],
+      "contractor_paths": [],
+      "role": "Statewide guidance to every county assessor on the active solar energy system new construction exclusion (Rev. & Tax. Code §73): a tax benefit, never rebate money",
+      "seed_urls": [
+        "https://www.boe.ca.gov/proptaxes/active-solar-energy-system",
+        "https://www.boe.ca.gov/proptaxes/active-solar-energy-system/frequently-asked-questions.htm",
+        "https://www.boe.ca.gov/proptaxes/pdf/lta26034.pdf"
+      ],
+      "verified": true,
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        { "url": "https://www.boe.ca.gov/proptaxes/active-solar-energy-system", "saved_in": "fixtures/finance/pages.json" },
+        { "url": "https://www.boe.ca.gov/proptaxes/pdf/lta24031.pdf", "saved_in": "fixtures/finance/pages.json" },
+        { "url": "https://www.boe.ca.gov/proptaxes/pdf/lta26034.pdf", "saved_in": "fixtures/finance/pages.json" }
+      ],
+      "scope_quote": { "quote": "TO COUNTY ASSESSORS:", "url": "https://www.boe.ca.gov/proptaxes/pdf/lta24031.pdf" },
+      "verified_note": "Statewide by statute: §73 is state law and BOE's letters go to all county assessors, who apply it. County assessor pages (e.g. San Diego) carry the initial-purchaser claim form."
+    },
+    {
+      "id": "caeatfa-gogreen",
+      "name": "GoGreen Home Energy Financing (CAEATFA, State Treasurer's Office)",
+      "layer": "state",
+      "domain": "gogreenfinancing.com",
+      "covers": { "statewide": true },
+      "goals": ["smb_efficiency"],
+      "program_paths": ["/energy-efficiency-home-loans-california.*", "/heat-pump-promotion.*", "/residential.*"],
+      "announcement_paths": [],
+      "contractor_paths": ["/partners/contractor-partners/.*"],
+      "role": "State loan program for home energy upgrades (financing, never rebate money); CAEATFA's page is treasurer.ca.gov/caeatfa/gogreen/home",
+      "seed_urls": [
+        "https://www.gogreenfinancing.com/energy-efficiency-home-loans-california",
+        "https://www.gogreenfinancing.com/heat-pump-promotion/",
+        "https://www.treasurer.ca.gov/caeatfa/gogreen/home"
+      ],
+      "verified": true,
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        { "url": "https://www.gogreenfinancing.com/energy-efficiency-home-loans-california", "saved_in": "fixtures/finance/pages.json" },
+        { "url": "https://www.treasurer.ca.gov/caeatfa/gogreen/home", "saved_in": "fixtures/finance/pages.json" },
+        { "url": "https://www.gogreenfinancing.com/heat-pump-promotion/", "saved_in": "fixtures/finance/pages.json" }
+      ],
+      "scope_quote": { "quote": "through the State of California’s GoGreen Home Energy Financing Program", "url": "https://www.gogreenfinancing.com/heat-pump-promotion/" },
+      "verified_note": "Statewide program, but the property must take electricity and/or gas from PG&E, SDG&E, SCE, SoCalGas or City of Palo Alto Utilities, or electricity from a publicly owned utility (quoted on the home-loans page)."
+    },
+    {
+      "id": "ca-dfpi",
+      "name": "California Department of Financial Protection and Innovation (PACE regulator)",
+      "layer": "regulator",
+      "domain": "dfpi.ca.gov",
+      "covers": { "statewide": true },
+      "goals": ["smb_efficiency"],
+      "program_paths": ["/regulated-industries/property-assessed-clean-energy-pace-program-administrators.*", "/consumers/housing/pace.*"],
+      "announcement_paths": ["/press_release/.*pace.*", "/news/.*"],
+      "contractor_paths": ["/regulated-industries/property-assessed-clean-energy-pace-program-administrators/enrolled-pace-.*"],
+      "role": "Statewide licensing and consumer protections for residential PACE (financing repaid on the property-tax bill, never rebate money); which PACE programs run is set city by city / county by county",
+      "seed_urls": [
+        "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know"
+      ],
+      "verified": true,
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        { "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know", "saved_in": "fixtures/finance/pages.json" }
+      ],
+      "scope_quote": {
+        "quote": "The Department of Financial Protection and Innovation began licensing PACE program administrators and regulating the PACE industry in 2019.",
+        "url": "https://dfpi.ca.gov/regulated-industries/property-assessed-clean-energy-pace-program-administrators/pace-property-assessed-clean-energy-what-homeowners-need-to-know"
+      },
+      "verified_note": "The regulation is statewide; the programs are local. County pages (San Diego, Sacramento) list which PACE providers operate there."
+    }
+  ]
+}

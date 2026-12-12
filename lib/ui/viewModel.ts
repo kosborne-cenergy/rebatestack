@@ -1,7 +1,7 @@
 // Lane E support: pure view-model helpers. Report in, display strings out.
 // No React, no network, no clock reads: every string the page shows comes from the Report it is given.
 import type { AgencyLevel, ChangeItem, Evidence, Excluded, Program, Report } from "../types";
-import { DEFAULT_TONS } from "../stack";
+import { DEFAULT_TONS, NO_DOLLAR_BENEFIT, perUnitQty } from "../stack";
 
 // ---------- formatting ----------
 
@@ -58,7 +58,7 @@ export function heroLine(report: Report, reportFinal = false): HeroLine {
     // Say "live" only when a stacked program was actually re-checked in this run (recheck stamped by the pipeline).
     sub: !reportFinal
       ? "From the index · re-checking live…"
-      : report.stack.some((x) => x.program.recheck && x.program.recheck.result !== "failed")
+      : report.stack.some((x) => x.program.recheck && x.program.recheck.result !== "failed" && !foundLive(x.program))
         ? `${n} official source${n === 1 ? "" : "s"} checked · re-checked live`
         : `${n} official source${n === 1 ? "" : "s"} checked · from the index (no live re-check this run)`,
   };
@@ -160,6 +160,7 @@ export interface ProgramCard {
   filing: { who: string; portalUrl: string | null };
   funds: string;
   recheck: string | null;
+  foundLive: boolean; // added by the live finder after the first answer (badge "Found live this run")
   citations: Citation[];
 }
 
@@ -179,7 +180,9 @@ export function amountText(program: Program, value: number, opts: { tons?: numbe
       return `Up to ${money(a.value)}${a.unit ? ` per ${a.unit}` : ""}${capNote}`;
     case "per_unit": {
       const unit = a.unit ?? "unit";
-      const qty = opts.tons ?? DEFAULT_TONS;
+      const qty = perUnitQty(a.unit, opts.tons ?? DEFAULT_TONS);
+      if (qty === 0) return `${money(a.value)} per ${unit} — depends on your project size, so it is not counted in the total${capNote}`;
+      if (qty === 1 && a.unit) return `${money(a.value)} per ${unit} × 1 = ${money(value)}${capNote}`;
       return `${money(a.value)} per ${unit} × ${qty} ${plural(unit, qty)} = ${money(value)}${capNote}`;
     }
     case "percent_cost": {
@@ -226,9 +229,14 @@ export function fundsText(p: Program): string {
   return `${money(f.remaining)}${of} left${scope}${asOf}`;
 }
 
+/** Note the pipeline stamps on programs the live finder (stage "livefind") added after the first answer. */
+export const FOUND_LIVE_NOTE = "Found live this run";
+export const foundLive = (p: Program): boolean => p.recheck?.note === FOUND_LIVE_NOTE;
+
 export function recheckText(p: Program): string | null {
   const r = p.recheck;
   if (!r) return null;
+  if (foundLive(p)) return null; // not a re-check of an indexed program: the card shows the "Found live this run" badge instead
   if (r.result === "confirmed") return `Re-checked live ✓ ${timeLabel(r.at)}`;
   if (r.result === "changed") return `Changed since index: ${r.note ?? "see the official page"}`;
   return null; // "failed": the card keeps its index facts; no badge
@@ -270,6 +278,7 @@ export function programCard(
     filing: { who: WHO_FILES[app.who_submits], portalUrl: app.portal_url ?? null },
     funds: fundsText(program),
     recheck: recheckText(program),
+    foundLive: foundLive(program),
     citations: citations(program),
   };
 }
@@ -281,9 +290,9 @@ export function programCards(report: Report): ProgramCard[] {
 
 // ---------- traps we caught ----------
 
-export type TrapLabel = "Closed / ended" | "Conflict" | "Not eligible" | "Status unknown" | "Amount not verified";
+export type TrapLabel = "No cost / financing" | "Closed / ended" | "Conflict" | "Not eligible" | "Status unknown" | "Amount not verified";
 
-export const TRAP_ORDER: TrapLabel[] = ["Closed / ended", "Conflict", "Not eligible", "Status unknown", "Amount not verified"];
+export const TRAP_ORDER: TrapLabel[] = ["No cost / financing", "Closed / ended", "Conflict", "Not eligible", "Status unknown", "Amount not verified"];
 
 const REASON_LABEL: Record<Excluded["reason"], TrapLabel> = {
   closed: "Closed / ended",
@@ -311,7 +320,8 @@ export interface TrapGroup {
 export function trapCards(report: Report): TrapGroup[] {
   const groups = new Map<TrapLabel, TrapCard[]>(TRAP_ORDER.map((l) => [l, []]));
   for (const e of report.excluded) {
-    const label = REASON_LABEL[e.reason];
+    const noDollar = (e.reason === "no_verified_amount" || e.reason === "unknown_status") && NO_DOLLAR_BENEFIT.test(String((e.program as { notes?: string }).notes ?? ""));
+    const label: TrapLabel = noDollar ? "No cost / financing" : REASON_LABEL[e.reason];
     groups.get(label)!.push({
       id: e.program.program_id,
       title: e.program.name,

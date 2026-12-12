@@ -16,19 +16,27 @@ import { discover } from "./discover";
 import { news, type NewsTrace } from "./watch";
 import { recheckProgramsWithPages } from "./recheck";
 import { applyVerdicts, claudeVerify, type ClaudeVerdict, type VerifyPage } from "./claudeVerify";
-import seedIndex from "../fixtures/program-index.seed.json";
+import { programIndex, upgradeKind, type IndexedProgram } from "./programIndex";
+import { findLivePrograms, type KnownProgram } from "./liveFinder";
+import { checkReport, normName } from "./invariants";
 import registry from "../data/ca-sources.json";
 
 // Which registry sources the index actually holds programs from, and which report level each source belongs to.
 // A level (or source) counts as "checked" only if we really have indexed programs from it — never just because it governs the ZIP.
 // Keyed by goal: a source that only holds heat-pump programs has not been "checked" for EV (no fake "$0 (checked)").
-const INDEXED_BY_GOAL = new Map<Goal, Set<string>>();
-for (const p of (seedIndex as unknown as { programs: { source_id?: string; goal: Goal }[] }).programs) {
-  if (!p.source_id) continue;
-  if (!INDEXED_BY_GOAL.has(p.goal)) INDEXED_BY_GOAL.set(p.goal, new Set());
-  INDEXED_BY_GOAL.get(p.goal)!.add(p.source_id);
+// Built from the merged index (seed + every data/program-index*.json, deduped: lib/programIndex.ts).
+let INDEXED_BY_GOAL: Map<Goal, Set<string>> | null = null;
+function indexedByGoal(): Map<Goal, Set<string>> {
+  if (INDEXED_BY_GOAL) return INDEXED_BY_GOAL;
+  const m = new Map<Goal, Set<string>>();
+  for (const p of programIndex().programs) {
+    if (!p.source_id) continue;
+    if (!m.has(p.goal)) m.set(p.goal, new Set());
+    m.get(p.goal)!.add(p.source_id);
+  }
+  return (INDEXED_BY_GOAL = m);
 }
-export const indexedSourcesFor = (goal: Goal): Set<string> => INDEXED_BY_GOAL.get(goal) ?? new Set();
+export const indexedSourcesFor = (goal: Goal): Set<string> => indexedByGoal().get(goal) ?? new Set();
 const LAYER_BUCKET = (layer: string): "federal" | "state" | "county" | "city" | "utility_air" =>
   layer === "federal" ? "federal" : layer === "state" || layer === "regulator" ? "state" : layer === "county" ? "county" : layer === "city" ? "city" : "utility_air";
 const SOURCE_LAYER = new Map((registry as unknown as { sources: { id: string; layer: string }[] }).sources.map((x) => [x.id, x.layer]));
@@ -46,7 +54,7 @@ export interface RouteResult {
 }
 
 /** Program as stored in the index: carries the registry id it came from. */
-export type IndexedProgram = Program & { source_id?: string };
+export type { IndexedProgram };
 
 export interface RecheckResult {
   programs: Program[]; // same programs, with `recheck` (and any changed facts) set
@@ -66,6 +74,103 @@ export interface PipelineDeps {
   verify?(programs: Program[], pages: VerifyPage[]): Promise<ClaudeVerdict[]>;
   /** Tavily /search used by the "discover" stage (official sites, not yet verified). Optional; defaults to lib/tavily search. */
   officialSearch?(p: SearchParams): Promise<TavilyResult<SearchData>>;
+  /** Live finder (lib/liveFinder.ts) run AFTER the final report, stage "livefind". Absent -> the stage never runs. */
+  liveFind?: typeof findLivePrograms;
+  /** Stage-level safety cap for liveFind (ms). Defaults to LIVEFIND_STAGE_MS. */
+  liveFindTimeoutMs?: number;
+}
+
+// ---- Live finder after the answer (stage "livefind") ----
+
+export const LIVEFIND_LABEL = "Reading new official pages live with Tavily + Claude";
+export const LIVEFIND_NOTE = "Found live this run";
+/** The finder caps itself at 18 s; this outer cap only catches an injected or misbehaving finder. */
+export const LIVEFIND_STAGE_MS = 20_000;
+
+/** Every program the report already holds (stack + excluded), as the finder's "known" list. */
+export function knownPrograms(report: Report): KnownProgram[] {
+  return [...report.stack.map((s) => s.program), ...report.excluded.map((e) => e.program)].map((p) => ({
+    program_id: p.program_id,
+    agency: p.agency,
+    name: p.name,
+    urls: [...new Set(p.evidence.map((e) => e.url))],
+  }));
+}
+
+/** A live-found program may be added only with a verified amount + open status, this goal, this applicant,
+ *  property type and tier, and no overlap with a program the report already holds. */
+export function liveAddable(p: Program, input: RunInput, known: KnownProgram[]): boolean {
+  const amountOk = !!p.amount && p.evidence.some((e) => e.field === "amount" && e.verified && !!e.url && !!e.quote?.trim());
+  const statusOk = p.status === "open" && p.evidence.some((e) => e.field === "status" && e.verified);
+  const fits =
+    p.goal === input.goal &&
+    p.eligibility.applicant.includes(input.applicant) &&
+    p.eligibility.property_type.includes(input.property_type) &&
+    !(input.tier === "standard" && p.eligibility.income_qualified_only);
+  const urls = new Set(known.flatMap((k) => k.urls.map(normUrl)));
+  const dup = known.some(
+    (k) => k.program_id === p.program_id || (normName(k.agency) === normName(p.agency) && normName(k.name) === normName(p.name)),
+  ) || p.evidence.some((e) => e.field === "amount" && urls.has(normUrl(e.url)));
+  return amountOk && statusOk && fits && !dup && !liveRestricted(p);
+}
+
+/** Words on a live-found page that narrow who can apply (a disaster rebuild, new construction, a pilot area,
+ *  "limited to"). A live find with any of them is never added to the total: the user may not qualify, and a
+ *  live read can't settle that. It stays in "Found on official sites — not yet verified". (2026-12-12: LADWP
+ *  HOME LA, "$10,000", is limited to owners rebuilding after the Palisades fire.) */
+export const LIVE_RESTRICTED =
+  /\blimited to\b|\bonly (?:for|to|available|open)\b|\brebuild|\bdamaged\b|\bdestroyed\b|\bpilot\b|\bwildfire\b|new construction|\bT-?24\b|\bby invitation\b|\bselected\b/i;
+
+export function liveRestricted(p: Program): boolean {
+  const text = [p.name, String((p as { notes?: string }).notes ?? ""), ...p.evidence.map((e) => e.quote ?? "")].join(" \n ");
+  return LIVE_RESTRICTED.test(text);
+}
+
+/** Second final report: the first one's programs plus addable live finds, re-stacked by `restack`.
+ *  null (emit nothing) unless at least one live program lands in the stack, every earlier stacked program
+ *  is still there, and the result passes checkReport. */
+export function withLivePrograms(
+  input: RunInput,
+  first: Report,
+  programs: Program[],
+  live: Program[],
+  restack: (programs: Program[]) => Report,
+  at = new Date().toISOString(),
+): Report | null {
+  const known = knownPrograms(first);
+  const seen = new Set<string>();
+  const add: Program[] = [];
+  // One home has one water heater and one HVAC system: a live find may not add a second program of the same
+  // kind from the same agency (2026-12-12: SMUD gas-to-electric AND electric-to-electric water heater both landed).
+  const slot = (q: Program) => `${normName(q.agency)}|${upgradeKind(q)}`;
+  const taken = new Set(first.stack.map((s) => slot(s.program)));
+  for (const p of live) {
+    const key = `${normName(p.agency)}|${normName(p.name)}`;
+    if (seen.has(key) || seen.has(p.program_id) || taken.has(slot(p)) || !liveAddable(p, input, known)) continue;
+    seen.add(key);
+    seen.add(p.program_id);
+    taken.add(slot(p));
+    add.push({ ...p, recheck: { at, result: "confirmed", note: LIVEFIND_NOTE } });
+  }
+  if (add.length === 0) return null;
+  const next = restack([...programs, ...add]);
+  const ids = new Set(next.stack.map((s) => s.program.program_id));
+  if (!add.some((p) => ids.has(p.program_id))) return null;
+  if (!first.stack.every((s) => ids.has(s.program.program_id))) return null; // only ever ADD money, never displace
+  const stackedUrls = new Set(next.stack.flatMap((s) => s.program.evidence.map((e) => normUrl(e.url))));
+  const report: Report = { ...next, discovered: (first.discovered ?? []).filter((d) => !stackedUrls.has(normUrl(d.url))) };
+  return checkReport(report).ok ? report : null;
+}
+
+/** Settles to undefined after ms. */
+function within<T>(p: Promise<T>, ms: number): Promise<T | undefined> {
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => resolve(undefined), ms);
+    p.then(
+      (v) => (clearTimeout(timer), resolve(v)),
+      () => (clearTimeout(timer), resolve(undefined)),
+    );
+  });
 }
 
 // ---- Live "found on official sites, not yet verified" (never counted, never stacked) ----
@@ -193,8 +298,10 @@ export function filterIndex(index: ProgramIndex, input: RunInput, sources: strin
   );
 }
 
+/** Match against the merged index: seed + every data/program-index*.json, deduped (lib/programIndex.ts). */
 export async function seedMatch(input: RunInput, sources: string[]) {
-  const index = seedIndex as unknown as ProgramIndex;
+  const merged = programIndex();
+  const index: ProgramIndex = { built_at: merged.built_at, sources: 0, programs: merged.programs };
   // Index entries never carry a live re-check stamp: only this run's re-check may set `recheck`.
   return { programs: filterIndex(index, input, sources).map(({ recheck: _r, ...p }) => p as IndexedProgram), built_at: index.built_at };
 }
@@ -241,6 +348,7 @@ export const defaultDeps: PipelineDeps = {
   stack: buildReport,
   recheck: laneCRecheck, // Lane C (lib/recheck.ts): live /extract + quote check; skipped without a key
   news, // Lane B (lib/watch.ts): stored changes + live restricted /search when TAVILY_API_KEY is set
+  liveFind: findLivePrograms, // Lane C (lib/liveFinder.ts): runs after the final report; both keys required
 };
 
 // ---- The run ----
@@ -379,5 +487,44 @@ export async function runHybrid(input: RunInput, emit: Emit, deps: PipelineDeps 
   // Discovered pages are links only: never in the stack, never in any total.
   const final: Report = { ...stacked2, discovered };
   emit({ type: "report", report: final, final: true, t: now() });
-  return final;
+
+  // Live finder, AFTER the answer is on screen: Tavily search + extract + Claude on official pages the index lacks.
+  // Only with both keys. Adds verified programs in a SECOND final report; any failure or timeout adds nothing.
+  if (!deps.liveFind || !process.env.TAVILY_API_KEY || !process.env.ANTHROPIC_API_KEY) return final;
+  const start = now();
+  let open = true;
+  emit({ type: "stage_start", stage: "livefind", label: LIVEFIND_LABEL, t: start });
+  let second: Report | null = null;
+  try {
+    const res = await within(
+      deps.liveFind(input, { city: route.place.city, county: route.place.county }, domainsFor(route.sources), budget, {
+        onUrl: (url, ok) => {
+          if (open) emit({ type: "url", stage: "livefind", url, ok, t: now() });
+        },
+      }, { known: knownPrograms(final) }),
+      deps.liveFindTimeoutMs ?? LIVEFIND_STAGE_MS,
+    );
+    if (res) {
+      const m2 = meter();
+      second = withLivePrograms(input, final, programs, res.programs, (all) =>
+        deps.stack(
+          input,
+          all,
+          ctx(all, {
+            new_for_you: news,
+            meter: m2,
+            counts: { agencies: route.sources.length, pages_read: pagesOf(all) + rc.pages_read, pages_failed: rc.pages_failed },
+          }),
+        ),
+      );
+    }
+  } catch {
+    second = null;
+  }
+  open = false;
+  const added = second ? second.stack.filter((s) => s.program.recheck?.note === LIVEFIND_NOTE).length : 0;
+  emit({ type: "stage_done", stage: "livefind", label: LIVEFIND_LABEL, count: added, ms: now() - start, t: now() });
+  if (!second) return final;
+  emit({ type: "report", report: second, final: true, t: now() });
+  return second;
 }

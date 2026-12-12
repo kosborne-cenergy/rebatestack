@@ -16,7 +16,7 @@ export function heuristicRank(candidates: CandidateUrl[], input: RunInput, max =
   const goalWords: Record<RunInput["goal"], string[]> = {
     heat_pump: ["heat-pump", "heatpump", "heat pump", "hvac", "heating", "cooling", "water-heater", "go-zero", "heehra", "tech"],
     ev: ["ev", "electric-vehicle", "charger", "charging"],
-    smb_efficiency: ["business", "commercial", "efficiency", "lighting"],
+    smb_efficiency: ["efficiency", "induction", "insulation", "water heater", "panel", "appliance"],
     solar_battery: ["solar", "battery", "storage", "sgip"],
   };
   const score = (c: CandidateUrl) => {

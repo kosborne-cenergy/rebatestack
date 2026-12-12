@@ -5,12 +5,16 @@ import type { AnalysisMode } from "@/lib/ui/useAnalysis";
 export const SAMPLES: { label: string; zip: string }[] = [
   { label: "Anaheim heat pump", zip: "92805" },
   { label: "Irvine heat pump", zip: "92618" },
+  { label: "Sacramento", zip: "95814" },
+  { label: "Los Angeles", zip: "90012" },
+  { label: "San Francisco", zip: "94103" },
 ];
 
 const GOALS: [Goal, string][] = [
   ["heat_pump", "Heat pump (replace gas furnace + AC)"],
   ["ev", "EV charging"],
   ["solar_battery", "Solar + battery"],
+  ["smb_efficiency", "Home efficiency + appliances (induction, water heater, panel, insulation)"],
 ];
 const PROPS: [PropertyType, string][] = [
   ["single_family", "Single-family home"],

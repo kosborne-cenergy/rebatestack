@@ -70,6 +70,16 @@ export function hasVerifiedAmount(p: Program): boolean {
   return p.amount !== null && p.evidence.some((e) => e.field === "amount" && e.verified);
 }
 
+/** Units whose quantity depends on the project's size (area, battery capacity, solar watts): we don't know it, so we don't guess. */
+export const SIZE_UNIT = /sq\.?\s*f|square|\bft\b|kwh|\bwatt|\bkw\b|\bw\b/i;
+
+/** Quantity a per_unit rate is multiplied by: the tons assumption for a per-ton rate (or no unit),
+ *  0 for a size-dependent unit (shown on the card, not counted in the total), else 1. */
+export function perUnitQty(unit: string | undefined, tons: number = DEFAULT_TONS): number {
+  if (!unit || /\bton/i.test(unit)) return tons;
+  return SIZE_UNIT.test(unit) ? 0 : 1;
+}
+
 /** Dollar value of one program under the run's assumptions. 0 when the amount is null. */
 export function programValue(p: Program, opts: { tons?: number; assumed_project_cost?: number } = {}): number {
   const a = p.amount;
@@ -83,7 +93,8 @@ export function programValue(p: Program, opts: { tons?: number; assumed_project_
       v = a.value;
       break;
     case "per_unit":
-      v = a.value * tons;
+      // Tons multiply only a per-ton rate; "$500 per unit/heat pump/apartment" is one unit for one home.
+      v = a.value * perUnitQty(a.unit, tons);
       break;
     case "percent_cost":
       // value is a percent (30 = 30%); a value <= 1 is read as a fraction (0.3 = 30%).
@@ -192,6 +203,9 @@ export function landlordSignoff(input: RunInput): boolean {
   return input.applicant === "business_owner" && input.property_type === "commercial";
 }
 
+/** Notes prefix the data lanes use for a benefit that is real but has no dollar figure (free upgrade, loan, tax break). */
+export const NO_DOLLAR_BENEFIT = /^(No cost|Financing, not a rebate|Tax benefit, not a rebate)/i;
+
 export function buildReport(input: RunInput, programs: Program[], ctx: StackContext = {}): StackReport {
   const assumed_project_cost = ctx.assumed_project_cost ?? DEFAULT_PROJECT_COST;
   const opts = { tons: ctx.tons, assumed_project_cost };
@@ -209,8 +223,11 @@ export function buildReport(input: RunInput, programs: Program[], ctx: StackCont
       excluded.push({
         program: p,
         reason: "no_verified_amount",
-        detail: `${p.name} is open, but no dollar amount was verified on its own page. Not counted.`,
-        clause: evidenceFor(p, "amount"),
+        // No-cost upgrades and financing carry a verified benefit line instead of a dollar figure: say so, quote it.
+        detail: NO_DOLLAR_BENEFIT.test(String((p as { notes?: string }).notes ?? "")) && evidenceFor(p, "benefit")
+          ? `${String((p as { notes?: string }).notes)} Not added to your dollar total.`
+          : `${p.name} is open, but no dollar amount was verified on its own page. Not counted.`,
+        clause: evidenceFor(p, "amount") ?? evidenceFor(p, "benefit"),
       });
       continue;
     }

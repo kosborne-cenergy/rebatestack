@@ -1,0 +1,475 @@
+{
+  "built_at": "2026-12-12T21:19:16.866Z",
+  "sources": 3,
+  "programs": [
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://evhome.sce.com/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "sce-charge-ready-home",
+      "name": "Charge Ready Home Rebate",
+      "agency": "SCE",
+      "level": "utility",
+      "goal": "ev",
+      "source_id": "sce",
+      "amount": {
+        "type": "up_to",
+        "value": 4200,
+        "unit": "Level 2 home EV charger installation (incl. electrical panel upgrade)"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Claim up to $4,200 in rebates when installing a Level 2 EV charger.",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Receive up to $4,200 to help upgrade your home's electrical panel",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is unrestricted on the page: it names no single-family or multifamily limit, so both are listed. Neither page states an income tier for the $4,200 maximum; check evhome.sce.com before relying on the full amount."
+    },
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": "2026-12-31",
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://evrebates.sce.com/",
+        "documents": [],
+        "window": "within 180 days of vehicle purchase"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "sce-pre-owned-ev-rebate",
+      "name": "Pre-Owned EV Rebate (Standard)",
+      "agency": "SCE",
+      "level": "utility",
+      "goal": "ev",
+      "source_id": "sce",
+      "amount": {
+        "type": "fixed",
+        "value": 1000,
+        "unit": "pre-owned EV purchase or lease"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Purchase or lease an eligible pre-owned EV and receive a $1,000 rebate.",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Southern California Edison (SCE) is offering a pre-owned EV rebate of $1,000 or $4,000 to customers who purchase or lease an eligible pre-owned (used) EV.",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "To be considered for a Standard Rebate, a complete application must be submitted by December 31, 2026.",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        },
+        {
+          "field": "window",
+          "quote": "Submit an application within 180 days of vehicle purchase",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is unrestricted on the page: it names no single-family or multifamily limit, so both are listed. Standard tier ends: applications due December 31, 2026; from January 1, 2027 only income-qualified customers are eligible."
+    },
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://evrebates.sce.com/",
+        "documents": [],
+        "window": "within 180 days of vehicle purchase"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "sce-pre-owned-ev-rebate-plus",
+      "name": "Pre-Owned EV Rebate Plus (income-qualified)",
+      "agency": "SCE",
+      "level": "utility",
+      "goal": "ev",
+      "source_id": "sce",
+      "amount": {
+        "type": "fixed",
+        "value": 4000,
+        "unit": "pre-owned EV purchase or lease"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Income-qualified applicants who purchase or lease an eligible pre-owned EV can receive a $4,000 rebate.",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Effective January 1, 2027, only income-qualified customers will be eligible for a rebate.",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        },
+        {
+          "field": "window",
+          "quote": "Submit an application within 180 days of vehicle purchase",
+          "url": "https://evrebates.sce.com/",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is unrestricted on the page: it names no single-family or multifamily limit, so both are listed. The SCE landing page's \"up to $4,000\" is this income-qualified tier; the standard tier is $1,000 (sce-pre-owned-ev-rebate)."
+    },
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "sce-charge-smart",
+      "name": "Charge Smart Program",
+      "agency": "SCE",
+      "level": "utility",
+      "goal": "ev",
+      "source_id": "sce",
+      "amount": {
+        "type": "up_to",
+        "value": 100
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Receive up to $100 just by charging smarter.",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Take advantage of our available rebates and incentives to save on costs when purchasing or leasing a new or pre-owned (used) electric vehicle (EV).",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is unrestricted on the page: it names no single-family or multifamily limit, so both are listed. An incentive for shifting EV charging, not an equipment rebate."
+    },
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "sce-consumer-assistance-program",
+      "name": "Consumer Assistance Program (vehicle retirement)",
+      "agency": "SCE",
+      "level": "utility",
+      "goal": "ev",
+      "source_id": "sce",
+      "amount": {
+        "type": "up_to",
+        "value": 1500,
+        "unit": "vehicle retired"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Earn up to $1,500 for retiring your operational vehicle.",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Take advantage of our available rebates and incentives to save on costs when purchasing or leasing a new or pre-owned (used) electric vehicle (EV).",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is unrestricted on the page: it names no single-family or multifamily limit, so both are listed. Flagged income-qualified conservatively: the SCE page states no income test, but the $1,500 retirement payment is the income-eligible tier of California's Consumer Assistance Program (not verified on this page). For retiring an operational vehicle."
+    },
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://solarmarketplace.sce.com/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "sce-home-ev-charger-installation-discount",
+      "name": "Home EV charger installation discount (SCE Home Electrification Marketplace)",
+      "agency": "SCE",
+      "level": "utility",
+      "goal": "ev",
+      "source_id": "sce",
+      "amount": {
+        "type": "fixed",
+        "value": 100,
+        "unit": "professional Level 2 charger installation"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Explore top-rated Level 2 chargers and save $100 on professional installation through the SCE Home Electrification Marketplace.",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Certain incentives may even help cover the cost of your EV charging station.",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is unrestricted on the page: it names no single-family or multifamily limit, so both are listed."
+    },
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://www.airquality.org/SacCleanCars4All",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "sacmetro-clean-cars-4-all",
+      "name": "Clean Cars 4 All",
+      "agency": "Sac Metro Air District",
+      "level": "air_district",
+      "goal": "ev",
+      "source_id": "sacmetro-aqmd",
+      "amount": {
+        "type": "up_to",
+        "value": 9500,
+        "unit": "new or nearly new plug-in, battery-electric or hydrogen vehicle"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "get a grant up to $9,500 towards the purchase of a new or nearly new plug-in electric",
+          "url": "https://www.airquality.org/residents/incentive-programs",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Clean Cars 4 All helps low-income Sacramento County residents get a new mobility option when they turn in an old vehicle for scrap.",
+          "url": "https://www.airquality.org/residents/incentive-programs",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is unrestricted on the page: it names no single-family or multifamily limit, so both are listed. Low-income Sacramento County residents only; requires scrapping an old vehicle. Status unknown: the page's status line reads both Open and Closed."
+    },
+    {
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://apps.valleyair.org/chargeup/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:19:16.866Z",
+      "program_id": "valleyair-charge-up",
+      "name": "Charge Up! EV Charger Incentive (multi-unit dwelling owners)",
+      "agency": "San Joaquin Valley Air Pollution Control District",
+      "level": "air_district",
+      "goal": "ev",
+      "source_id": "valleyair",
+      "amount": {
+        "type": "per_unit",
+        "value": 5000,
+        "unit": "Level 2 single-port charger",
+        "cap": 50000
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Level 2 Single Port | $5,000 | None",
+          "url": "https://valleyair.org/grants/charge-up",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Funding Cap | $50,000 annually per applicant/site",
+          "url": "https://valleyair.org/grants/charge-up",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The District is currently accepting applications for its Charge Up! Program.",
+          "url": "https://valleyair.org/grants/charge-up",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "This Program provides funding for public agencies, businesses, and property owners of multi-unit dwellings (i.e. apartment complexes, condominiums, etc.) in the San Joaquin Valley to install electric vehicle (EV) chargers.",
+          "url": "https://valleyair.org/grants/charge-up",
+          "verified": true
+        }
+      ],
+      "notes": "Housing type is restricted on the page to multi-unit dwellings, so only multifamily is listed; the program's public-agency and business applicants are out of scope for this entry. Level 2 dual port is $6,000 and Level 3/DC fast $25,000 (30% cost share)."
+    }
+  ]
+}

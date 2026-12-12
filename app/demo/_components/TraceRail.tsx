@@ -12,6 +12,7 @@ const ENDPOINT: Record<string, { label: string; kind: "tavily" | "claude" | "loc
   rank: { label: "Claude Haiku", kind: "claude" },
   facts: { label: "Claude Sonnet", kind: "claude" },
   claude: { label: "Claude (Haiku)", kind: "claude" },
+  livefind: { label: "Tavily + Claude", kind: "tavily" },
   route: { label: "local", kind: "local" },
   index: { label: "index", kind: "local" },
   stack: { label: "our code", kind: "local" },

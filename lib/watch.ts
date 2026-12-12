@@ -20,7 +20,7 @@ const MAX_ITEMS = 6;
 const GOAL_WORDS: Record<Goal, { query: string; re: RegExp }> = {
   heat_pump: { query: "heat pump", re: /heat pump|electrif|hvac|water heater|furnace|go zero/i },
   ev: { query: "electric vehicle charger", re: /electric vehicle|\bEVs?\b|charger|charging|clean cars?/i },
-  smb_efficiency: { query: "small business energy efficiency", re: /small business|commercial|business/i },
+  smb_efficiency: { query: "home energy efficiency appliance rebate", re: /efficien|induction|insulat|water heater|panel|appliance/i },
   solar_battery: { query: "solar battery storage", re: /solar|batter(y|ies)|storage|\bSGIP\b/i },
 };
 

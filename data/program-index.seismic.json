@@ -1,0 +1,1098 @@
+{
+  "built_at": "2026-12-12T22:00:00.000Z",
+  "sources": 4,
+  "programs": [
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": true,
+      "cannot_combine_with": [],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-ebb-standard",
+      "name": "Earthquake retrofit — Earthquake Brace + Bolt (EBB) grant",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-ebb",
+      "amount": {
+        "type": "up_to",
+        "value": 3000,
+        "unit": "house",
+        "cap": 3000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "approved_list",
+        "training_required": true,
+        "finder_url": "https://www.californiaresidentialmitigationprogram.com/resources/find-a-contractor"
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "online registration (questions about the house)",
+          "building permit obtained after acceptance"
+        ],
+        "window": "registration opens for a limited time each year; do not start work or pull a permit before acceptance"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Earthquake Brace + Bolt offers up to $3,000 for homeowners to seismically retrofit their houses.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "EBB provides up to $3,000 toward a code-compliant seismic retrofit to a qualifying house.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Sign Up to be Notified When Registration Opens",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "EBB program registration is open for a limited time each year.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "An EBB seismic retrofit is only done on wood-framed, pre-1980 homes with a raised foundation.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "As of January 15, 2025, EBB will be in over 1,100 high hazard ZIP Codes throughout California.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "If you hire a contractor to do the retrofit work, you must choose from the Contractor Directory.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Contractors in the Directory are trained by FEMA in seismic retrofitting, and are California-licensed general contractors.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "you can do the retrofit as an owner-builder",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "When EBB registration is open, you can complete the registration form online.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "To be considered for participation in the program once registration opens, homeowners must meet certain qualification requirements and register.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "to remain eligible for an EBB grant, you must not begin construction work or obtain a permit before you are accepted into the EBB program.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        }
+      ],
+      "notes": "Registration is closed at read time: the program page offers only 'Sign Up to be Notified When Registration Opens' and says registration opens for a limited time each year; no next date is posted. Limited to 1,100+ high-hazard ZIP codes (CRMP ZIP Code Search on the page); the page lists no counties. Reimbursement after the retrofit is completed and approved. Owner-builders may do the work (labor not reimbursable); hired contractors must come from the CRMP Contractor Directory. Work must comply with California Existing Building Code Chapter A3.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": true,
+      "cannot_combine_with": [],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-ebb-supplemental-income-eligible",
+      "name": "Earthquake retrofit — EBB Supplemental Grant (income-eligible)",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-ebb",
+      "amount": {
+        "type": "up_to",
+        "value": 7000,
+        "unit": "house, in addition to the $3,000 EBB grant",
+        "cap": 7000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "approved_list",
+        "training_required": true,
+        "finder_url": "https://www.californiaresidentialmitigationprogram.com/resources/find-a-contractor"
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "answer yes to the income question at EBB registration",
+          "Income Verification Request for every income earner, within 30 days of EBB acceptance"
+        ],
+        "window": "within 30 days of acceptance into EBB"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Income eligible homeowners can also apply for an additional grant of up to $7,000 (for families with a yearly household income of $94,480 or less).",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Northern California Brace + Bolt — $7,000",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "amount_detail",
+          "quote": "The maximum amounts of the Supplemental Grants (after the $3,000 EBB grant) are:",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "amount_detail",
+          "quote": "Northern California Bolt Only — $2,800",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "amount_detail",
+          "quote": "Southern California Bolt Only — $1,125",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "amount_detail",
+          "quote": "Southern California Brace + Bolt — $2,650",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "EBB also offers a Supplemental Grant to homeowners with an annual household income of $94,480 or less, as funding permits.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The Qualifying House must be Owner-occupied",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Sign Up to be Notified When Registration Opens",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "Supplemental grants will be awarded to eligible applicants, until grant funds run out.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "If you hire a contractor to do the retrofit work, you must choose from the Contractor Directory.",
+          "url": "https://www.earthquakebracebolt.com",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "When registering for the EBB program, answer yes … that you believe your household income meets the income eligibility requirement.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit the Income Verification Request within 30 days of acceptance into the EBB Program.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+          "verified": true
+        }
+      ],
+      "notes": "Paid on top of the $3,000 EBB grant (stacks with crmp-ebb-standard; requires EBB acceptance). $7,000 is the largest regional maximum (Northern California brace + bolt); the page's maxima are NorCal bolt-only $2,800, NorCal brace+bolt $7,000, SoCal bolt-only $1,125, SoCal brace+bolt $2,650, and the page does not say which counties are Northern vs Southern California. Income limit $94,480 (80% of CA median, updated annually). Same registration window as EBB (closed at read time).",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "cannot_combine_with": [],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-ess-soft-story",
+      "name": "Earthquake retrofit — Earthquake Soft-Story (ESS) grant, living space over garage",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-ess",
+      "amount": {
+        "type": "percent_cost",
+        "value": 75,
+        "unit": "% of total retrofit cost",
+        "cap": 13000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "contractor": {
+        "required": "approved_list",
+        "training_required": true,
+        "finder_url": "https://www.californiaresidentialmitigationprogram.com/resources/find-a-contractor"
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "online registration",
+          "building permit dated after acceptance, stating FEMA P-1100"
+        ],
+        "window": "random drawing after registration closes; permit must post-date acceptance"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "will reimburse up to 75% of the total retrofit cost up to $13,000 depending on the house type.",
+          "url": "https://earthquakesoftstory.com",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "The program will reimburse eligible owners up to 75% of the total cost of seismic retrofits, capped at $13,000.",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "provides participants who own and occupy a qualifying house with a soft-story vulnerability (a living space built over a garage)",
+          "url": "https://earthquakesoftstory.com",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "To qualify, your house must be an owner-occupied, single-family building built prior to 2000, with one floor of living space over a garage",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "This is a pilot program and at present, we do not have a schedule of planned expansions. Program locations and ZIP Codes will be posted on the website.",
+          "url": "https://earthquakesoftstory.com",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "For the ESS Program you must hire a contractor to do the retrofit work, and you must choose one from the ESS Contractor Directory.",
+          "url": "https://earthquakesoftstory.com",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "CRMP's ESS program does not allow a do-it-yourselfer to do their own retrofit.",
+          "url": "https://earthquakesoftstory.com",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Register online at EarthquakeSoftStory.com. Create an online account and answer the questions as prompted. Once registration closes, homeowners will be selected by random drawing from the submitted registration forms.",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "The permit must be received and dated after acceptance into ESS, and the building permit must state the retrofit is in accordance with FEMA P-1100.",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "registration_page",
+          "quote": "Registration Is Now Open",
+          "url": "https://www.californiaresidentialmitigationprogram.com/ad/ess-retrofit-grant-program-registration",
+          "verified": true
+        },
+        {
+          "field": "registration_page",
+          "quote": "New ZIP Codes added for ESS 2024!",
+          "url": "https://www.californiaresidentialmitigationprogram.com/ad/ess-retrofit-grant-program-registration",
+          "verified": true
+        }
+      ],
+      "notes": "Status left unknown: the only 'Registration Is Now Open' line is on a CRMP ad landing page for the 2024/2025 season ('New ZIP Codes added for ESS 2024'), not current at the 2026-12-12 read; the ESS program pages carry no open/closed line. Limited to posted ESS ZIP codes (Berkeley lists 94702, 94703, 94704, 94705, 94707, 94708, 94709, 94710). Not eligible if the garage soft-story retrofit is already done. Supplemental Grant is EBB-only (not available for ESS). The ESS registration page (crmp.org .../ess-registration/status/ess) is a form with no status text.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": "2026-09-30",
+      "requires_preapproval": true,
+      "cannot_combine_with": [
+        "crmp-emr-6-units",
+        "crmp-emr-7-units",
+        "crmp-emr-8-units",
+        "crmp-emr-9-units",
+        "crmp-emr-10-units"
+      ],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-emr-5-units",
+      "name": "Earthquake retrofit — Earthquake Multi-Unit Retrofit (EMR), 5-unit soft-story building",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-emr",
+      "amount": {
+        "type": "up_to",
+        "value": 21300,
+        "unit": "building (5 units)",
+        "cap": 21300
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "city notice and order to retrofit under the local mandatory soft-story ordinance",
+          "engineered plans stamped by a licensed design professional"
+        ],
+        "window": "registration August 19 – September 30, 2026; no construction before CRMP approval"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "5 units | Up to $21,300 + $7,000 in engineering costs",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Registration is Open August 19 through September 30, 2026.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The building must have 5-10 units and be located in a city that has adopted a mandatory soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "One of the main qualification requirements is that the building owner has received a notice and order to retrofit the building in accordance with the local mandatory multi-unit soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligible buildings are generally wood-framed, multi-story residential buildings built before 1991 that contain 5–10 units, have tuck-under parking, and are located in an EMR- participating city.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Retrofit construction work started (whether or not completed), before the CRMP approval will make the project ineligible for an EMR incentive payment.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "engineer",
+          "quote": "Yes, for a multi-unit building, you will need a licensed design professional (engineer).",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "No. Registration does not guarantee funding.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        }
+      ],
+      "notes": "Closed at read time: the posted registration window was August 19 through September 30, 2026 (passed by 2026-12-12). One record per building size; a building gets one tier, so the six tiers exclude each other. The page's table reads 'Up to $21,300 + $7,000 in engineering costs' under a header 'Incentive Amount (Inclusive of Engineering Costs)'; it is not clear whether the $7,000 is added or included, so only the base figure is counted. EMR-eligible cities: Albany, Berkeley, Mill Valley, Oakland, San Francisco, San Jose, Beverly Hills, Burbank, Culver City, Los Angeles, Pasadena, Santa Monica, Torrance, West Hollywood. Contractor rule not stated as a list; an engineer is required.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": "2026-09-30",
+      "requires_preapproval": true,
+      "cannot_combine_with": [
+        "crmp-emr-5-units",
+        "crmp-emr-7-units",
+        "crmp-emr-8-units",
+        "crmp-emr-9-units",
+        "crmp-emr-10-units"
+      ],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-emr-6-units",
+      "name": "Earthquake retrofit — Earthquake Multi-Unit Retrofit (EMR), 6-unit soft-story building",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-emr",
+      "amount": {
+        "type": "up_to",
+        "value": 25560,
+        "unit": "building (6 units)",
+        "cap": 25560
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "city notice and order to retrofit under the local mandatory soft-story ordinance",
+          "engineered plans stamped by a licensed design professional"
+        ],
+        "window": "registration August 19 – September 30, 2026; no construction before CRMP approval"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "6 units | Up to $25,560 + $7,000 in engineering costs",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Registration is Open August 19 through September 30, 2026.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The building must have 5-10 units and be located in a city that has adopted a mandatory soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "One of the main qualification requirements is that the building owner has received a notice and order to retrofit the building in accordance with the local mandatory multi-unit soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligible buildings are generally wood-framed, multi-story residential buildings built before 1991 that contain 5–10 units, have tuck-under parking, and are located in an EMR- participating city.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Retrofit construction work started (whether or not completed), before the CRMP approval will make the project ineligible for an EMR incentive payment.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "engineer",
+          "quote": "Yes, for a multi-unit building, you will need a licensed design professional (engineer).",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "No. Registration does not guarantee funding.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        }
+      ],
+      "notes": "Closed at read time: the posted registration window was August 19 through September 30, 2026 (passed by 2026-12-12). One record per building size; a building gets one tier, so the six tiers exclude each other. The page's table reads 'Up to $25,560 + $7,000 in engineering costs' under a header 'Incentive Amount (Inclusive of Engineering Costs)'; it is not clear whether the $7,000 is added or included, so only the base figure is counted. EMR-eligible cities: Albany, Berkeley, Mill Valley, Oakland, San Francisco, San Jose, Beverly Hills, Burbank, Culver City, Los Angeles, Pasadena, Santa Monica, Torrance, West Hollywood. Contractor rule not stated as a list; an engineer is required.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": "2026-09-30",
+      "requires_preapproval": true,
+      "cannot_combine_with": [
+        "crmp-emr-5-units",
+        "crmp-emr-6-units",
+        "crmp-emr-8-units",
+        "crmp-emr-9-units",
+        "crmp-emr-10-units"
+      ],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-emr-7-units",
+      "name": "Earthquake retrofit — Earthquake Multi-Unit Retrofit (EMR), 7-unit soft-story building",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-emr",
+      "amount": {
+        "type": "up_to",
+        "value": 29820,
+        "unit": "building (7 units)",
+        "cap": 29820
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "city notice and order to retrofit under the local mandatory soft-story ordinance",
+          "engineered plans stamped by a licensed design professional"
+        ],
+        "window": "registration August 19 – September 30, 2026; no construction before CRMP approval"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "7 units | Up to $29,820 + $7,000 in engineering costs",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Registration is Open August 19 through September 30, 2026.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The building must have 5-10 units and be located in a city that has adopted a mandatory soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "One of the main qualification requirements is that the building owner has received a notice and order to retrofit the building in accordance with the local mandatory multi-unit soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligible buildings are generally wood-framed, multi-story residential buildings built before 1991 that contain 5–10 units, have tuck-under parking, and are located in an EMR- participating city.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Retrofit construction work started (whether or not completed), before the CRMP approval will make the project ineligible for an EMR incentive payment.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "engineer",
+          "quote": "Yes, for a multi-unit building, you will need a licensed design professional (engineer).",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "No. Registration does not guarantee funding.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        }
+      ],
+      "notes": "Closed at read time: the posted registration window was August 19 through September 30, 2026 (passed by 2026-12-12). One record per building size; a building gets one tier, so the six tiers exclude each other. The page's table reads 'Up to $29,820 + $7,000 in engineering costs' under a header 'Incentive Amount (Inclusive of Engineering Costs)'; it is not clear whether the $7,000 is added or included, so only the base figure is counted. EMR-eligible cities: Albany, Berkeley, Mill Valley, Oakland, San Francisco, San Jose, Beverly Hills, Burbank, Culver City, Los Angeles, Pasadena, Santa Monica, Torrance, West Hollywood. Contractor rule not stated as a list; an engineer is required.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": "2026-09-30",
+      "requires_preapproval": true,
+      "cannot_combine_with": [
+        "crmp-emr-5-units",
+        "crmp-emr-6-units",
+        "crmp-emr-7-units",
+        "crmp-emr-9-units",
+        "crmp-emr-10-units"
+      ],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-emr-8-units",
+      "name": "Earthquake retrofit — Earthquake Multi-Unit Retrofit (EMR), 8-unit soft-story building",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-emr",
+      "amount": {
+        "type": "up_to",
+        "value": 34080,
+        "unit": "building (8 units)",
+        "cap": 34080
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "city notice and order to retrofit under the local mandatory soft-story ordinance",
+          "engineered plans stamped by a licensed design professional"
+        ],
+        "window": "registration August 19 – September 30, 2026; no construction before CRMP approval"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "8 units | Up to $34,080 + $7,000 in engineering costs",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Registration is Open August 19 through September 30, 2026.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The building must have 5-10 units and be located in a city that has adopted a mandatory soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "One of the main qualification requirements is that the building owner has received a notice and order to retrofit the building in accordance with the local mandatory multi-unit soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligible buildings are generally wood-framed, multi-story residential buildings built before 1991 that contain 5–10 units, have tuck-under parking, and are located in an EMR- participating city.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Retrofit construction work started (whether or not completed), before the CRMP approval will make the project ineligible for an EMR incentive payment.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "engineer",
+          "quote": "Yes, for a multi-unit building, you will need a licensed design professional (engineer).",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "No. Registration does not guarantee funding.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        }
+      ],
+      "notes": "Closed at read time: the posted registration window was August 19 through September 30, 2026 (passed by 2026-12-12). One record per building size; a building gets one tier, so the six tiers exclude each other. The page's table reads 'Up to $34,080 + $7,000 in engineering costs' under a header 'Incentive Amount (Inclusive of Engineering Costs)'; it is not clear whether the $7,000 is added or included, so only the base figure is counted. EMR-eligible cities: Albany, Berkeley, Mill Valley, Oakland, San Francisco, San Jose, Beverly Hills, Burbank, Culver City, Los Angeles, Pasadena, Santa Monica, Torrance, West Hollywood. Contractor rule not stated as a list; an engineer is required.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": "2026-09-30",
+      "requires_preapproval": true,
+      "cannot_combine_with": [
+        "crmp-emr-5-units",
+        "crmp-emr-6-units",
+        "crmp-emr-7-units",
+        "crmp-emr-8-units",
+        "crmp-emr-10-units"
+      ],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-emr-9-units",
+      "name": "Earthquake retrofit — Earthquake Multi-Unit Retrofit (EMR), 9-unit soft-story building",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-emr",
+      "amount": {
+        "type": "up_to",
+        "value": 38340,
+        "unit": "building (9 units)",
+        "cap": 38340
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "city notice and order to retrofit under the local mandatory soft-story ordinance",
+          "engineered plans stamped by a licensed design professional"
+        ],
+        "window": "registration August 19 – September 30, 2026; no construction before CRMP approval"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "9 units | Up to $38,340 + $7,000 in engineering costs",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Registration is Open August 19 through September 30, 2026.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The building must have 5-10 units and be located in a city that has adopted a mandatory soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "One of the main qualification requirements is that the building owner has received a notice and order to retrofit the building in accordance with the local mandatory multi-unit soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligible buildings are generally wood-framed, multi-story residential buildings built before 1991 that contain 5–10 units, have tuck-under parking, and are located in an EMR- participating city.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Retrofit construction work started (whether or not completed), before the CRMP approval will make the project ineligible for an EMR incentive payment.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "engineer",
+          "quote": "Yes, for a multi-unit building, you will need a licensed design professional (engineer).",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "No. Registration does not guarantee funding.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        }
+      ],
+      "notes": "Closed at read time: the posted registration window was August 19 through September 30, 2026 (passed by 2026-12-12). One record per building size; a building gets one tier, so the six tiers exclude each other. The page's table reads 'Up to $38,340 + $7,000 in engineering costs' under a header 'Incentive Amount (Inclusive of Engineering Costs)'; it is not clear whether the $7,000 is added or included, so only the base figure is counted. EMR-eligible cities: Albany, Berkeley, Mill Valley, Oakland, San Francisco, San Jose, Beverly Hills, Burbank, Culver City, Los Angeles, Pasadena, Santa Monica, Torrance, West Hollywood. Contractor rule not stated as a list; an engineer is required.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": "2026-12-12",
+      "deadline": "2026-09-30",
+      "requires_preapproval": true,
+      "cannot_combine_with": [
+        "crmp-emr-5-units",
+        "crmp-emr-6-units",
+        "crmp-emr-7-units",
+        "crmp-emr-8-units",
+        "crmp-emr-9-units"
+      ],
+      "funding": {
+        "published": false
+      },
+      "program_id": "crmp-emr-10-units",
+      "name": "Earthquake retrofit — Earthquake Multi-Unit Retrofit (EMR), 10-unit soft-story building",
+      "agency": "California Residential Mitigation Program (CRMP)",
+      "level": "program_administrator",
+      "source_id": "ca-emr",
+      "amount": {
+        "type": "up_to",
+        "value": 42600,
+        "unit": "building (10 units)",
+        "cap": 42600
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "city notice and order to retrofit under the local mandatory soft-story ordinance",
+          "engineered plans stamped by a licensed design professional"
+        ],
+        "window": "registration August 19 – September 30, 2026; no construction before CRMP approval"
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "10 units | Up to $42,600 + $7,000 in engineering costs",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Registration is Open August 19 through September 30, 2026.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The building must have 5-10 units and be located in a city that has adopted a mandatory soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "One of the main qualification requirements is that the building owner has received a notice and order to retrofit the building in accordance with the local mandatory multi-unit soft-story retrofit ordinance.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligible buildings are generally wood-framed, multi-story residential buildings built before 1991 that contain 5–10 units, have tuck-under parking, and are located in an EMR- participating city.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Retrofit construction work started (whether or not completed), before the CRMP approval will make the project ineligible for an EMR incentive payment.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "engineer",
+          "quote": "Yes, for a multi-unit building, you will need a licensed design professional (engineer).",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "No. Registration does not guarantee funding.",
+          "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit",
+          "verified": true
+        }
+      ],
+      "notes": "Closed at read time: the posted registration window was August 19 through September 30, 2026 (passed by 2026-12-12). One record per building size; a building gets one tier, so the six tiers exclude each other. The page's table reads 'Up to $42,600 + $7,000 in engineering costs' under a header 'Incentive Amount (Inclusive of Engineering Costs)'; it is not clear whether the $7,000 is added or included, so only the base figure is counted. EMR-eligible cities: Albany, Berkeley, Mill Valley, Oakland, San Francisco, San Jose, Beverly Hills, Burbank, Culver City, Los Angeles, Pasadena, Santa Monica, Torrance, West Hollywood. Contractor rule not stated as a list; an engineer is required.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "cannot_combine_with": [],
+      "funding": {
+        "published": false
+      },
+      "program_id": "berkeley-retrofit-grant-construction",
+      "name": "Earthquake retrofit — City of Berkeley Retrofit Grants (construction costs)",
+      "agency": "City of Berkeley",
+      "level": "city",
+      "source_id": "city-berkeley",
+      "amount": {
+        "type": "percent_cost",
+        "value": 40,
+        "unit": "% of construction costs",
+        "cap": 150000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "application form",
+          "at least three photos of the building (FEMA historic preservation review)"
+        ]
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "up to 40% of your construction costs, capped at $150,000",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Retrofit grants from the City of Berkeley are available to multi-family homes of 3+ units, non-residential buildings, hotels/motels, and mixed use buildings. Single-family homes and duplexes are not eligible.",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "You will then submit an application form as well as at least three photos of the building for FEMA's historic preservation review process.",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "combining",
+          "quote": "Transfer tax reductions can be combined with any of the other programs (Earthquake Brace and Bolt, Retrofit Grants Program, or PACE financing).",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        }
+      ],
+      "notes": "Residential scope here is multifamily 3+ units only (the program also serves non-residential, hotel and mixed-use buildings, not indexed). Status unknown: the Retrofit Grants program page (berkeleyca.gov .../retrofit-grants) failed to extract, and the funding page carries no open/closed line. Reimbursement of a portion of costs.",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    },
+    {
+      "goal": "smb_efficiency",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "cannot_combine_with": [],
+      "funding": {
+        "published": false
+      },
+      "program_id": "berkeley-retrofit-grant-design",
+      "name": "Earthquake retrofit — City of Berkeley Retrofit Grants (design costs)",
+      "agency": "City of Berkeley",
+      "level": "city",
+      "source_id": "city-berkeley",
+      "amount": {
+        "type": "percent_cost",
+        "value": 75,
+        "unit": "% of design costs",
+        "cap": 10000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [
+          "application form",
+          "at least three photos of the building (FEMA historic preservation review)"
+        ]
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "You can be reimbursed up to 75% of your design costs, capped at $5,000 or $10,000 depending on building type",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Retrofit grants from the City of Berkeley are available to multi-family homes of 3+ units, non-residential buildings, hotels/motels, and mixed use buildings. Single-family homes and duplexes are not eligible.",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "You will then submit an application form as well as at least three photos of the building for FEMA's historic preservation review process.",
+          "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits",
+          "verified": true
+        }
+      ],
+      "notes": "Cap is $5,000 or $10,000 depending on building type; the page does not say which type gets which, so the higher cap is recorded. Multifamily 3+ units only. Status unknown (see berkeley-retrofit-grant-construction).",
+      "indexed_at": "2026-12-12T22:00:00.000Z"
+    }
+  ]
+}
