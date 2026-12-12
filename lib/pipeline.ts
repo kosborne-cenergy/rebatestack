@@ -11,7 +11,7 @@ import type { ChangeItem, CreditMeter, DiscoveryResult, Program, ProgramIndex, R
 import { buildReport, type StackContext } from "./stack";
 import { Budget } from "./budget";
 import { discover } from "./discover";
-import { news } from "./watch";
+import { news, type NewsTrace } from "./watch";
 import { recheckPrograms } from "./recheck";
 import seedIndex from "../fixtures/program-index.seed.json";
 import registry from "../data/ca-sources.json";
@@ -50,7 +50,7 @@ export interface PipelineDeps {
   stack(input: RunInput, programs: Program[], ctx: StackContext): Report;
   /** Re-read each matched program's pages live. Call onUrl once per page read. */
   recheck(programs: Program[], onUrl: (url: string, ok: boolean) => void, budget: Budget): Promise<RecheckResult>;
-  news(input: RunInput, sources: string[], budget: Budget): Promise<ChangeItem[]>;
+  news(input: RunInput, sources: string[], budget: Budget, trace?: NewsTrace): Promise<ChangeItem[]>;
 }
 
 // ---- Default deps (offline; built only from what is on main) ----
@@ -213,7 +213,11 @@ export async function runHybrid(input: RunInput, emit: Emit, deps: PipelineDeps 
   const fresh = new Map(rc.programs.map((p) => [p.program_id, p]));
   const programs = matched.programs.map((p) => fresh.get(p.program_id) ?? p);
 
-  const news = await stage("news", "Searching announcements from your sources", () => deps.news(input, route.sources, budget), (r) => r.length);
+  const news = await stage("news", "Searching announcements from your sources", () =>
+    deps.news(input, route.sources, budget, {
+      onUrl: (url, ok) => emit({ type: "url", stage: "news", url, ok, t: now() }),
+      onError: (message) => emit({ type: "error", message, t: now() }),
+    }), (r) => r.length);
 
   const m = meter();
   emit({ type: "meter", meter: m, t: now() });
