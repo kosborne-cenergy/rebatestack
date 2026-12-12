@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-12T20:19:51.922Z",
+  "built_at": "2026-12-12T20:34:24.047Z",
   "sources": 4,
   "programs": [
     {
@@ -159,7 +159,6 @@
       "name": "GO ZERO Single Family Rebate",
       "agency": "South Coast AQMD",
       "level": "air_district",
-      "administered_by": "EGIA",
       "goal": "heat_pump",
       "amount": {
         "type": "per_unit",
@@ -175,7 +174,7 @@
         ],
         "income_qualified_only": false
       },
-      "status": "unknown",
+      "status": "open",
       "status_as_of": null,
       "deadline": null,
       "requires_preapproval": false,
@@ -194,7 +193,7 @@
           "serial numbers",
           "finalized permit"
         ],
-        "window": "installed on or after September 4, 2026; from March 2, 2027 only within a 180-day rolling window"
+        "window": "installed on or after September 4, 2026"
       },
       "cannot_combine_with": [],
       "evidence": [
@@ -217,14 +216,38 @@
           "verified": true
         },
         {
-          "field": "contractor",
-          "quote": "There is no contractor registration or enrollment list for GO ZERO.",
+          "field": "application",
+          "quote": "The application requires photos of the old and new units, model numbers, and serial numbers. Rebates will not be approved without finalized permits.",
+          "url": "https://www.aqmd.gov/go-zero",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "A single family building is a residential structure which is designed exclusively as a dwelling for no more than four families.",
           "url": "https://www.aqmd.gov/home/go-zero-faqs",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "earning a rebate up to $2,000 with the GO ZERO incentive program",
+          "url": "https://gozeroprogram.com/",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Below you can access the rebate portal and begin the process",
+          "url": "https://gozeroprogram.com/",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Want to authorize your installation contractor to apply for your rebate and receive the funds on your behalf?",
+          "url": "https://gozeroprogram.com/",
           "verified": true
         }
       ],
-      "notes": "Heat pump HVAC rebate is $500 per unit under 3 tons ($1,000 for 3 tons or more); water heater rebate is $500. Amounts double in overburdened communities. A newsletter says single-family applications closed Sept 4, 2026 when funding ran out, while the main page still shows an application portal for Phase 2, so check the portal. Heat pumps that only replace an AC do not qualify.",
-      "indexed_at": "2026-12-12T20:19:51.922Z",
+      "notes": "Standard rate is $500 per heat pump under 3 tons ($1,000 for 3 tons or more) and $500 per heat pump or solar water heater for water heating; overburdened communities get double. The newsletter says single-family applications closed Sept 4, 2026 when funding ran out, but Phase 2 funding was approved Oct 2, 2026 and the main page still shows the application portal, so current status is unclear.",
+      "indexed_at": "2026-12-12T20:34:24.047Z",
       "source_id": "scaqmd"
     },
     {
