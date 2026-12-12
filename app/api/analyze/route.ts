@@ -13,6 +13,9 @@ function parseInput(u: URL): RunInput | string {
   if (!/^\d{5}$/.test(zip)) return "Enter a 5-digit ZIP code.";
   const n = Number(zip);
   if (n < 90001 || n > 96162) return "California only for now.";
+  // Residential only for Build Day: property owners of homes and rental / multifamily buildings.
+  if ((u.searchParams.get("applicant") ?? "property_owner") !== "property_owner" || u.searchParams.get("property_type") === "commercial")
+    return "Residential only for now: homes and rental or multifamily buildings.";
   return {
     zip,
     goal: (u.searchParams.get("goal") ?? "heat_pump") as RunInput["goal"],

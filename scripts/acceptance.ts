@@ -238,17 +238,15 @@ const TESTS: { id: string; title: string; run: (c: Ctx) => Promise<void> }[] = [
   },
   {
     id: "T4",
-    title: "Anaheim 92805 · business owner · commercial · heat pump",
+    title: "Residential only · business owner / commercial is declined",
     run: async (c) => {
-      const r = await runOnce(c.base, { zip: "92805", goal: "heat_pump", applicant: "business_owner", property_type: "commercial", tier: "standard", mode: c.mode }, 60_000);
-      streamHealthy("T4", r);
-      const rep = finalArrives("T4", r);
-      timing("T4", r, c.live);
-      if (!rep) return;
-      const smb = rep.stack.find((s) => isGoZeroSmallBiz(s.program));
-      check("T4", "GO ZERO small business ($4,000) stacked", !!smb && smb.value === 4000, smb ? `value ${smb.value}` : "absent (Lane D not merged yet?)", true);
-      const ue = unevidenced(rep);
-      check("T4", "every stacked program has evidence", ue.length === 0, ue.length ? `missing: ${ue.join(", ")}` : "");
+      for (const q of [{ applicant: "business_owner", property_type: "single_family" }, { applicant: "property_owner", property_type: "commercial" }]) {
+        const r = await runOnce(c.base, { zip: "92805", goal: "heat_pump", tier: "standard", mode: c.mode, ...q } as never, 10_000);
+        const errEv = r.events.find((e) => e.type === "error") as Extract<RunEvent, { type: "error" }> | undefined;
+        const label = `${q.applicant}/${q.property_type}`;
+        check("T4", `${label}: "residential only" message`, !!errEv && /residential/i.test(errEv.message), errEv ? `"${errEv.message}"` : "no error event");
+        check("T4", `${label}: no report`, !r.anyReport, r.anyReport ? "a report was emitted" : "");
+      }
     },
   },
   {

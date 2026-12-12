@@ -1,6 +1,6 @@
 # RebateStack
 
-**Claude Community × Tavily Build Day, 2026-12-12 · California only · proof of concept**
+**Claude Community × Tavily Build Day, 2026-12-12 · California · residential only · proof of concept**
 
 ## Team: who's doing what
 | Person | GitHub | Lane | Issue | Status |
@@ -15,7 +15,7 @@
 Teammates not yet on a lane: @Vanya123191 (Lane D is open). **To claim one:** comment "taking D" on its issue. Kevin assigns you and updates this table. **One person per lane, and nobody else (human or AI) builds in a claimed lane.**
 
 ## What we're building (one sentence)
-A California **property owner or business owner** enters a ZIP and an upgrade (heat pump, EV charger, efficiency, solar + battery). In seconds RebateStack shows **how much money they can actually get right now**, why, what's closed or ended, who must do the work, and what to do first. Every number links to the official page it came from.
+A California **residential property owner** (a home, or a rental / multifamily building) enters a ZIP and an upgrade (heat pump, EV charger, efficiency, solar + battery). In seconds RebateStack shows **how much money they can actually get right now**, why, what's closed or ended, who must do the work, and what to do first. Every number links to the official page it came from.
 
 ## Why it's different
 We don't search the open web. We keep a **registry of the official California sources** (federal, state, CPUC, county, city, utility, air district: `data/ca-sources.json`), index their programs ahead of time, and **re-check the matched programs live** with Tavily when someone asks. Claude reads and quotes. Code does the math. No number without a verified quote.

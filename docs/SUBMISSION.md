@@ -26,6 +26,14 @@ Rebate money in California is split across federal, state, utility, air district
 - **Code does the math.** Totals, stacking, conflicts and exclusions are plain code with unit tests. Only programs marked open are added up. Closed, reserved and unknown programs are listed with their reason, never summed.
 - **Application answer sheet.** Claude reads a program's own application fields and fills an answer sheet from the customer's answers, with copy buttons. The customer opens the official portal and presses submit themselves. Their answers stay in their browser session.
 
+## 4b. How we differ from existing finders
+Catalogs like DSIRE, Rewiring America's calculator and The Switch Is On already list many programs, including many city and municipal-utility ones. RebateStack adds three things a catalog can't:
+1. **It checks status live.** It re-reads the official page when you ask: it caught GO ZERO Phase 2 opening Nov 6, HEEHRA single-family fully reserved, and SCE's undated "$1,000 TECH" factsheet that TECH's own pages contradict.
+2. **It works out the stack and the traps.** Which programs combine, which one you file yourself (Anaheim's, within a year) and which your contractor files, and rules that kill a rebate (GO ZERO needs a gas furnace replaced and a finalized permit).
+3. **It ends in a plan.** An ordered checklist and links to each program's own approved-contractor finder.
+
+Scope today: California, residential property owners (homes and rental / multifamily buildings).
+
 ## 5. Local impact
 
 Take two Orange County cities under the same air district: Anaheim (92805) and Irvine. A homeowner in each is replacing a gas furnace and AC with a heat pump. In Anaheim, the city utility pays $200 per ton for a qualifying heat pump, and the owner applies within one year of purchase. Both cities can use South Coast AQMD's GO ZERO rebate. Its Phase 1 single-family money ran out on September 4, 2026, and the board approved $60.2 million for Phase 2 on October 2, 2026. GO ZERO only pays when a gas or propane furnace or water heater is replaced. A heat pump that only replaces an AC gets nothing. In Irvine, SCE's factsheet still lists a $1,000 heat pump incentive through TECH Clean California. The factsheet is undated, and TECH's current single-family offering covers only San Fernando Valley ZIPs. RebateStack flags it as a stale page instead of counting it. In both cities, federal HEEHRA rebates are fully reserved for single-family homes, and the federal §25C tax credit ended after December 31, 2025. People still quote both. Same county, same air district, different utility: different money and different paperwork.

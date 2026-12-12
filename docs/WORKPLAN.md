@@ -55,7 +55,7 @@ Next.js App Router + TypeScript, one repo, deploy to Vercel (or localhost for th
 1. **Anaheim 92805**, property owner, single-family, heat pump replacing gas furnace + AC: real Tavily calls in the trace; APU + GO ZERO stacked with quotes; GO ZERO Phase 2 in New for you; HEEHRA and federal §25C shown as closed / ended.
 2. **Irvine 92618**, same inputs: GO ZERO only; SCE's stale "$1,000 TECH" line flagged; the contrast with Anaheim is obvious.
 3. **A ZIP we didn't script** (e.g. 95814 or 92101): no crash, real citations, the address notice when the ZIP may include unincorporated land, and "unknown" where a fact isn't found.
-4. **Business owner, commercial, heat pump water heater:** GO ZERO small business ($4,000, replacing gas / propane only) and the landlord sign-off note when the space is leased.
+4. **Residential only:** a business-owner or commercial request gets a polite "Residential only for now" message and no report (scope cut at 11:45).
 5. **Bad input** (10001, abcde): instant "California only" / "5-digit ZIP" message, zero API calls.
 6. **Links + Wi-Fi:** 3 citation links and 1 contractor button open real pages; flipping to Cached replays instantly.
 

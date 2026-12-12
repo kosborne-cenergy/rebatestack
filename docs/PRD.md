@@ -3,7 +3,7 @@
 2026-12-12 · v1.3 (frozen) for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 > ## Build this (read first: 60 seconds)
-> - **Customer:** a California **property owner or business owner**. **Input:** ZIP + goal + three toggles (who you are · property type · Standard / Income-qualified).
+> - **Customer (cut to residential at 11:45):** a California **residential property owner** (home, or rental / multifamily building); business / commercial is out of scope today. **Input:** ZIP + goal + three toggles (who you are · property type · Standard / Income-qualified).
 > - **Data:** a registry of official CA sources (`data/ca-sources.json`) → mapped and extracted ahead of time into a program index. **No open-web search.**
 > - **Query (`hybrid`, the default):** filter the index (≤2 s answer) → re-check the matched 3–8 pages live with Tavily `/extract` + one `/search` restricted to the ZIP's sources (≤20 s) → update the cards.
 > - **Output:** total by level, Open / Excluded / Closed cards with quotes, contractor rule + who files, New for you, an ordered checklist. Claude quotes; **code does the math**.
