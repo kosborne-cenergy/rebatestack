@@ -247,7 +247,14 @@ export function normUrl(url: string): string {
 
 // Translated copies of the same page (ladwp.com/fil/..., /zh-hant/...): same program, so never "new".
 const LOCALE_PREFIX = /^\/(es|fil|tl|zh|zh-hant|zh-hans|zh-tw|zh-cn|ko|vi|ru|hy|ar|fa|ja|km|pa|th|hi)(\/|$)/i;
-const isLocaleCopy = (url: string): boolean => LOCALE_PREFIX.test(pathOf(url));
+export const isLocaleCopy = (url: string): boolean => LOCALE_PREFIX.test(pathOf(url));
+
+/** Files rather than web pages: PDFs / Office docs, plus download handlers that hide the extension
+ *  (energy.ca.gov /filebrowser/download/123, CivicPlus /DocumentCenter/View/123, SMUD .ashx). */
+export const isDocument = (url: string): boolean => {
+  const p = pathOf(url).split("?")[0];
+  return /\.(pdf|docx?|xlsx?|pptx?|ashx)$/i.test(p) || /\/(filebrowser\/)?download\//i.test(p) || /\/DocumentCenter\/View\//i.test(p);
+};
 
 /** Build a snapshot's page list: seed URLs first (always kept), then mapped URLs that match a path pattern.
  *  Deduped (www / trailing slash / http), translated copies dropped. Stamps first_seen/last_seen = `now`. */

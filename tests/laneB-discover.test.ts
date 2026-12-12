@@ -5,7 +5,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { discover } from "../lib/discover";
-import { classifyHit, news, storedChanges } from "../lib/watch";
+import { classifyHit, news, showInTrace, storedChanges } from "../lib/watch";
 import { Budget } from "../lib/budget";
 import { runHybrid, defaultDeps } from "../lib/pipeline";
 import type { RunInput } from "../lib/types";
@@ -207,6 +207,7 @@ test("news trace: replayed 92805 search reports every result page; budget refusa
     const items = await news(base, r.sources, new Budget({ runId: "t", kind: "query" }), { onUrl: (u, ok) => ok && urls.push(u), onError: (m) => errors.push(m) });
     assert.ok(urls.length > 0, "search results reported");
     assert.ok(urls.every((u) => /^https?:\/\//.test(u)));
+    assert.ok(urls.every(showInTrace), "no PDFs or translated copies in the trace");
     assert.deepEqual(errors, []);
     assert.ok(items.some((c) => c.source_id === "scaqmd"));
     // Run cap 0: the search is refused, the trace says why, stored items still come back.
@@ -220,4 +221,24 @@ test("news trace: replayed 92805 search reports every result page; budget refusa
     delete process.env.TAVILY_FIXTURE_DIR;
     delete process.env.TAVILY_RUN_CAP;
   }
+});
+
+test("showInTrace: drops translated copies and documents, keeps normal pages", () => {
+  for (const u of [
+    "https://www.pge.com/es/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+    "https://ladwp.com/zh-hant/residential-services/assistance-programs",
+    "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2026-01710.pdf",
+    "https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf",
+    "https://techcleanca.com/documents/5812/ContractorProjectData_2026-11-10.xlsx",
+    "https://example.gov/Flyer.PDF?v=2",
+    "https://www.energy.ca.gov/filebrowser/download/10058?fid=10058",
+    "https://www.anaheim.net/DocumentCenter/View/70621/Home-Incentives-Program-Application",
+    "https://www.smud.org/-/media/Documents/Business-Solutions-and-Rebates/Express-Energy-Solutions-EES/EES-Procedures-Manual-and-Rebates.ashx",
+  ]) assert.equal(showInTrace(u), false, u);
+  for (const u of [
+    "https://cpuc.ca.gov/news-and-updates/all-news/cpuc-provides-additional-incentives-and-framework-for-electric-heat-pump-water-heater-program",
+    "https://techcleanca.com/about/news/new-electrification-incentives-available-in-san-fernando-valley-residents",
+    "https://www.energy.ca.gov/data-reports/all-publications/energy-research-and-development-reports",
+    "https://www.espanol.example.gov/rebates", // "es" inside a word, not a locale prefix
+  ]) assert.equal(showInTrace(u), true, u);
 });
