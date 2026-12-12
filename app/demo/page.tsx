@@ -53,7 +53,11 @@ export default function DemoPage() {
     setView(v);
   };
 
-  const go = (next: RunInput = input, m: AnalysisMode = mode) => run(next, { mode: m });
+  const [ranMode, setRanMode] = useState<AnalysisMode>(mode);
+  const go = (next: RunInput = input, m: AnalysisMode = mode) => {
+    setRanMode(m);
+    run(next, { mode: m });
+  };
   const report = state.report;
   const running = state.status === "running";
   const neighbor = report ? NEIGHBOR[report.input.zip] : undefined;
@@ -165,7 +169,7 @@ export default function DemoPage() {
 
             {report && (
               <>
-                <Hero report={report} final={state.reportFinal} />
+                <Hero report={report} final={state.reportFinal} recorded={ranMode === "cached"} />
                 <MoneyStack by_level={report.by_level} total={report.total} />
                 <WhoServes report={report} />
                 <YourMoney

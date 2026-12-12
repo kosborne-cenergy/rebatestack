@@ -11,6 +11,7 @@ import {
   money,
   newForYouGroups,
   programCards,
+  timeLabel,
   trapCards,
   AGENCY_LEVEL_LABEL,
   type NewItem,
@@ -26,8 +27,13 @@ const TRAP_TAG: Record<TrapLabel, string> = {
   "Amount not verified": "check",
 };
 
-export function Hero({ report, final }: { report: Report; final: boolean }) {
+export function Hero({ report, final, recorded = false }: { report: Report; final: boolean; recorded?: boolean }) {
   const h = heroLine(report, final);
+  // Cached mode replays a recorded run: its re-check happened when it was recorded, not now. Say when.
+  if (recorded && h.sub.endsWith("re-checked live")) {
+    const at = report.stack.map((x) => x.program.recheck?.at).filter((a): a is string => !!a).sort().pop();
+    h.sub = `${h.sub}${at ? ` at ${timeLabel(at)}` : ""} (recorded run)`;
+  }
   return (
     <section className="hero" aria-live="polite">
       <div className="big">{h.text}</div>
