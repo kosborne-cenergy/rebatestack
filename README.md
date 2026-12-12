@@ -1,5 +1,8 @@
 # RebateStack
 
+**▶ Live app: https://rebatestack-460820468381.us-west1.run.app** (Google Cloud Run · live Tavily + Claude)
+
+
 **Claude Community × Tavily Build Day, 2026-12-12 · California · residential only · proof of concept**
 
 ## Team: who's doing what
