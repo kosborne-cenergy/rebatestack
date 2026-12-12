@@ -109,9 +109,15 @@ export function filterDiscovered(hits: SearchHit[], registryDomains: string[], c
     if (isDocument(h.url) || /\.pdf(\?|#|$)/i.test(h.url)) continue;
     const host = hostname(h.url);
     if (!isOfficialHost(host, registryDomains)) continue;
+    // Catalog/listing pages (e.g. a single car model's taxonomy page) aren't programs.
+    if (/\/(taxonomy|tag|tags|category|search)\//i.test(h.url)) continue;
     const key = normUrl(h.url);
-    if (seen.has(key)) continue;
+    // CivicPlus-style city sites serve one page at several slugs (/593/Personal-EV-Charger-Rebate, /593/Private-EV-...): key on host + numeric page id.
+    const civic = new URL(h.url).pathname.match(/^\/(\d+)\//);
+    const pageKey = civic ? `${host.replace(/^www\./, "")}/${civic[1]}` : key;
+    if (seen.has(key) || seen.has(pageKey)) continue;
     seen.add(key);
+    seen.add(pageKey);
     const text = (h.content ?? "").replace(/\s+/g, " ").trim();
     const snippet = text.length > 220 ? `${text.slice(0, 219).trimEnd()}…` : text;
     const domain = host;
