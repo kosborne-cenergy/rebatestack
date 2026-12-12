@@ -9,7 +9,8 @@
     "program_paths": "select_paths regexes for rebate/program pages",
     "announcement_paths": "select_paths regexes for news/press/program-update pages (the 'what is new' watch)",
     "seed_urls": "known starting pages, filled in on Build Day",
-    "verified": "false until confirmed live"
+    "verified": "false until confirmed live",
+    "contractor_paths": "select_paths regexes for approved/participating contractor finders, contractor enrollment + training pages, and how-to-apply / application portal pages"
   },
   "sources": [
     {
@@ -37,7 +38,15 @@
       "seed_urls": [
         "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb"
       ],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "doe-home-rebates",
@@ -60,7 +69,15 @@
       ],
       "role": "Federal money delivered through the state (HEEHRA / HOMES via the CEC): label as 'federal funds, state-administered'",
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "usda-reap",
@@ -81,7 +98,15 @@
       ],
       "role": "Rural small-business renewable/efficiency grants (eligibility is rural-area-based)",
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "cpuc",
@@ -111,7 +136,15 @@
       ],
       "seed_urls": [],
       "verified": false,
-      "role": "Regulator: approves and funds utility programs (EE, SGIP, EV, low-income). New programs and budget changes appear here first via decisions + news, so it feeds the what's-new watch."
+      "role": "Regulator: approves and funds utility programs (EE, SGIP, EV, low-income). New programs and budget changes appear here first via decisions + news, so it feeds the what's-new watch.",
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "cec",
@@ -135,7 +168,15 @@
         "/.*announce.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "tech-clean-ca",
@@ -156,7 +197,15 @@
         "/.*update.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "carb",
@@ -177,7 +226,15 @@
         "/news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "energy-upgrade-ca",
@@ -203,7 +260,15 @@
       ],
       "role": "Statewide CPUC-funded hub that lists programs; useful for discovering programs to add",
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "golden-state-rebates",
@@ -224,7 +289,15 @@
       ],
       "role": "Statewide instant/retail rebates (check which products and utilities it covers)",
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "socalren",
@@ -247,7 +320,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "bayren",
@@ -279,7 +360,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "3c-ren",
@@ -304,7 +393,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "la-county",
@@ -330,7 +427,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "orange-county",
@@ -356,7 +461,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "sacramento-county",
@@ -382,7 +495,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "city-los-angeles",
@@ -408,7 +529,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "city-irvine",
@@ -434,7 +563,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "city-anaheim",
@@ -457,7 +594,15 @@
       ],
       "note": "Same domain as anaheim-pu; this entry is the city's non-utility business programs",
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "city-sacramento",
@@ -483,7 +628,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "sf-environment",
@@ -509,7 +662,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "pge",
@@ -534,7 +695,15 @@
         "/.*newsroom.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "sce",
@@ -559,7 +728,15 @@
         "/.*energized.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "sdge",
@@ -586,7 +763,15 @@
         "/.*newsroom.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "socalgas",
@@ -608,7 +793,15 @@
         "/.*newsroom.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "ladwp",
@@ -633,7 +826,15 @@
         "/.*press.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "smud",
@@ -658,7 +859,15 @@
         "/.*media.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "anaheim-pu",
@@ -682,7 +891,15 @@
         "/.*CivicAlerts.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "scaqmd",
@@ -710,7 +927,15 @@
         "/.*press.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "baaqmd",
@@ -743,7 +968,15 @@
         "/.*press.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "valleyair",
@@ -774,7 +1007,15 @@
         "/.*press.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     },
     {
       "id": "sacmetro-aqmd",
@@ -796,7 +1037,15 @@
         "/.*news.*"
       ],
       "seed_urls": [],
-      "verified": false
+      "verified": false,
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ]
     }
   ],
   "_layers_rule": "Every ZIP is checked at four government levels (federal, state, county, city), plus the regulator (CPUC) that approves and funds utility programs, the program administrators it authorizes (regional energy networks, statewide programs), and whoever delivers power/gas and regulates air there (utility, CCA, air district). City and county entries are added per demo ZIP on Build Day."

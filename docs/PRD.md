@@ -1,6 +1,6 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.7 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v0.8 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 1. One-line pitch
 
@@ -75,10 +75,12 @@ Presets instead of free text keep every search query sharp, and an odd input can
 ## 6. Output (right panel)
 
 1. **Hero number:** total estimated stack (open programs only), **split by level: Federal · State · County · City · Utility / air district**. A level with nothing open shows "$0 (checked)", so the person knows it was looked at, not skipped. Plus the count of agencies and pages checked.
-2. **Stackable and open:** one card per program with the amount, the agency level (city / county / utility / air district / state), the key condition (e.g. "reserve before installation") and a source chip with favicon.
+2. **Stackable and open:** one card per program with the amount, the agency level, the key condition (e.g. "reserve before installation") and a source chip with favicon. Each card also shows **who does the work and who files**:
+   - **Contractor:** "approved contractor required" (plus "program-trained" when the program says so), "any licensed contractor" or "self-install OK", with a **Find an approved contractor** button that opens the program's **own** contractor finder. We link to the official list. We never copy it into our own directory or rank contractors: the program decides who qualifies, and its list stays current.
+   - **Application:** who submits it (contractor / you / either), the portal link, the documents needed (final permit, before/after photos, invoice, income proof) and the time window ("within 1 year of purchase", "reserve before install").
 3. **Excluded (conflict or ineligible):** programs that exist but lose to a better pick or fail a toggle, each with the verbatim clause that excludes it.
 4. **Closed, waitlisted or status unknown:** never counted in the total. "Unknown" is shown honestly rather than guessed.
-5. **Claim checklist:** the order of steps that keeps the money (contractor certification → pre-install reservation → install → receipt upload).
+5. **Claim checklist:** the order of steps that keeps the money, built from each program's application facts. For example: pick a contractor approved by *every* program you're stacking → reserve / pre-approve where required → install with permit → collect photos + invoice → contractor or you submit, per program. When stacked programs need different contractors or different filers, the checklist says so; that's a common way people lose money.
 6. **New for you:** announcements and program changes from this person's sources since the last refresh (new program, reopened, amount changed, closing soon), filtered to their goal and profile, each with its date and link.
 7. **Footer:** "Estimates from official pages read at [timestamp]. Sources last refreshed [timestamp]. Confirm with each program before buying."
 
@@ -149,6 +151,8 @@ Rough cost: ~26 sources × ~10 program pages ≈ 260 extracts ≈ 100–120 Tavi
   "evidence": [ { "field": "amount", "quote": "verbatim text", "url": "https://..." } ]
 }
 ```
+
+Contractor and application fields come from each source's `contractor_paths` pages (approved-contractor finder, enrollment/training, how-to-apply). Each field carries its own evidence quote. If a page doesn't say, the field is `unknown`, never guessed.
 
 **Quote check (cheap, high trust):** after step 5, code confirms that each evidence quote appears in the extracted text of its URL. A field whose quote is not found drops to "unknown" and never enters the total.
 

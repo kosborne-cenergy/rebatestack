@@ -71,6 +71,19 @@ export interface Program {
   status_as_of: string | null; // YYYY-MM-DD
   deadline: string | null;
   requires_preapproval: boolean;
+  // Who does the work and who files (PRD §6 card + §8). Each field backed by Evidence when stated.
+  contractor: {
+    required: "approved_list" | "licensed_any" | "self_install_ok" | "unknown";
+    training_required?: boolean; // program says contractors must complete its training/enrollment
+    finder_url?: string; // the program's OWN approved-contractor search/list; we link, never copy or rank
+    names?: string[]; // only when the program publishes a short static list on its page
+  };
+  application: {
+    who_submits: "contractor" | "customer" | "either" | "unknown";
+    portal_url?: string;
+    documents: string[]; // e.g. "final permit", "before/after photos", "invoice", "income verification"
+    window?: string; // e.g. "within 1 year of purchase", "reserve before install"
+  };
   cannot_combine_with: string[]; // program_ids
   evidence: Evidence[];
   indexed_at?: string; // ISO; set by scripts/build-index.ts (Path 1)
