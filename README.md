@@ -10,7 +10,7 @@
 | Gwyn | _(add username)_ | **F**: graphics | [#6](../../issues/6) | starting |
 | Josh | @jvillama | **B**: sources + Tavily | [#2](../../issues/2) | starting |
 | _open_ | | **D**: stacking + answer key + demo script | [#4](../../issues/4) | open: claim it |
-| lmsieu | @lmsieu | **E**: UI | [#5](../../issues/5) | starting |
+| Lily | @lmsieu | **E**: UI · **demo speaker** | [#5](../../issues/5) | building; speaks `docs/DEMO.md` at the 1:25 recording |
 
 Teammates not yet on a lane: @Vanya123191 (Lane D is open). **To claim one:** comment "taking D" on its issue. Kevin assigns you and updates this table. **One person per lane, and nobody else (human or AI) builds in a claimed lane.**
 

@@ -48,7 +48,7 @@ Next.js App Router + TypeScript, one repo, deploy to Vercel (or localhost for th
 | 11:50 | 2-minute check-in: anyone blocked more than 5 minutes tells Kevin |
 | **12:15** | **Merge gate:** PRs merged one at a time, B → C → D → E → F, typecheck after each |
 | 12:50 | Acceptance tests below, as a team |
-| **1:25** | **Code freeze.** No logic commits after this |
+| **1:25** | **Code freeze.** No logic commits after this. Lily speaks `docs/DEMO.md`, Kevin drives the browser |
 | 1:55 | Video recorded and submitted |
 
 ## Acceptance tests (all six must pass by 1:25)
