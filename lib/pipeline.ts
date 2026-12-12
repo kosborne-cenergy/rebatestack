@@ -16,7 +16,7 @@ import { discover } from "./discover";
 import { news, type NewsTrace } from "./watch";
 import { recheckProgramsWithPages } from "./recheck";
 import { applyVerdicts, claudeVerify, type ClaudeVerdict, type VerifyPage } from "./claudeVerify";
-import { programIndex, type IndexedProgram } from "./programIndex";
+import { programIndex, upgradeKind, type IndexedProgram } from "./programIndex";
 import { findLivePrograms, type KnownProgram } from "./liveFinder";
 import { checkReport, normName } from "./invariants";
 import registry from "../data/ca-sources.json";
@@ -140,11 +140,16 @@ export function withLivePrograms(
   const known = knownPrograms(first);
   const seen = new Set<string>();
   const add: Program[] = [];
+  // One home has one water heater and one HVAC system: a live find may not add a second program of the same
+  // kind from the same agency (2026-12-12: SMUD gas-to-electric AND electric-to-electric water heater both landed).
+  const slot = (q: Program) => `${normName(q.agency)}|${upgradeKind(q)}`;
+  const taken = new Set(first.stack.map((s) => slot(s.program)));
   for (const p of live) {
     const key = `${normName(p.agency)}|${normName(p.name)}`;
-    if (seen.has(key) || seen.has(p.program_id) || !liveAddable(p, input, known)) continue;
+    if (seen.has(key) || seen.has(p.program_id) || taken.has(slot(p)) || !liveAddable(p, input, known)) continue;
     seen.add(key);
     seen.add(p.program_id);
+    taken.add(slot(p));
     add.push({ ...p, recheck: { at, result: "confirmed", note: LIVEFIND_NOTE } });
   }
   if (add.length === 0) return null;
