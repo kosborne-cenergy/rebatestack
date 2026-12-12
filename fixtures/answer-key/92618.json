@@ -1,0 +1,70 @@
+{
+  "scenario": "Irvine 92618, same inputs as 92805",
+  "input": {
+    "zip": "92618",
+    "goal": "heat_pump",
+    "applicant": "property_owner",
+    "property_type": "single_family",
+    "tier": "standard"
+  },
+  "assumptions": {
+    "tons": 3,
+    "assumed_project_cost": 15000
+  },
+  "expected": {
+    "total": 1000,
+    "math": "GO ZERO $1,000 only",
+    "stack": [
+      {
+        "program_id": "aqmd-go-zero-sf",
+        "agency": "South Coast AQMD",
+        "level": "air_district",
+        "value": 1000,
+        "amount": {
+          "type": "fixed",
+          "value": 1000,
+          "unit": "system (3+ tons; $500 under 3 tons)"
+        },
+        "contractor": "licensed_any",
+        "who_submits": "unknown",
+        "quote": "Rebates will range from $500 to $1,000 for most single-family households",
+        "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding"
+      }
+    ],
+    "excluded": [
+      {
+        "program_id": "tech-sce-hvac",
+        "reason": "closed",
+        "quote": "$20 million dollars of single-family incentives are now available to residents in the San Fernando Valley impacted by the Aliso Canyon gas storage facility",
+        "url": "https://techcleanca.com/incentives/sanfernandovalley/"
+      },
+      {
+        "program_id": "heehra-sf",
+        "reason": "closed",
+        "quote": "As of February 24, 2026, HEEHRA single-family rebates are fully reserved for projects statewide.",
+        "url": "https://techcleanca.com/incentives/heehrarebates/"
+      },
+      {
+        "program_id": "irs-25c",
+        "reason": "closed",
+        "quote": "will not be allowed for any property placed in service after December 31, 2025.",
+        "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb"
+      }
+    ],
+    "by_level": {
+      "federal": 0,
+      "state": 0,
+      "county": 0,
+      "city": 0,
+      "utility_air": 1000
+    },
+    "trap": "tech-sce-hvac: SCE's undated factsheet advertises $1,000 TECH; TECH's open single-family offering covers San Fernando Valley ZIPs only. Excluded, never counted.",
+    "nothing_open_at": [
+      "federal",
+      "state",
+      "county",
+      "city"
+    ]
+  },
+  "source": "docs/VERIFIED_FACTS.md Update 2"
+}
