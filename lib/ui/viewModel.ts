@@ -320,7 +320,7 @@ export interface TrapGroup {
 export function trapCards(report: Report): TrapGroup[] {
   const groups = new Map<TrapLabel, TrapCard[]>(TRAP_ORDER.map((l) => [l, []]));
   for (const e of report.excluded) {
-    const noDollar = e.reason === "no_verified_amount" && NO_DOLLAR_BENEFIT.test(String((e.program as { notes?: string }).notes ?? ""));
+    const noDollar = (e.reason === "no_verified_amount" || e.reason === "unknown_status") && NO_DOLLAR_BENEFIT.test(String((e.program as { notes?: string }).notes ?? ""));
     const label: TrapLabel = noDollar ? "No cost / financing" : REASON_LABEL[e.reason];
     groups.get(label)!.push({
       id: e.program.program_id,
