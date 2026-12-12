@@ -1,0 +1,63 @@
+{
+  "scenario": "Anaheim 92805, business owner, commercial (leased), heat pump water heater replacing gas",
+  "input": {
+    "zip": "92805",
+    "goal": "heat_pump",
+    "applicant": "business_owner",
+    "property_type": "commercial",
+    "tier": "standard"
+  },
+  "assumptions": {
+    "tons": 3,
+    "assumed_project_cost": 15000
+  },
+  "programs_input": "fixtures/answer-key/programs-business-92805.json",
+  "expected": {
+    "total": 4000,
+    "math": "GO ZERO small business $4,000 per system, one per business",
+    "stack": [
+      {
+        "program_id": "aqmd-go-zero-smb",
+        "agency": "South Coast AQMD",
+        "level": "air_district",
+        "value": 4000,
+        "amount": {
+          "type": "fixed",
+          "value": 4000,
+          "unit": "system (one per business)"
+        },
+        "contractor": "unknown",
+        "who_submits": "unknown",
+        "quote": "Small businesses can still apply for rebates of $4,000 per qualifying heat pump system.",
+        "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding"
+      }
+    ],
+    "excluded": [
+      {
+        "program_id": "apu-heat-pump",
+        "reason": "ineligible"
+      },
+      {
+        "program_id": "aqmd-go-zero-sf",
+        "reason": "ineligible"
+      },
+      {
+        "program_id": "heehra-sf",
+        "reason": "closed"
+      },
+      {
+        "program_id": "irs-25c",
+        "reason": "closed"
+      }
+    ],
+    "by_level": {
+      "federal": 0,
+      "state": 0,
+      "county": 0,
+      "city": 0,
+      "utility_air": 4000
+    },
+    "landlord_signoff": true
+  },
+  "source": "docs/VERIFIED_FACTS.md Update 2 (GO ZERO small business = heat pump water heater replacing gas/propane only, one per business); amount quote from the AQMD Oct-Dec 2026 newsletter"
+}
