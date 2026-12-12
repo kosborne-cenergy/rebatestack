@@ -126,12 +126,13 @@ export interface Excluded {
 // ---- Lane B: the "what's new" watch (registry refresh diff + restricted news search) ----
 export interface ChangeItem {
   source_id: string; // data/ca-sources.json id
-  kind: "new_program" | "reopened" | "waitlisted" | "closed" | "amount_changed" | "announcement";
+  kind: "new_program" | "reopened" | "upcoming" | "waitlisted" | "closed" | "amount_changed" | "announcement"; // UI groups: Just opened (new_program, reopened) · Coming soon (upcoming) · Closed (closed, waitlisted)
   title: string;
   url: string;
   date: string | null; // YYYY-MM-DD from the page, or first-seen date
   first_seen: string; // ISO timestamp of the refresh that found it
   goals: Goal[]; // which presets it touches; used to filter "New for you"
+  discovered?: boolean; // true when found by the live gap-fill search, not the registry (a candidate source to add)
   quote?: string; // verbatim line that shows the change
 }
 
