@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor and retailer approval cadence</title>
+<meta name="claude:search" content="An infographic of how rebate programs approve contractors and retailers over a program year. Three lanes on a January to December timeline show contractors enrolling on a rolling basis with yearly re-certification, retailers signing up at the program-year reset with product lists updating through the year, and January budget or implementer changes that can force re-enrollment. Warm sunset-orange and cream, rounded friendly type, like a swimlane timeline slide.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#1a120d);--ink:light-dark(#3a2116,#fbeee2);--soft:light-dark(#7a5a48,#cdb3a0);--line:light-dark(#f1dccb,#4a3324);--card:light-dark(#ffffff,#24170f);
+--c1:light-dark(#ff7a3d,#ff925c);--c2:light-dark(#e0a100,#ffc94d);--c3:light-dark(#c2410c,#ff8a6a);--app:light-dark(#3a2116,#ffe6d2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,"Trebuchet MS",system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(160deg,light-dark(#ffb25c,#5a2a10),light-dark(#ff8a4c,#4a1f10) 60%);padding:clamp(24px,4vw,44px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.05;font-weight:800;margin:0 0 10px}
+header p{margin:0;font-size:clamp(17px,1.8vw,20px);max-width:44em}
+main{overflow-x:clip;padding:clamp(20px,3vw,36px) max(5vw,16px)}
+.months{display:grid;grid-template-columns:190px repeat(12,minmax(0,1fr));font-size:14px;color:var(--soft);font-weight:700;margin-bottom:6px}
+.months span{text-align:center}
+.lane{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;gap:0;padding:14px 0;border-top:2px solid var(--line)}
+.who{display:flex;gap:10px;align-items:center;padding-right:12px}
+.who svg{flex:none}
+.who b{font-size:20px;font-weight:800;line-height:1.1}
+.who small{display:block;font-size:14px;color:var(--soft);font-weight:600}
+.track{position:relative;height:92px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/12 - 1px),var(--line) calc(100%/12 - 1px) calc(100%/12));border-radius:12px}
+.bar{position:absolute;top:30px;height:32px;border-radius:99px;display:flex;align-items:center;padding:0 14px;font-weight:800;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden}
+.pin{position:absolute;top:8px;width:0;height:76px;border-left:3px dashed currentColor}
+.pin span{position:absolute;top:-4px;left:8px;max-width:9em;font-size:13px;font-weight:800;white-space:nowrap;background:var(--bg);padding:0 4px;border-radius:6px}
+.tick{position:absolute;top:30px;width:32px;height:32px;margin-left:-16px;border-radius:50%;border:3px solid var(--bg);display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px}
+.note{grid-column:2;font-size:15px;color:var(--ink);margin-top:8px}
+i{font-style:normal}.S{display:none}
+.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}
+.t1{color:var(--c1)}.t2{color:var(--c2)}.t3{color:var(--c3)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.cols div{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px 18px}
+.cols h2{font-size:20px;font-weight:800;margin:0 0 4px}
+.cols p{margin:0;font-size:16px}
+.big{font-size:30px;font-weight:800;line-height:1.1;display:block;margin-bottom:4px}
+.app{margin-top:18px;background:var(--app);color:var(--bg);border-radius:20px;padding:18px 22px;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:12px 26px;align-items:center}
+.app b{font-size:22px;font-weight:800}
+.app span{font-size:16px}
+.app em{font-style:normal;font-weight:800;display:block;font-size:18px}
+.fine{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:760px){
+ .months{display:none}
+ .lane{grid-template-columns:minmax(0,1fr)}
+ .who{margin-bottom:10px}
+ .track{height:86px}
+ .note{grid-column:1}
+ .bar{font-size:13px;padding:0 10px;white-space:normal;line-height:1.1}.tick{width:26px;height:26px;margin-left:-13px;top:33px}.pin span{white-space:normal;font-size:12px}.track{overflow:hidden}.L{display:none}.S{display:inline}.bar{white-space:nowrap}.pin span{white-space:nowrap}
+ .cols{grid-template-columns:minmax(0,1fr)}
+ .app{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <h1>Contractors are approved all year. Retailers sign up once a year.</h1>
+ <p>How rebate programs approve the people who sell and install the upgrades, across one program year.</p>
+</div></header>
+<main><div class="wrap">
+ <div class="months" aria-hidden="true"><span></span><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+
+ <section class="lane">
+  <div class="who"><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--c1)"/><path d="M7 17l5-5M14 6l4 4-3 3-4-4z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><div><b>Contractors</b><small>Rolling enrollment</small></div></div>
+  <div class="track">
+   <div class="bar c1" style="left:0;right:0"><i class="L">Apply any time: license, insurance, program training</i><i class="S">Apply any time</i></div>
+   <div class="tick c1" style="left:52%">✓</div>
+   <div class="tick c1" style="left:66%">✓</div>
+   <div class="tick c1" style="left:80%">✓</div>
+   <div class="pin t1" style="left:93%"><span style="left:auto;right:8px;text-align:right"><i class="L">Re-certify yearly</i><i class="S">Renew</i></span></div>
+  </div>
+  <p class="note">Each check mark is a new contractor approved, usually a few weeks after applying. Contractors can also be removed at any time for quality or paperwork problems, so the approved list keeps changing.</p>
+ </section>
+
+ <section class="lane">
+  <div class="who"><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--c2)"/><path d="M6 9h12l-1.2 7H7.2z M9.5 9V8a2.5 2.5 0 0 1 5 0v1" fill="none" stroke="#fff" stroke-width="2"/></svg><div><b>Retailers</b><small>Yearly sign-up window</small></div></div>
+  <div class="track">
+   <div class="bar c2" style="left:0;width:calc(100%/12*1.5)"><i class="L">Sign up</i><i class="S">Join</i></div>
+   <div class="pin t2" style="left:30%"><span><i class="L">Product list update</i><i class="S">Products</i></span></div>
+   <div class="pin t2" style="left:62%"><span><i class="L">Product list update</i><i class="S">Products</i></span></div>
+  </div>
+  <p class="note">Stores join as participating retailers, often through the program's outside implementer, when the program year resets or a new program starts. The list of qualifying products changes more often than the list of stores.</p>
+ </section>
+
+ <section class="lane">
+  <div class="who"><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--c3)"/><path d="M7 12a5 5 0 0 1 9-3M17 12a5 5 0 0 1-9 3M16 5v4h-4M8 19v-4h4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><div><b>Program resets</b><small>Often in January</small></div></div>
+  <div class="track">
+   <div class="pin t3" style="left:1%"><span><i class="L">New budget or new implementer</i><i class="S">New budget</i></span></div>
+   <div class="bar c3" style="left:2%;width:calc(100%/12*3.2)"><i class="L">Everyone may re-enroll</i><i class="S">Re-enroll</i></div>
+  </div>
+  <p class="note">When a program gets a new year's budget or a new company to run it, contractors and retailers may have to sign up again, even if they were approved last year.</p>
+ </section>
+
+ <div class="cols">
+  <div><span class="big t1">A few weeks</span><h2>to approve a contractor</h2><p>License, insurance and training checked. Renewed every year.</p></div>
+  <div><span class="big t2">Once a year</span><h2>for most retailer sign-ups</h2><p>Qualifying products are updated more often than that.</p></div>
+  <div><span class="big t3">Any day</span><h2>a contractor can be dropped</h2><p>So a list saved last month can already be wrong.</p></div>
+ </div>
+
+ <div class="app">
+  <b>What our app does</b>
+  <span><em>Weekly refresh</em>Contractor lists re-checked every week with Tavily.</span>
+  <span><em>Live link</em>Every program links to its own "find a contractor" page as the source of truth.</span>
+  <span><em>Check on tap</em>Funding and status checked again when someone opens a program.</span>
+ </div>
+ <p class="fine">General pattern across California utility and state programs. Timing differs by program; confirm with each program before quoting it.</p>
+</div></main>
+</body>
+</html>
