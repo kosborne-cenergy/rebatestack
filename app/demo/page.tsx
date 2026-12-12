@@ -1,7 +1,7 @@
 "use client";
 // Fallback demo screen (Lane E support). Lily's "/" stays the primary page; this route ports her
 // prototype's look (PR #16) and wires it to the real /api/analyze stream through the merged lib/ui helpers.
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { RunInput } from "@/lib/types";
 import { useAnalysis, type AnalysisMode } from "@/lib/ui/useAnalysis";
 import { usePlan } from "@/lib/ui/usePlan";
@@ -11,6 +11,15 @@ import { TraceRail } from "./_components/TraceRail";
 import { Wordmark, MoneyStack } from "@/components/graphics";
 import { ApprovalCadence, Footer, Hero, NewForYou, Traps, WhoServes, YourMoney, YourPlan } from "./_components/Verdict";
 import { PlanDrawer } from "./_components/PlanDrawer";
+import { Applications, ApplicationsHead } from "./_components/Applications";
+import { ContractorHead, ContractorView } from "./_components/ContractorView";
+
+type View = "find" | "applications" | "contractor";
+const VIEWS: [View, string][] = [
+  ["find", "Find rebates"],
+  ["applications", "My applications"],
+  ["contractor", "Contractor portal"],
+];
 
 const DEFAULT_INPUT: RunInput = {
   zip: "92805",
@@ -27,7 +36,22 @@ export default function DemoPage() {
   const [mode, setMode] = useState<AnalysisMode>("hybrid");
   const [drawer, setDrawer] = useState(false);
   const { state, run } = useAnalysis();
-  const { plan, totals, track, untrack, setStatus } = usePlan();
+  const { plan, totals, track, untrack, setStatus, toggleDoc } = usePlan();
+  const [view, setView] = useState<View>("find");
+  // Tabs follow the URL hash (#applications, #contractor) like Lily's prototype.
+  useEffect(() => {
+    const sync = () => {
+      const h = window.location.hash.slice(1);
+      setView(h === "applications" || h === "contractor" ? h : "find");
+    };
+    sync();
+    window.addEventListener("hashchange", sync);
+    return () => window.removeEventListener("hashchange", sync);
+  }, []);
+  const openView = (v: View) => {
+    window.history.pushState(null, "", v === "find" ? window.location.pathname : `#${v}`);
+    setView(v);
+  };
 
   const go = (next: RunInput = input, m: AnalysisMode = mode) => run(next, { mode: m });
   const report = state.report;
@@ -41,12 +65,37 @@ export default function DemoPage() {
         <nav>
           <div className="wrap">
             <Wordmark height={34} />
+            {VIEWS.map(([v, label]) => (
+              <a
+                key={v}
+                className="tab"
+                href={v === "find" ? "#" : `#${v}`}
+                aria-current={view === v ? "page" : undefined}
+                onClick={(e) => {
+                  e.preventDefault();
+                  openView(v);
+                }}
+              >
+                {label}
+                {v === "applications" && plan.items.length > 0 && <span className="dot">{plan.items.length}</span>}
+              </a>
+            ))}
             <button type="button" className="pill" onClick={() => setDrawer((d) => !d)} aria-expanded={drawer}>
               My plan{plan.items.length ? ` (${plan.items.length})` : ""}
             </button>
           </div>
         </nav>
-        <div className="band">
+        {view === "applications" && (
+          <div className="band">
+            <ApplicationsHead plan={plan} />
+          </div>
+        )}
+        {view === "contractor" && (
+          <div className="band">
+            <ContractorHead report={report} />
+          </div>
+        )}
+        <div className="band" hidden={view !== "find"}>
           <div className="wrap">
             <h1>Find home rebates for your ZIP</h1>
             <p className="lede">
@@ -58,7 +107,22 @@ export default function DemoPage() {
         </div>
       </header>
 
-      <main className="band" id="results">
+      {view === "applications" && (
+        <main className="band">
+          <div className="wrap">
+            <Applications plan={plan} report={report} onStatus={setStatus} onDoc={toggleDoc} onFind={() => openView("find")} />
+          </div>
+        </main>
+      )}
+      {view === "contractor" && (
+        <main className="band">
+          <div className="wrap">
+            <ContractorView plan={plan} report={report} onDoc={toggleDoc} onFind={() => openView("find")} />
+          </div>
+        </main>
+      )}
+
+      <main className="band" id="results" hidden={view !== "find"}>
         <div className="wrap layout">
           <TraceRail state={state} />
           <div className="stack">
