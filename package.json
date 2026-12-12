@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "acceptance": "tsx scripts/acceptance.ts",
+    "check-links": "tsx scripts/check-links.ts"
   },
   "dependencies": {
     "next": "16.5.1",
