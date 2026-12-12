@@ -167,19 +167,25 @@ export function sourcesFor(place: Place, input?: Pick<RunInput, "goal" | "applic
   const covers = (s: Source) =>
     (place.county !== undefined && s.covers.counties?.includes(place.county)) || (place.city !== undefined && s.covers.cities?.includes(place.city));
 
-  for (const s of SOURCES) if (s.layer === "county" && covers(s)) add(s.id);
-  for (const s of SOURCES) if (s.layer === "city" && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "county" && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "city" && covers(s)) add(s.id);
   // Utilities only when resolved to one; a tie reads neither, so no one gets another utility's rebate.
   if (place.electric.length === 1) add(place.electric[0]);
   if (place.gas.length === 1) add(place.gas[0]);
   // Regional energy network: SoCalREN for SCE customers.
   if (place.electric.length === 1 && place.electric[0] === "sce") add("socalren");
   // Community choice aggregators (CleanPowerSF, SD Community Power): generation + their own rebates, by member city.
-  for (const s of SOURCES) if (s.layer === "cca" && covers(s)) add(s.id);
-  for (const s of SOURCES) if (s.layer === "program_administrator" && s.covers.counties && covers(s)) add(s.id);
-  for (const s of SOURCES) if (s.layer === "air_district" && covers(s)) add(s.id);
-  // Lane-proposed sources (water agencies, seismic, wildfire, financing): any layer, by statewide flag or county/city cover.
-  for (const s of EXTRA_SOURCES) if (s.covers.statewide || s.covers.counties?.includes("*") || covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "cca" && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "program_administrator" && s.covers.counties && covers(s)) add(s.id);
+  for (const s of CURATED) if (s.layer === "air_district" && covers(s)) add(s.id);
+  // Lane-proposed sources (water agencies, seismic, wildfire, financing): any layer, by statewide flag or county/city cover,
+  // and only for the goals they serve (default: home upgrades), so a water agency never joins a heat-pump search.
+  for (const s of EXTRA_SOURCES) {
+    const goals: Goal[] = s.goals?.length ? s.goals : ["smb_efficiency"];
+    if (input?.goal && !goals.includes(input.goal)) continue;
+    if (!input?.goal) continue;
+    if (s.covers.statewide || s.covers.counties?.includes("*") || covers(s)) add(s.id);
+  }
   return out;
 }
 

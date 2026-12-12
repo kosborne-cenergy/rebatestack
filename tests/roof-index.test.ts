@@ -43,7 +43,7 @@ test("every record has a registry source_id or a proposed one in data/sources.ro
 test("every amount quote is verified verbatim on its recorded page and contains the figure", () => {
   for (const p of index.programs) {
     // A percent-of-cost program with no stated cap is shown without a dollar figure (no guessing); its quote is checked below.
-    if (p.amount === null && /no single dollar figure/i.test(p.notes ?? "")) continue;
+    if (p.amount === null && /no single dollar figure/i.test(String((p as { notes?: string }).notes ?? ""))) continue;
     assert.ok(p.amount && p.amount.value > 0, `${p.program_id} has no amount`);
     const figure = String(p.amount!.value);
     const hit = p.evidence
