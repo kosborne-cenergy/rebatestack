@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ca-ebb",
+    "name": "Earthquake Brace + Bolt (California Residential Mitigation Program)",
+    "layer": "program_administrator",
+    "domain": "californiaresidentialmitigationprogram.com",
+    "covers": {
+      "service_area": "Over 1,100 high-hazard ZIP codes statewide, chosen by CRMP; the program page lists no counties, so confirm each ZIP with CRMP's ZIP Code Search before showing the program"
+    },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/our-seismic-retrofit-programs/.*", "/.*ebb.*"],
+    "announcement_paths": ["/press-room/.*", "/resources/blog/.*"],
+    "contractor_paths": ["/resources/find-a-contractor.*"],
+    "seed_urls": [
+      "https://www.earthquakebracebolt.com",
+      "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners",
+      "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify"
+    ],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [
+      { "url": "https://www.earthquakebracebolt.com", "saved_in": "fixtures/seismic/pages.json" },
+      { "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/see-if-you-qualify/ebb-supplemental-grant-for-income-eligible-homeowners", "saved_in": "fixtures/seismic/pages.json" }
+    ],
+    "verified_note": "Coverage quote: 'As of January 15, 2025, EBB will be in over 1,100 high hazard ZIP Codes throughout California.' Not statewide, and no county list on the page: routing needs a per-ZIP check.",
+    "role": "State seismic-retrofit grants for raised-foundation houses (EBB $3,000 + income-eligible Supplemental Grant)"
+  },
+  {
+    "id": "ca-ess",
+    "name": "Earthquake Soft-Story (California Residential Mitigation Program)",
+    "layer": "program_administrator",
+    "domain": "earthquakesoftstory.com",
+    "covers": {
+      "service_area": "Pilot program limited to posted ESS ZIP codes (e.g. Berkeley 94702, 94703, 94704, 94705, 94707, 94708, 94709, 94710); confirm each ZIP with CRMP's ZIP Code Search"
+    },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/.*", "/our-seismic-retrofit-programs/.*ess.*"],
+    "announcement_paths": ["/press-room/.*"],
+    "contractor_paths": ["/resources/find-a-contractor.*"],
+    "seed_urls": ["https://earthquakesoftstory.com"],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [{ "url": "https://earthquakesoftstory.com", "saved_in": "fixtures/seismic/pages.json" }],
+    "verified_note": "Coverage quote: 'This is a pilot program and at present, we do not have a schedule of planned expansions. Program locations and ZIP Codes will be posted on the website.'",
+    "role": "State grant for owner-occupied houses with living space over a garage"
+  },
+  {
+    "id": "ca-emr",
+    "name": "Earthquake Multi-Unit Retrofit (California Residential Mitigation Program)",
+    "layer": "program_administrator",
+    "domain": "californiaresidentialmitigationprogram.com",
+    "covers": {
+      "cities": ["Albany", "Berkeley", "Mill Valley", "Oakland", "San Francisco", "San Jose", "Beverly Hills", "Burbank", "Culver City", "Los Angeles", "Pasadena", "Santa Monica", "Torrance", "West Hollywood"]
+    },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/our-seismic-retrofit-programs/the-retrofits/emr-retrofit.*"],
+    "announcement_paths": ["/press-room/.*"],
+    "contractor_paths": ["/contractors-design-professionals/.*"],
+    "seed_urls": ["https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit"],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [{ "url": "https://www.californiaresidentialmitigationprogram.com/our-seismic-retrofit-programs/the-retrofits/emr-retrofit", "saved_in": "fixtures/seismic/pages.json" }],
+    "verified_note": "Cities from the page's 'EMR-Eligible Cities in California' table; 'Additional cities may be added as mandatory ordinances are adopted.'",
+    "role": "State grant for 5-10 unit soft-story buildings under a city mandatory retrofit ordinance"
+  },
+  {
+    "id": "city-berkeley",
+    "name": "City of Berkeley",
+    "layer": "city",
+    "domain": "berkeleyca.gov",
+    "covers": { "cities": ["Berkeley"] },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/construction-development/seismic-safety/.*", "/retrofit-grants.*"],
+    "announcement_paths": ["/community-recreation/news/.*"],
+    "contractor_paths": ["/construction-development/permits-design-parameters/.*"],
+    "seed_urls": ["https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits"],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [{ "url": "https://berkeleyca.gov/construction-development/seismic-safety/funding-seismic-retrofits", "saved_in": "fixtures/seismic/pages.json" }],
+    "verified_note": "The Retrofit Grants program page (/construction-development/seismic-safety/funding-seismic-retrofits/retrofit-grants) failed to extract; amounts come from the funding overview page.",
+    "role": "City seismic Retrofit Grants for multifamily (3+ units) and the seismic transfer-tax refund"
+  }
+]
