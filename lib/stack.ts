@@ -177,6 +177,10 @@ export function stackWarnings(stack: { program: Program }[], input: RunInput): s
           ". Pick one contractor who meets every rule.",
       );
   }
+  // Tiered amounts are taken at the fixture's 3+ ton value; say so instead of modeling tiers.
+  for (const s of stack)
+    if (s.program.amount?.unit?.includes("3+ tons"))
+      w.push(`${s.program.name}: assumes a 3+ ton replacement; different rates apply under 3 tons or in overburdened communities.`);
   if (landlordSignoff(input)) w.push(LANDLORD_LINE);
   return w;
 }

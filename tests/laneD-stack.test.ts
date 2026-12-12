@@ -35,6 +35,7 @@ test("Anaheim 92805: APU 3 tons x $200 + GO ZERO $1,000 = $1,600, matches answer
   checkKey(r, "fixtures/answer-key/92805.json");
   assert.ok(r.warnings.some((w) => w.startsWith("Different filers")));
   assert.ok(r.warnings.some((w) => w.startsWith("Different contractor rules")));
+  assert.ok(r.warnings.some((w) => w.includes("assumes a 3+ ton replacement")));
 });
 
 test("Irvine 92618: GO ZERO only; SCE/TECH trap excluded, never counted", () => {

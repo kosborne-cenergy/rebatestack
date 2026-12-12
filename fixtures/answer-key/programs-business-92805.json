@@ -10,7 +10,7 @@
       "amount": {
         "type": "fixed",
         "value": 4000,
-        "unit": "system (one per business)"
+        "unit": "qualifying heat pump system"
       },
       "eligibility": {
         "applicant": [
