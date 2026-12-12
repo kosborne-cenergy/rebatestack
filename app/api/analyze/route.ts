@@ -3,7 +3,11 @@
 // Integration (1:20): replace the MOCK block with route -> index -> stack -> report(final=false) -> recheck + news -> report(final=true).
 import { sseResponse, sleep } from "@/lib/events";
 import type { Report, RunInput, TraceStage } from "@/lib/types";
-import sample from "@/fixtures/sample-report.json";
+import sampleAnaheim from "@/fixtures/sample-report.json";
+import sampleIrvine from "@/fixtures/sample-report-92618.json";
+
+// Until integration: 92618 gets the Irvine sample, every other ZIP the Anaheim one (marked sample: true).
+const sampleFor = (zip: string) => (zip === "92618" ? sampleIrvine : sampleAnaheim) as unknown as Report;
 
 // Next 16 (cacheComponents): no `runtime` / `dynamic` exports. Route handlers that read the request are dynamic, on Node, by default.
 
@@ -31,7 +35,7 @@ export async function GET(req: Request) {
       return;
     }
     // ---- MOCK (replace at integration) ----
-    const report = { ...(sample as unknown as Report), input };
+    const report = { ...sampleFor(input.zip), input };
     const step = async (stage: TraceStage, label: string, ms: number, count?: number) => {
       emit({ type: "stage_start", stage, label, t: t() });
       await sleep(ms);
