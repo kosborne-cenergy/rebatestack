@@ -1,0 +1,167 @@
+{
+  "zip": "92805",
+  "recorded_at": "2026-12-12T19:49:26.307Z",
+  "place": {
+    "city": "Anaheim",
+    "county": "Orange",
+    "state": "CA"
+  },
+  "sources": [
+    "irs-energy-credits",
+    "doe-home-rebates",
+    "cpuc",
+    "cec",
+    "tech-clean-ca",
+    "orange-county",
+    "city-anaheim",
+    "anaheim-pu",
+    "socalgas",
+    "scaqmd"
+  ],
+  "pages": [
+    {
+      "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
+      "from": "evidence",
+      "source_id": "anaheim-pu",
+      "ok": true,
+      "chars": 12920
+    },
+    {
+      "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+      "from": "evidence",
+      "source_id": "anaheim-pu",
+      "ok": true,
+      "chars": 11888
+    },
+    {
+      "url": "https://apu.conservationrebates.com/",
+      "from": "evidence",
+      "source_id": "anaheim-pu",
+      "ok": true,
+      "chars": 810
+    },
+    {
+      "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding",
+      "from": "evidence",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 14616
+    },
+    {
+      "url": "https://www.aqmd.gov/go-zero",
+      "from": "evidence",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 5305
+    },
+    {
+      "url": "https://www.aqmd.gov/home/go-zero-faqs",
+      "from": "evidence",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 30411
+    },
+    {
+      "url": "https://www.aqmd.gov/go-zero/go-zero-training",
+      "from": "evidence",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 18076
+    },
+    {
+      "url": "https://gozeroprogram.com/",
+      "from": "evidence",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 1675
+    },
+    {
+      "url": "https://gozerosmallbusiness.com/",
+      "from": "evidence",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 2887
+    },
+    {
+      "url": "https://techcleanca.com/incentives/heehrarebates/",
+      "from": "evidence",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 18882
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      "from": "evidence",
+      "source_id": "irs-energy-credits",
+      "ok": true,
+      "chars": 8940
+    },
+    {
+      "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+      "from": "seed",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 26475
+    },
+    {
+      "url": "https://www.energy.ca.gov/solicitations/2026-10/rfp-26-501-homes-pay-performance-statewide-implementer",
+      "from": "seed",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 1951
+    },
+    {
+      "url": "https://techcleanca.com/incentives/",
+      "from": "seed",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 5330
+    },
+    {
+      "url": "https://techcleanca.com/heat-pump-data/budget-report/",
+      "from": "seed",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 453
+    },
+    {
+      "url": "https://techcleanca.com/incentives/sanfernandovalley/",
+      "from": "seed",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 19056
+    },
+    {
+      "url": "https://www.anaheim.net/DocumentCenter/View/70621/Home-Incentives-Program-Application",
+      "from": "seed",
+      "source_id": "anaheim-pu",
+      "ok": false,
+      "error": "Failed to fetch url"
+    },
+    {
+      "url": "https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf",
+      "from": "seed",
+      "source_id": "socalgas",
+      "ok": true,
+      "chars": 33920
+    },
+    {
+      "url": "https://www.aqmd.gov/go-zero/go-zero-background-materials",
+      "from": "seed",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 18806
+    },
+    {
+      "url": "https://www.aqmd.gov/go-zero/go-zero-other-incentives",
+      "from": "seed",
+      "source_id": "scaqmd",
+      "ok": true,
+      "chars": 14280
+    }
+  ],
+  "news": {
+    "heat_pump": []
+  },
+  "replay": "TAVILY_FIXTURES=replay TAVILY_FIXTURE_DIR=fixtures/92805"
+}

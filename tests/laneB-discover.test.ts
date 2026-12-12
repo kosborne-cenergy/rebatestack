@@ -159,3 +159,40 @@ test("discoverLive 92805: agencies for every source; candidates include the GO Z
   assert.ok(urls.some((u) => u.startsWith("https://www.anaheim.net/")));
   assert.equal(new Set(urls.map(normUrl)).size, urls.length);
 });
+
+// ---- Fixture recorder (scripts/record.ts) ----
+import { planUrls } from "../scripts/record";
+import recorded92805 from "../fixtures/92805/manifest.json";
+
+test("record plan for 92805: re-check pages first, deduped, one /extract batch (≤20)", async () => {
+  const r = await discover(base);
+  const plan = planUrls(r.sources);
+  assert.ok(plan.length > 0 && plan.length <= 20);
+  assert.equal(plan[0].from, "evidence");
+  const firstNonEvidence = plan.findIndex((p) => p.from !== "evidence");
+  assert.ok(plan.slice(firstNonEvidence).every((p) => p.from !== "evidence"), "evidence pages come first");
+  assert.ok(plan.some((p) => p.url === "https://www.aqmd.gov/go-zero"));
+  assert.equal(new Set(plan.map((p) => normUrl(p.url))).size, plan.length);
+});
+
+test("recorded 92805 fixture: real pages saved for every GO ZERO + APU evidence URL", () => {
+  const ok = new Set(recorded92805.pages.filter((p) => p.ok).map((p) => normUrl(p.url)));
+  for (const u of ["https://www.aqmd.gov/go-zero", "https://www.anaheim.net/2579/Heating-Cooling-Systems", "https://www.aqmd.gov/home/go-zero-faqs"]) {
+    assert.ok(ok.has(normUrl(u)), u);
+  }
+});
+
+test("news replays the recorded 92618 search at 0 credits", async () => {
+  process.env.TAVILY_FIXTURES = "replay";
+  process.env.TAVILY_FIXTURE_DIR = "fixtures/92618";
+  try {
+    const r = await discover({ ...base, zip: "92618" });
+    const b = new Budget({ runId: "t", kind: "query" });
+    const items = await news({ ...base, zip: "92618" }, r.sources, b);
+    assert.ok(items.some((c) => c.source_id === "scaqmd"));
+    assert.equal(b.runCredits, 0);
+  } finally {
+    delete process.env.TAVILY_FIXTURES;
+    delete process.env.TAVILY_FIXTURE_DIR;
+  }
+});

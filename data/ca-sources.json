@@ -900,7 +900,13 @@
         "/.*news.*",
         "/.*media.*"
       ],
-      "seed_urls": [],
+      "seed_urls": [
+        "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+        "https://www.smud.org/Rebates-and-Savings-Tips/Go-Electric/Residential-Go-Electric",
+        "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+        "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+        "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps"
+      ],
       "verified": false,
       "contractor_paths": [
         "/.*contractor.*",
@@ -1095,7 +1101,9 @@
       "announcement_paths": [
         "/.*news.*"
       ],
-      "seed_urls": [],
+      "seed_urls": [
+        "https://www.airquality.org/residents/incentive-programs"
+      ],
       "verified": false,
       "contractor_paths": [
         "/.*contractor.*",

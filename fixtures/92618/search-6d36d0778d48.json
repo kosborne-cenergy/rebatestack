@@ -1,0 +1,107 @@
+{
+  "endpoint": "search",
+  "request": {
+    "query": "heat pump rebate incentive program now open, reopened, new, coming soon, waitlist or fully reserved",
+    "topic": "general",
+    "time_range": "month",
+    "include_domains": [
+      "energy.ca.gov",
+      "cpuc.ca.gov",
+      "techcleanca.com",
+      "ocgov.com",
+      "cityofirvine.org",
+      "sce.com",
+      "socalgas.com",
+      "socalren.org",
+      "aqmd.gov"
+    ],
+    "max_results": 10,
+    "search_depth": "basic"
+  },
+  "recorded_at": "2026-12-12T19:49:30.902Z",
+  "response": {
+    "query": "heat pump rebate incentive program now open, reopened, new, coming soon, waitlist or fully reserved",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://cpuc.ca.gov/news-and-updates/all-news/cpuc-provides-additional-incentives-and-framework-for-electric-heat-pump-water-heater-program",
+        "title": "CPUC Provides Additional Incentives and Framework for Electric Heat Pump Water Heater Program",
+        "content": "Title: CPUC Provides Additional Incentives and Framework for Electric Heat Pump Water Heater Program",
+        "score": 0.45950055,
+        "raw_content": null,
+        "id": "79b616-00"
+      },
+      {
+        "url": "https://techcleanca.com/about/news/new-electrification-incentives-available-in-san-fernando-valley-residents",
+        "title": "TECH Public Reporting New Electrification Incentives Available in San Fernando Valley Residents",
+        "content": "# New Electrification Incentives Available in San Fernando Valley Residents\n## November 2, 2026\nNovember 2, 2026\n\nAs of November 2, 2026, $20 million in home electrification and upgrade incentives are available for single-family homeowners in San Fernando Valley communities.\n\nEligible households can claim $2,000 to $10,500 in incentives for a new heat pump HVAC system, heat pump water heater system, and panel upsizing. [...] Income-qualified households can claim $1,300 to $31,800 in equity incentives, which are designed to cover the full cost of remediation, weatherization, and home electrification with additional appliances, such as induction ranges and heat pump clothes dryers. Households can receive incentives for multiple appliances through the program, and these funds may be used in combination with other funding sources, if available, to cover up to 100 percent in net participant costs. [...] Contractors serving the San Fernando Valley area are encouraged to enroll in TECH Clean California. Find out more on the on the San Fernando Valley contractor training page.\n\nIn the winter, $10 million in incentives will launch for building owners with properties of two or more units to help modernize their buildings for health, comfort, and increased energy efficiency with new heat pump HVAC systems, heat pump water heater systems, and other electric upgrades.",
+        "score": 0.40115982,
+        "raw_content": null,
+        "id": "bc1e14-01"
+      },
+      {
+        "url": "https://www.sce.com/wps/portal/home/residential/rebates-savings/rebates/!ut/p/b1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOINLdwdPTyDDTzdXU0dDTydDCxDTH3MjEPNzYAKIoEKDHAARwNC-sP1o_ApCTQ0xlAQZG5k4OkV5urj72RoZGBhBFVg6W7g6uHlD1QQEmhs4GkcaOAX7OhobGBgBlWAx5EFuREGmZ7pigCyC5rD/dl4/d5/L2dBISEvZ0FBIS9nQSEh",
+        "title": "Claim Electricity Rebate Programs & Save More | SCE",
+        "content": "Title: Claim Electricity Rebate Programs & Save More | SCE\nSCE’s rebates and incentives help you save money and conserve energy. Discover the difference that energy-efficient appliances and home improvements such as a heat pump water heater can make. The SCE Marketplace provides a one-stop shopping resource for top-rated, energy-efficient products including thermostats, generators, pool pumps and lawn mowers. SCE also offers bill assistance programs to help customers manage energy bills, including One-Time Bill Assistance, Medical Baseline Allowance and Budget Billing Plan. Bill Assistance Programs Financial aid and flexible payment options. Rebates & SCE Marketplace Discounts on energy-efficient appliances.",
+        "score": 0.29992476,
+        "raw_content": null,
+        "id": "6c7566-02"
+      },
+      {
+        "url": "https://cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/california-solar-initiative/csi-thermal-program-solar-water-heating",
+        "title": "CSI-Thermal Program / Solar Water Heating",
+        "content": "Title: CSI-Thermal Program / Solar Water Heating",
+        "score": 0.13614832,
+        "raw_content": null,
+        "id": "f0281e-03"
+      },
+      {
+        "url": "http://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/energy-efficiency/valid-survey",
+        "title": "Valid Survey",
+        "content": "Title: Valid Survey\nOutreach will be primarily by phone and the survey will be conducted by DNV Energy employees. Recruitment emails and calendar invites may come from users using the @dnv.com domain | NMEC, Net to gross, Interview Request, CA Energy Efficiency Program | October 2026 - January 2027   Emails will originate from users with the @dnv.com domain | To verify the study or its contractors, email Christina Torok at  christina.torok@cpuc.ca.gov |. | Opinion Dynamics/ESource | Email | California Contractor/Installer Survey, Heat Pump Market Study | Active between August - September 2026; Emails come from taylor williams@esource.com | peter.franzese@cpuc.ca.gov |. | Opinion Dynamics/ESource | Email | California Homeowner Survey, Single-Family Homeowner Survey, Heat Pump Market Study, \"Share your opinions in a YouGov Survey\" | Active between August - September 2026; Emails come from \"YouGov\" yougov@yougov.com | peter.franzese@cpuc.ca.gov |. | Guidehouse | Web Survey (Qualtrics) | Residential Efficiency Market, PCE FlexMarket, Pay for Performance Comfortable Home Rebate, Virtual Energy Audit Program, Single-Family Residential NMEC Program | Active between August 2026 - September 2026    Emails originating from the Qualtrics surveys platform, administered by Guidehouse | peng.gong@cpuc.ca.gov |. | Guidehouse | Email and text message (from Qualtrics) | Household Energy Upgrades Survey    Energy Savings Assistance (ESA)    California Alternate Rates for Energy (CARE)    Family Electric Rate Assistance Program (FERA) | April 2026  Emails and text messages originating from the Qualtrics surveys platform, administered by Guidehouse | kapil.kulkarni@cpuc.ca.gov |. Mitchell Analytics and local electricians | Verification and Metering Field Visits (In-Person) | Heat Pump Water  Heater Study  Energy-Efficiency  Starter Kit  Tankless Water Heaters | Active between November 2025 - August 2026  Phone calls made Quantum Analytics, Guidehouse, Jai J. Mitchell Analytics staff  Emails originating from the Qualtrics surveys platform, administered by Guidehouse and CPUCEvaluationStudies@guidehouse.com | melissa.matis@cpuc.ca.gov |. | Verdant Associates, LLC and DNV | Phone or Email to participants and non-participants, including solar contractors and residential tenants. | Verdant Associates | Web Surveys (Qualtrics) | Heat Pump Water Heater Study “Share you experience with your Heat Pump Water Heater” | Active between Dec 2024 – Jan 2026  Emails from verdant@qualtrics-research.com Emails/Phone Calls from Verdant Associates and kW Engineering Staff | garima.chatrath@cpuc.ca.gov |.",
+        "score": 0.10266401,
+        "raw_content": null,
+        "id": "303e51-04"
+      },
+      {
+        "url": "https://www.sce.com/outages-safety/outage-preparedness/backup-power-solutions?ecid=eml~sfmc~psps~trns~res~102326~psps_de-energized_hfra_res_tr_v2605&et_cid=PSPS_De-energized_HFRA_RES_TR_V2605&et_rid=626052712",
+        "title": "Backup Power Solutions | SCE",
+        "content": "Title: Backup Power Solutions | SCE\nBackup power solutions, such as portable power stations and portable generators, help keep you powered during outages. If you qualify, rebates and incentives may be available to implement these solutions in a cost-effective manner. ### Portable Power Solutions. If you live in a Public Safety Power Shutoff (PSPS)-affected area, get up to a $200 rebate on qualifying portable power stations that can keep your laptops, phones, tablets and router running during an outage. If you live in a PSPS-affected area, you can get up to an $800 rebate on generators that can power your refrigerator, lights, heating, ventilation, air conditioning and more. *Recommended for participants in the Critical Care Backup Battery and Medical Baseline Allowance programs.*. ### Additional Resources. SCE Marketplace: Shop for energy-efficient appliances and claim rebates on portable power stations and portable generators. Income-Qualified Solar Installation: You may qualify for a free home solar system from our partner, GRID Alternatives. Find out if the Single-Family Affordable Solar Homes (SASH) program, a California state program for low- or fixed-income families, is right for you. Battery Energy Storage System (BESS): Maintain reliable backup power by storing energy. Generator Safety: Tips on how to safely use a generator in your home or business. ## Critical Care Backup Battery Program. Backup power source for medical equipment. ## Self-Generation Incentive Program (SGIP). Rebates for battery storage systems. ## Microgrid Incentive Program.",
+        "score": 0.064653486,
+        "raw_content": null,
+        "id": "c9d6fd-05"
+      },
+      {
+        "url": "https://www.sce.com/outages-safety/outage-preparedness/backup-power-solutions?ecid=eml~sfmc~psps~trns~res~102326~psps_de-energized_hfra_res_tr_v2605",
+        "title": "Backup Power Solutions | SCE",
+        "content": "Title: Backup Power Solutions | SCE\nBackup power solutions, such as portable power stations and portable generators, help keep you powered during outages. If you qualify, rebates and incentives may be available to implement these solutions in a cost-effective manner. ### Portable Power Solutions. If you live in a Public Safety Power Shutoff (PSPS)-affected area, get up to a $200 rebate on qualifying portable power stations that can keep your laptops, phones, tablets and router running during an outage. If you live in a PSPS-affected area, you can get up to an $800 rebate on generators that can power your refrigerator, lights, heating, ventilation, air conditioning and more. *Recommended for participants in the Critical Care Backup Battery and Medical Baseline Allowance programs.*. ### Additional Resources. SCE Marketplace: Shop for energy-efficient appliances and claim rebates on portable power stations and portable generators. Income-Qualified Solar Installation: You may qualify for a free home solar system from our partner, GRID Alternatives. Find out if the Single-Family Affordable Solar Homes (SASH) program, a California state program for low- or fixed-income families, is right for you. Battery Energy Storage System (BESS): Maintain reliable backup power by storing energy. Generator Safety: Tips on how to safely use a generator in your home or business. ## Critical Care Backup Battery Program. Backup power source for medical equipment. ## Self-Generation Incentive Program (SGIP). Rebates for battery storage systems. ## Microgrid Incentive Program.",
+        "score": 0.064653486,
+        "raw_content": null,
+        "id": "8c826b-06"
+      },
+      {
+        "url": "http://cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/self-generation-incentive-program",
+        "title": "Self-Generation Incentive Program",
+        "content": "Title: Self-Generation Incentive Program",
+        "score": 0.064065434,
+        "raw_content": null,
+        "id": "bf4e38-07"
+      },
+      {
+        "url": "http://cpuc.ca.gov/sgip",
+        "title": "Self-Generation Incentive Program",
+        "content": "Title: Self-Generation Incentive Program",
+        "score": 0.064065434,
+        "raw_content": null,
+        "id": "77cd18-08"
+      }
+    ],
+    "response_time": 0.83,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "74ef1ac5-b887-4488-9672-52de225b551a"
+  }
+}

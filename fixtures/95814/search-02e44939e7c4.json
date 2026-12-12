@@ -1,0 +1,114 @@
+{
+  "endpoint": "search",
+  "request": {
+    "query": "heat pump rebate incentive program now open, reopened, new, coming soon, waitlist or fully reserved",
+    "topic": "general",
+    "time_range": "month",
+    "include_domains": [
+      "energy.ca.gov",
+      "cpuc.ca.gov",
+      "techcleanca.com",
+      "saccounty.gov",
+      "cityofsacramento.gov",
+      "smud.org",
+      "pge.com",
+      "airquality.org"
+    ],
+    "max_results": 10,
+    "search_depth": "basic"
+  },
+  "recorded_at": "2026-12-12T19:54:59.817Z",
+  "response": {
+    "query": "heat pump rebate incentive program now open, reopened, new, coming soon, waitlist or fully reserved",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.pge.com/es/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+        "title": "Programa de Asistencia para el Ahorro Energético | PG&E",
+        "score": 0.15726623,
+        "content": "# Obtenga más que solo facturas más bajas\nLos inquilinos y propietarios de viviendas que califiquen pueden mejorar la comodidad, la salud y la seguridad de sus hogares con mejoras en sus electrodomésticos y reparaciones domésticas. Sin embargo, no todos pueden permitirse hacer estas actualizaciones. Por eso ofrecemos el Programa de asistencia para el ahorro energético. Actualice o repare calentadores de agua con bomba de calor, hornos, iluminación e incluso refrigeradores. Todo sin costo alguno para usted. [...] \n\n# Presente una solicitud para ESA\n##### Paso 1: Verifique las pautas de ingresos\n\nLos participantes deben vivir en una vivienda, una casa móvil o un apartamento que tenga al menos cinco años de antigüedad. Los ingresos deben cumplir con las siguientes pautas.\n\n\\Antes de impuestos, con base en las actuales fuentes de ingresos. Válido hasta el 31 de mayo de 2027. [...] \n# Preguntas frecuentes\nNo. El trabajo debe realizarse por los subcontratistas que están capacitados para trabajar para el programa Energy Savings Assistance.\n\n### Recorrido del cliente de ESA\n\nCon ESA, los clientes calificados pueden obtener mejoras del hogar de forma gratuita.",
+        "raw_content": null,
+        "id": "ee6051-00"
+      },
+      {
+        "url": "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2026-01710.pdf",
+        "title": "File ID: 2026-01710 12/1/2026",
+        "score": 0.0751764,
+        "content": "# Location: Citywide\nContact: Stacey Chatman, Program Specialist, (916) 808-6711; Alison Kerstetter, Fleet Manager, (916) 808-1163; Department of Public Works\n\n## Presenter: None\n\n## Attachments:\n\n1-Description/Analysis 2-Agreement [...] \n# Commission/Committee Action: None\nThrough the Sourcewell agreement there is also a rebate program on all purchases made which would allow costs to be lowered even further than the heavily discounted rates available through Sourcewell.",
+        "raw_content": null,
+        "id": "64e34e-01"
+      },
+      {
+        "url": "https://www.energy.ca.gov/data-reports/all-publications/energy-research-and-development-reports",
+        "title": "Energy Research and Development Reports",
+        "score": 0.062445287,
+        "content": "# Energy Research and Development Reports\nPublication Number: CEC-500-2026-033  \nPublication Year: 2026  \nUpdated: 11/24/2026  \nProgram: Electric Program Investment Charge - EPIC\n\nDevelopment of an Advanced High-Temperature Heat Pump for the Efficient Recovery of Low-Grade Industrial Waste Heat: Innovative Technology for Industrial Decarbonization\n\nPublication Number: CEC-500-2026-032  \nPublication Year: 2026  \nUpdated: 11/13/2026  \nProgram: Electric Program Investment Charge - EPIC [...] Publication Number: CEC-500-2026-028  \nPublication Year: 2026  \nUpdated: 10/16/2026  \nProgram: Electric Program Investment Charge - EPIC\n\nClimate-Informed Electric Grid Modeling for California and the West\n\nPublication Number: CEC-500-2026-027  \nPublication Year: 2026  \nUpdated: 10/01/2026  \nProgram: Electric Program Investment Charge - EPIC\n- 1\n- 2\n- 3\n- 4\n- 5\n- 6\n- 7\n- 8\n- 9\n- Next› [...] \n## Filter Publications\nHome Energy Rating System Program - HERS\n  \n  Industrial Decarbonization and Improvement of Grid Operations - INDIGO\n  \n  Inflation Reduction Act Residential Energy Rebate Programs\n  \n  Integrated Energy Policy Report - IEPR\n  \n  Kindergarten through Twelfth Grade Energy Efficiency Program — KTEP\n  \n  Lithium Valley Vision\n  \n  Local Government Building Decarbonization Challenge Program\n  \n  Local Government Challenge\n  \n  Long Duration Energy Storage Program",
+        "raw_content": null,
+        "id": "d29f48-02"
+      },
+      {
+        "url": "https://www.energy.ca.gov/data-reports/all-publications/latest-publications?page=1",
+        "title": "Latest Publications",
+        "score": 0.032589745,
+        "content": "# Latest Publications\n## California Building Energy Performance Strategy Report: Senate Bill 48 Implementation Report\nPublication Number: CEC-400-2026-007  \nPublication Year: 2026  \nUpdated: 11/16/2026  \nPublication Division: Energy Efficiency (400) [...] \n\n### Development of an Advanced High-Temperature Heat Pump for the Efficient Recovery of Low-Grade Industrial Waste Heat: Innovative Technology for Industrial Decarbonization\n\nPublication Number: CEC-500-2026-032  \nPublication Year: 2026  \nUpdated: 11/13/2026  \nPublication Division: Energy Research and Development (500)  \nProgram: Electric Program Investment Charge - EPIC [...] \n## Filter Publications\nSmall Power Plant Exemption Program\n  \n  Solar Equipment Lists\n  \n  Tribal Program\n  \n  Vehicle-Grid Integration\n  \n  Voluntary Offshore Wind Program\n  \n  Waste Heat and Carbon Emissions Reduction Act\n  \n  Zero Emission School Bus and Infrastructure Program\n  \n  Zero-Emission Vehicle and Related Manufacturing\n\nFilter by Keyword Filter by Keyword\n\n## Contact\n\nCalifornia Energy Commission  \n715 P Street  \nSacramento, CA 95814\n\nContact Us | Directions   \n[Language Services](/contact/langua",
+        "raw_content": null,
+        "id": "714c46-03"
+      },
+      {
+        "url": "https://www.energy.ca.gov/funding-opportunities/solicitations",
+        "title": "Solicitations",
+        "score": 0.032283258,
+        "content": "# GFO-26-901 - Fusion Research and Development Innovation Initiative\nSolicitation Number:GFO-26-901Release Date:Division:Energy Research and DevelopmentStatus:ActiveSubmission Method:Energy Commission Agreement Management System (ECAMS)\n\n### Zero-Emission School Bus and Infrastructure (ZESBI) Incentive Project Second Solicitation\n\nBlock Grant (Incentive Project, Rebates)\n\nRelease Date:Division:Fuels and TransportationStatus:ActiveSubmission Method:External website\n\n### IFB-26-201 - Moving Services\n\nInvitations for Bid [...] Solicitation Number:IFB-26-201Release Date:Submission Deadline:Division:Administrative Services DivisionStatus:ActiveSubmission Method:Grant Solicitation System (GSS)\n\n### RFP-26-501 - HOMES Pay for Performance Statewide Implementer\n\nRequest for Proposal\n\nSolicitation Number:RFP-26-501Release Date:Submission Deadline:Division:Reliability, Renewable Energy & Decarbonization Incentives DivisionStatus:ActiveSubmission Method:Energy Commission Agreement Management System (ECAMS) [...] \n# GFO-26-401 - Equitable Building Decarbonization Tribal Direct Install Program: Application for Tribes\nSolicitation Number:GFO-26-401Release Date:Submission Deadline:Division:Reliability, Renewable Energy & Decarbonization Incentives DivisionStatus:ActiveSubmission Method:Energy Commission Agreement Management System (ECAMS)\n\n### GFO-26-301 - Characterizing Non-Driving Electric Vehicle Energy Efficiency\n\nGrant Funding Opportunity\n\nSolicitation Number:GFO-26-301Release Date:Submission Deadline:Division:Energy Research and DevelopmentStatus:Active",
+        "raw_content": null,
+        "id": "cc4abd-04"
+      },
+      {
+        "url": "https://www.pge.com/en/newsroom/currents/future-of-energy/the-grid-s-flip-phone-to-smartphone-moment--pg-e-begins-next-gen.html",
+        "title": "The Grid’s Flip Phone-to-Smartphone Moment: PG&E Begins Next-Gen Meter Rollout | PG&E",
+        "score": 0.030967517,
+        "content": "# The Grid’s Flip Phone-to-Smartphone Moment: PG&E Begins Next-Gen Meter Rollout\nThrough PG&E’s ChargeBoost offering, next-generation meters from Itron enable eligible customers to add faster Level 2 EV charging while staying within the limits of their home’s electrical capacity. The meter and charger work together to adjust charging speeds and avoid overloading equipment at the home or on the local grid.\n\nPG&E’s complementary PanelBoost offering with SPAN extends that idea to electric appliances such as heat pumps and induction stoves.",
+        "raw_content": null,
+        "id": "6a0fd7-05"
+      },
+      {
+        "url": "https://www.energy.ca.gov/data-reports/all-publications/transportation-reports",
+        "title": "Transportation Reports",
+        "score": 0.025516603,
+        "content": "# Transportation Reports\n## Filter Publications\nSmall Power Plant Exemption Program\n  \n  Solar Equipment Li",
+        "raw_content": null,
+        "id": "68e2ab-06"
+      },
+      {
+        "url": "https://www.energy.ca.gov/filebrowser/download/10058?fid=10058",
+        "title": "Item_08a_AmpAway_ada",
+        "score": 0.021698097,
+        "content": "# California Energy Commission November 18, 2026 Business Meeting Backup Materials for AmpAway\nThe following backup materials for the above-referenced agenda item are available in this PDF packet as listed below:\n1. Proposed Resolution\n2. Grant Request Form\n3. Scope of Work [...] \n# GRANT REQUEST FORM (GRF)\n## J. Vendors and Sellers for Equipment and Materials/Miscellaneous\n||Vendor/Seller Legal Company Name|||CEC Funds|Match Funds|\n|---|---|---|---|---|---|\n||SK Signet America, Inc. (Charger Hardware) TBD Vendor (s) or Seller (s) for Equipment TBD Vendor (s) or Seller (s) for Materials/Miscellaneous TBD Vendor (s) or Seller (s) for Construction and Installation TBD Vendor (s) or Seller (s) for Engineering Services|||$792,000 $124,000 $91,200 $293,792 $68,422|$198,000 $31,000 $22,301 $74,448 $16,606| [...] \n## Additional Information\n|Selection Process||\n|---|---|\n|Competitive Sol",
+        "raw_content": null,
+        "id": "ad8236-07"
+      },
+      {
+        "url": "https://www.energy.ca.gov/filebrowser/download/10095?fid=10095",
+        "title": "Item_06_Golden_State_Registry_(GSR)_ada",
+        "score": 0.020488555,
+        "content": "# ORDER NO: [YY-MMDD]-xx\nThe program also promotes the proper installation of energy-efficiency measures. ECC-Providers administer the program by training and certifying ECC-Raters, who verify that installed measures meet Energy Code requirements. Golden State Registry (GSR) submitted two applications to the California Energy Commission (CEC) for approval under the 2025 Energy Code: (1) an ECC-Provider Application and (2) a Residential Data Registry Application.",
+        "raw_content": null,
+        "id": "869e0a-08"
+      },
+      {
+        "url": "https://www.smud.org/ko/-/media/Documents/Corporate/About-Us/Board-Meetings-and-Agendas/2026/Nov/2027-11-17_Exhibit-to-Agenda-Item-1_2027-Proposed-SMUD-Budget.ashx",
+        "title": "Presentation for Agenda Item #1 - Board Finance & Audit Committee Meeting and Special SMUD Board of Directors Meeting - November 17, 2026",
+        "score": 0.01685008,
+        "content": "# Exhibit to Agenda Item #1\n## Priorities driving the 2027 Budget\n### Employee & Customer Care Capital Initiatives\n- Outage Management System\n|||Environmental Sustainability O&M Initiatives|\n|---|---|---|\n| • | Environmental Leadership Integrated Resource Plan (IRP) Update |\n| • • • | Clean Energy & Sustainability Customer Building Electrification & Energy Efficiency Programs Customer Electric Transportation Programs Customer Load Flexibility Including Batteries | My Energy Optimizer Partner+ battery incentive program Public charging |",
+        "raw_content": null,
+        "id": "537de0-09"
+      }
+    ],
+    "response_time": 0.01,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "746858d6-ba90-48b9-89c1-5057a2268b26"
+  }
+}
