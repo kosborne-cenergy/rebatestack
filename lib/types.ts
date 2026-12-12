@@ -2,13 +2,15 @@
 // Every lane codes against these types. Change them only by PR, and post in team chat when you do.
 
 export type Goal = "heat_pump" | "ev" | "smb_efficiency" | "solar_battery";
-export type Applicant = "homeowner" | "renter" | "small_business";
+export type Applicant = "property_owner" | "business_owner"; // renters out of scope (PRD §0)
+export type PropertyType = "single_family" | "multifamily" | "commercial";
 export type Tier = "standard" | "income_qualified";
 
 export interface RunInput {
   zip: string; // 5 digits
   goal: Goal;
   applicant: Applicant;
+  property_type: PropertyType;
   tier: Tier;
 }
 
@@ -66,7 +68,7 @@ export interface Program {
     unit?: string;
     cap?: number;
   } | null; // null when no verified amount
-  eligibility: { applicant: Applicant[]; income_qualified_only: boolean };
+  eligibility: { applicant: Applicant[]; property_type: PropertyType[]; income_qualified_only: boolean };
   status: "open" | "waitlisted" | "closed" | "unknown";
   status_as_of: string | null; // YYYY-MM-DD
   deadline: string | null;
@@ -78,8 +80,18 @@ export interface Program {
     finder_url?: string; // the program's OWN approved-contractor search/list; we link, never copy or rank
     names?: string[]; // only when the program publishes a short static list on its page
   };
+  // Funds remaining: only from the program's own published figure (PRD X7)
+  funding?: {
+    remaining?: number;
+    total?: number;
+    scope?: string; // e.g. "SCE region, single-family"
+    as_of?: string; // YYYY-MM-DD
+    source_url?: string;
+    published: boolean; // false => UI says "no remaining amount published"
+  };
   application: {
     who_submits: "contractor" | "customer" | "either" | "unknown";
+    form_fields?: { label: string; kind: "text" | "date" | "number" | "select" | "upload" | "checkbox"; required: boolean; filled_by: "customer" | "contractor" | "unknown"; options?: string[] }[]; // A2 extracts from the official form (PRD C5)
     portal_url?: string;
     documents: string[]; // e.g. "final permit", "before/after photos", "invoice", "income verification"
     window?: string; // e.g. "within 1 year of purchase", "reserve before install"

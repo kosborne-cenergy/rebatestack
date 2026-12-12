@@ -1,0 +1,61 @@
+# Verified facts for the demo (Lane D answer-key seed)
+
+Read on official pages on 2026-12-12 by research agents. Amounts are subject to change, so **re-check on Build Day before recording the demo**. Status words: `verified` (read on the official page) · `likely` (search snippet or inference only) · `refuted` · `not found`.
+
+## South Coast AQMD — GO ZERO (air district)
+| Fact | Status | Quote / note | URL |
+|---|---|---|---|
+| Phase 2: $60.2M approved Oct 2, 2026 ($20M single-family, $20M multifamily, $20M flex) | verified | "approved $60.2 million in additional funding for GO ZERO Phase 2" | https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding |
+| Phase 1 single-family closed Sep 4, 2026 (funding depleted) | verified | "applications for single-family properties closed on September 4, 2026" | same |
+| Single-family $500–$1,000; $1,000–$2,000 in overburdened communities | verified | FAQ: $500 under 3 tons / $1,000 at 3+ tons, doubled in overburdened communities; water heater $500 / $1,000 ("subject to change") | https://www.aqmd.gov/home/go-zero-faqs |
+| Multifamily $500–$1,000/unit, $300K cap per property (cumulative) | verified | | same FAQ |
+| Installs on or after Sep 4, 2026 qualify; 180-day rolling window from Mar 2, 2027 | verified | "installed on or after September 4, 2026 will be eligible" | https://www.aqmd.gov/go-zero |
+| Finalized permit + old/new unit photos, model + serial numbers | verified | "Rebates will not be approved without finalized permits." | https://www.aqmd.gov/go-zero |
+| Single-family portal open | likely | portal live at gozeroprogram.com; "reopened Nov 6" is from a snippet only | https://gozeroprogram.com/ |
+| Multifamily opens Dec 4, 2026 | verified (date) | portal not loaded | https://gozeromultifamily.com/ |
+| Small business $4,000/system, open | verified | | https://gozerosmallbusiness.com/ |
+| Funds left | not published | "processed while funding lasts"; "may be paused" | |
+| Training / other incentives | page exists | | https://www.aqmd.gov/go-zero/go-zero-training · https://www.aqmd.gov/go-zero/go-zero-other-incentives |
+| Press-release PDF | blocked to bots | same text is in the newsletter | |
+
+## HEEHRA (federal funds, state-administered via TECH Clean California)
+| Fact | Status | Quote / note | URL |
+|---|---|---|---|
+| Single-family fully reserved since Feb 24, 2026 | verified | "single-family rebates are fully reserved for projects statewide" | https://techcleanca.com/incentives/heehrarebates/ |
+| Multifamily fully reserved since Sep 1, 2026; no new reservations | verified | | same |
+| "Income verifications after Feb 24 not processed" | **not found** | don't use | |
+| CEC page still says multifamily "available" | stale page | TECH is the authority; a good "trap" example | https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs |
+| HEEHRA Phase II ($152M) "not yet available" | verified (CEC) | watch item | same CEC page |
+| Remaining funds by region | page exists, not read | candidate for the funds-left meter | https://techcleanca.com/heat-pump-data/budget-report/ |
+
+## Anaheim Public Utilities (municipal utility, ZIP 92805)
+| Fact | Status | Quote / note | URL |
+|---|---|---|---|
+| $200 per ton, heat pump HVAC or ductless mini-split; min 14.3 SEER2 / 15+ SEER; replacement only | verified | "$200 per Ton" | https://www.anaheim.net/2579/Heating-Cooling-Systems |
+| Apply within 1 year of purchase | verified | "within 1 year of purchase of the product" | https://www.anaheim.net/1481/Rebate-Guidelines-Application |
+| AQMD heat pump rebate is "separate from APU's rebate" | verified wording | says "separate" / "additional", not "stack"; stacking is an inference | https://www.anaheim.net/2579/Heating-Cooling-Systems |
+| One application per measure per service address every 5 years; account in good standing; no new construction | verified | | guidelines page |
+| Open | likely | "effective until funding is expended"; no closure notice; funds left not published | |
+| Online application / paper form | verified | | https://apu.conservationrebates.com/ · https://www.anaheim.net/DocumentCenter/View/70621/Home-Incentives-Program-Application |
+
+## SCE (investor-owned utility, Irvine ZIP 92618)
+| Fact | Status | Quote / note | URL |
+|---|---|---|---|
+| "Standard SCE homeowners get $0 for a heat pump" (Gemini claim) | **refuted** | SCE factsheet: "$1,000 … for new heat pump HVAC … up to two … total of $2,000" via TECH Clean California, through contractors, "while funding lasts"; factsheet undated, so current status unknown | https://www.sce.com/factsheet/ConsolidatedHeatPumpPrograms |
+| Heat pump water heater $1,000 (up to $3,100 replacing gas) | verified (factsheet) | same caveat | same |
+| $75 smart thermostat credit | verified | a demand-response bill credit, not an equipment rebate | https://www.sce.com/save-money/savings-programs/ways-to-save-at-home/what-is-demand-response |
+| ESA income-qualified up to 250% FPL | partly | Whole Home ESA closed to new applications (D.26-07-007, ends 2026); standard ESA "subject to funding"; income tables conflict across pages | https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program |
+| SoCalGas heat pump rebate | not found | 2026 rebate app covers gas furnaces / water heaters (from a snippet) | https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf |
+| City of Irvine household heat pump rebate | not found | sustainability page shows a contractor training only | https://cityofirvine.org/sustainability |
+
+## ZIP → territory
+- 92805 = Anaheim (verified, city). 92618 = Irvine (likely). **Utility territory by ZIP isn't published by ZIP.** Irvine = SCE and Anaheim = APU are likely; confirm with an SCE / APU address lookup. This is why PRD §7 step 1 uses a restricted search to break utility ties.
+
+## Federal (IRS FAQ on P.L. 119-21) — verified
+§25C and §25D ended after Dec 31, 2025 (placed in service / expenditures made). §30D and §25E ended for vehicles acquired after Sep 30, 2025. §30C ended for property placed in service after Jun 30, 2026. See PRD §13.
+
+## What this means for the demo
+The real story is **not** "Irvine $0 vs Anaheim lots". It's: *same county, same air district, different utility → different stack and different paperwork.*
+- Anaheim: APU $200/ton (you apply, within 1 year) + GO ZERO.
+- Irvine: the TECH $1,000 heat pump incentive (your contractor claims it, while funds last) + GO ZERO.
+- Both: HEEHRA single-family fully reserved, and the federal §25C credit ended.

@@ -1,15 +1,26 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v1.1 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v1.3 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 0. The customer experience (start with the end in mind)
+
+### Who the customer is (the foundation)
+**The customer is the person who owns the property or the business, because they're the one who signs the contract, pays for the upgrade and receives the rebate.** Renters are out of scope: they can't authorize a heat pump or solar install, and most programs pay the owner.
+
+| Customer | Typical upgrade | What's different for them |
+|---|---|---|
+| **Property owner: their home** (single-family, condo, townhome) | Heat pump HVAC / water heater, EV charger, solar + battery | Residential programs; income-qualified tiers; usually the contractor or owner files |
+| **Property owner: rental or multifamily** (landlord, HOA, small apartment owner) | Heat pumps per unit, common-area upgrades, EV charging for tenants | Multifamily programs with per-unit amounts and per-property caps (e.g. GO ZERO $300K per property); tenant-protection conditions are common |
+| **Business owner** (owns or leases the space they operate in) | Efficiency upgrade, heat pump HVAC, EV charging, solar + battery | Business / commercial programs (e.g. GO ZERO small business $4,000 per system); a business that leases may need the landlord's sign-off, which the app flags |
+
+The intake asks **who you are** (property owner or business owner) and **what kind of property** (single-family · multifamily / rental · commercial / business space), then the goal, the ZIP and the income-qualified / small-business tier.
 
 Everything in this PRD exists to produce this experience. If a feature doesn't show up on this page, it's not Build Day work.
 
 ### The five questions a customer must be able to answer in under 2 minutes
 1. **How much can I get?** (a total, split by who pays it)
 2. **Why do I qualify, and what am I not getting and why?**
-3. **Is it still open today?**
+3. **Is it still open today, and is there money left?**
 4. **Who has to do the work, and who files?**
 5. **What do I do first?**
 
@@ -32,6 +43,7 @@ Everything in this PRD exists to produce this experience. If a feature doesn't s
 - conditions (e.g. "finalized permit + before/after photos required")
 - **who does the work:** "approved contractor required" + **Find an approved contractor** (opens the program's own finder)
 - **who files:** contractor / you, with the portal link and the time window
+- **funds left:** a meter when the program publishes its remaining budget (e.g. "$4.1M of $20M left in your region, as of Dec 10"), from the program's own budget report and dated. When nothing is published, it says *"Open while funds last; no remaining amount published"*, never an implied "plenty left"
 - source chip; hover shows the exact quote, click opens the page
 
 **Step 5 — Traps we caught (the trust builder).**
@@ -43,7 +55,14 @@ Everything in this PRD exists to produce this experience. If a feature doesn't s
 
 **Step 7 — Your plan.** A numbered checklist in the order that keeps the money: choose a contractor approved for every program you're stacking → reserve where required → pull the permit → install → photos + invoice → who files what, where, by when. Print / copy button.
 
-**Step 8 — Compare a neighbor.** *"Try 92618 (Irvine)"*: the same goal ten miles away gives a different stack. That's the local-impact moment.
+**Step 8 — Apply, with AI filling the form (you stay in control).** On each program card, **Start application**:
+1. The customer answers a short set of questions once (name, service address, account number from their bill, equipment model, install date, contractor). These stay in **their browser session only**: never stored by us and never sent to Tavily.
+2. Claude reads that program's own application form (fields pulled from the official page or PDF) and fills in an **answer sheet**: every form field, the customer's answer, and a copy button. Anything the form needs that we don't have is flagged ("upload: final permit", "your contractor enters this").
+3. **Open the official application** opens the program's own portal in a new tab. The customer pastes (or, stretch goal, lets the in-browser helper fill the fields), checks everything, and **presses submit themselves**.
+
+RebateStack never submits, never creates the customer's portal account, and never handles passwords, payment details or a bank account. When the contractor files instead of the customer, the sheet becomes a **hand-off sheet** for the contractor.
+
+**Step 9 — Compare a neighbor.** *"Try 92618 (Irvine)"*: the same goal ten miles away gives a different stack. That's the local-impact moment.
 
 ### What the customer never sees
 A spinner with no steps, an error screen, a number without a source, a guessed status, a contractor we chose for them, or a request for their name, address, income amount or email.
@@ -54,7 +73,10 @@ A spinner with no steps, an error screen, a number without a source, a guessed s
 | South Coast AQMD GO ZERO Phase 2 | Board approved $60.2M on Oct 2, 2026. Single-family $500–$1,000, or $1,000–$2,000 in overburdened communities. Installs on or after Sep 4, 2026. Finalized permit + old/new unit photos required. Single-family portal live | aqmd.gov/go-zero · aqmd.gov/home/go-zero-faqs · AQMD Oct–Dec 2026 newsletter |
 | HEEHRA (TECH Clean California) | Single-family fully reserved since Feb 24, 2026; multifamily since Sep 1, 2026 | techcleanca.com/incentives/heehrarebates/ |
 | Federal §25C / §25D / §30D / §25E / §30C | Ended (dates in §13) | IRS P.L. 119-21 FAQ |
-| Anaheim Public Utilities; SCE (Irvine) | Being checked; not used until confirmed | anaheim.net · sce.com |
+| Anaheim Public Utilities (92805) | $200 per ton, heat pump HVAC / mini-split, replacement only, apply within 1 year; its page calls the AQMD rebate "separate" from APU's | anaheim.net/2579 · anaheim.net/1481 |
+| SCE / TECH Clean California (Irvine 92618) | $1,000 per heat pump HVAC system (up to 2), claimed through the contractor, "while funding lasts"; current funding unknown. (An AI summary said "$0", which was wrong) | sce.com/factsheet/ConsolidatedHeatPumpPrograms |
+
+Full checked list with quotes and URLs: `docs/VERIFIED_FACTS.md`. Demo story: **same county, same air district, different utility → a different stack and different paperwork** (Anaheim: you file APU within a year; Irvine: your contractor claims TECH).
 
 ## 0b. System overview and requirements
 
@@ -66,7 +88,7 @@ RebateStack answers one question for one person: **"What money can I actually ge
 
 | Actor | What they need | How they reach it (Build Day) | Later |
 |---|---|---|---|
-| **Customer** (homeowner, renter, small business in California) | Their total, what's excluded and why, what's new for them, approved contractors, how to apply | The **website**: ZIP + goal + 2 toggles → report | Shareable report link; "watch this for me" alerts; an API/MCP endpoint so other AI agents can ask on a customer's behalf |
+| **Customer** (California property owner or business owner) | Their total, what's excluded and why, what's new for them, approved contractors, how to apply | The **website**: ZIP + goal + 2 toggles → report | Shareable report link; "watch this for me" alerts; an API/MCP endpoint so other AI agents can ask on a customer's behalf |
 | **Judge / visitor** | Proof it's real: live Tavily + Claude work, a citation that clicks through | The same website, with the trace rail visible | n/a |
 | **Our team (operator)** | Sources kept current, index fresh, credits under control | Scripts + ledger + a "last refreshed" line | Scheduled runs, an admin page |
 
@@ -110,6 +132,7 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 | C2 **Stacker** | Best legal total; exclusions with reasons; **operational conflicts** (stacked programs need different contractors / filers, or one needs a reservation before the contract is signed) | code only | stack, excluded, by-level totals, conflict warnings | open-only total; conflict rules |
 | C3 **Re-checker** | Confirm the matched programs are still open at the same amount, and find what's new for this person | /extract (≤8 pages), restricted /search | `recheck` per program, `new_for_you` | run credit cap; steps down to index mode |
 | C4 **Application Guide** | Contractor requirement, finder link, who files, documents, order of steps | from program records | checklist | fields only from quoted evidence |
+| C5 **Form Filler** | Fill the program's application for this customer, for them to submit | the indexed form-field list (A2 extracts it) + Claude, with the customer's session answers | answer sheet with copy buttons; contractor hand-off sheet; stretch: in-browser field fill | never submits; session-only data; no credentials or payment |
 
 ### 0b.4 Requirements
 
@@ -128,6 +151,8 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 - **X4** Every number opens its source page and shows its quote.
 - **X5** No account, no personal data stored. Only ZIP, goal and two toggles are used, and income is a tier, never an amount.
 - **X6** The app shows "estimates, confirm with the program" everywhere. It gives no tax or legal advice.
+- **X7** Funds remaining are shown only from the program's own published figure, with its as-of date. Otherwise the card says no figure is published.
+- **X8** Application help prepares, the customer submits. Answers are session-only; Claude fills an answer sheet from the program's own form fields; the official portal opens in a new tab; the customer reviews and submits. We never submit, create accounts, or handle passwords, payment or bank details.
 
 **Agents and operations (A)**
 - **A1** Project agents run only when started by the team (Build Day). Scheduling is later.
@@ -138,10 +163,12 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 **Build Day cutline**
 - All 31 registry entries are listed (the coverage story). **8–10 are fully verified**: the ones that govern the 3 demo ZIPs, plus HEEHRA and the federal ended-credit rules.
 - One script runs the project loop (refresh → index → changes). No scheduler.
+- Funds-left meter for any demo program that publishes a figure (e.g. TECH Clean California's budget report).
+- Form filling: the **answer sheet** for one demo program (e.g. GO ZERO single-family). The in-browser autofill is a stretch goal only.
 - All three run modes behind one switch; the demo default is `hybrid`.
 - To check before adding (from an AI summary, not yet verified): additional regional energy networks (Inland, San Diego, rural RENs), BayREN Home+ ending, a TECH Clean California Aliso Canyon offering (Nov 2026), HEEHRA Phase II.
 
-**Non-goals for Build Day:** alerts and emails, accounts, saved reports, an outside API/MCP, states other than California, filing applications for people.
+**Non-goals for Build Day:** alerts and emails, accounts, saved reports, an outside API/MCP, states other than California, **submitting** applications for people (we fill, they submit).
 
 ### 0b.5 Decisions the team must make in the first 30 minutes
 1. The three demo ZIPs (§4a).
@@ -184,7 +211,7 @@ A plain LLM can't fix this, because its knowledge stops at its training cutoff a
 
 ## 4. Users and core scenario
 
-**Primary user:** a homeowner, renter or small-business owner about to make one upgrade.
+**Primary user:** a California property owner (home, rental or multifamily) or business owner about to make one upgrade.
 
 **Core scenario:** "I'm in 92618, I own my home, I'm income-qualified, I want a heat pump." In under 30 seconds the user gets: "$X open now across 3 programs; Program B excluded because it can't be combined with A; Program C waitlisted since [date]; reserve A before install."
 
@@ -213,7 +240,8 @@ California is a good single-state proof because one ZIP can sit under several la
 |---|---|---|
 | ZIP code | text, 5 digits | California ZIPs only (90001–96162), validated before any API call |
 | Goal | 4 presets | Heat pump HVAC / water heater · EV + home charger · Small-business efficiency upgrade · Solar + home battery |
-| Applicant type | toggle | Homeowner · Renter · Small business |
+| Who you are | toggle | Property owner · Business owner |
+| Property type | toggle | Single-family home · Multifamily / rental · Commercial / business space |
 | Tier | toggle | Standard · Income-qualified (or small business under 25 staff) |
 
 Presets instead of free text keep every search query sharp, and an odd input can't derail the demo.
@@ -288,7 +316,7 @@ Rough cost: ~26 sources × ~10 program pages ≈ 260 extracts ≈ 100–120 Tavi
   "level": "city | county | utility | air_district | state | federal",
   "goal": "heat_pump | ev | smb_efficiency | solar_battery",
   "amount": { "type": "fixed | per_unit | percent_cost | up_to", "value": 0, "unit": "string", "cap": 0 },
-  "eligibility": { "applicant": ["homeowner", "renter", "small_business"], "income_qualified_only": false },
+  "eligibility": { "applicant": ["property_owner", "business_owner"], "property_type": ["single_family", "multifamily", "commercial"], "income_qualified_only": false },
   "status": "open | waitlisted | closed | unknown",
   "status_as_of": "YYYY-MM-DD or null",
   "deadline": "YYYY-MM-DD or null",
@@ -377,7 +405,7 @@ The source plan (a Gemini conversation) states several facts that were never che
    - §30C (home charger) ends for property *placed in service* after 30 Jun 2026.
 
    Our quotes came through a page-summarizing fetch tool, so re-read the IRS page before quoting it word for word. Not legal or tax advice.
-2. **Checked 2026-12-12 on official pages:** HEEHRA single-family fully reserved since Feb 24, 2026, and multifamily since Sep 1, 2026 (techcleanca.com). GO ZERO Phase 2: $60.2M approved Oct 2, 2026, with installs on or after Sep 4, 2026 eligible (aqmd.gov). **Not supported:** "income verifications after Feb 24 aren't processed", so don't use it. The CEC's HEEHRA page is stale and still reads "available"; TECH is the authority. HEEHRA Phase II ($152M) is "not yet available", so watch for it. **Still checking:** Anaheim PU $200/ton and SCE heat pump offers.
+2. **Checked 2026-12-12 on official pages:** HEEHRA single-family fully reserved since Feb 24, 2026, and multifamily since Sep 1, 2026 (techcleanca.com). GO ZERO Phase 2: $60.2M approved Oct 2, 2026, with installs on or after Sep 4, 2026 eligible (aqmd.gov). **Not supported:** "income verifications after Feb 24 aren't processed", so don't use it. The CEC's HEEHRA page is stale and still reads "available"; TECH is the authority. HEEHRA Phase II ($152M) is "not yet available", so watch for it. Anaheim PU $200/ton is **verified**. "SCE customers get $0" is **refuted**: SCE lists a $1,000 TECH heat pump incentive. See `docs/VERIFIED_FACTS.md`.
 3. ~~Tavily parameter names and limits~~ **Confirmed 2026-12-12**, see `docs/TAVILY_NOTES.md`. Snapshot was not found in Tavily's docs, so don't plan on it.
 4. Event rules: judging criteria, demo length, submission format and whether Snapshot is available. Confirm at kickoff.
 
