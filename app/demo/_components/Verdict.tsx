@@ -311,7 +311,7 @@ export function ApprovalCadence() {
     <figure className="panel" style={{ margin: 0 }}>
       <h2 style={{ marginBottom: 0 }}>How long approval takes</h2>
       <p className="subline" style={{ margin: 0 }}>
-        Contractors are approved all year; retailers sign up once a year. A contractor list saved last month can already be wrong, so check the program’s own finder before you book.
+        A contractor list saved last month can already be wrong, so check the program’s own finder before you book.
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
