@@ -10,11 +10,13 @@
     "announcement_paths": "select_paths regexes for news/press/program-update pages (the 'what is new' watch)",
     "seed_urls": "known starting pages, filled in on Build Day",
     "verified": "false until confirmed live",
-    "contractor_paths": "select_paths regexes for approved/participating contractor finders, contractor enrollment + training pages, and how-to-apply / application portal pages"
+    "contractor_paths": "select_paths regexes for approved/participating contractor finders, contractor enrollment + training pages, and how-to-apply / application portal pages",
+    "name": "display name (jurisdiction strip, trace rail)"
   },
   "sources": [
     {
       "id": "irs-energy-credits",
+      "name": "IRS (federal tax credits)",
       "layer": "federal",
       "domain": "irs.gov",
       "covers": {
@@ -50,6 +52,7 @@
     },
     {
       "id": "doe-home-rebates",
+      "name": "U.S. Department of Energy",
       "layer": "federal",
       "domain": "energy.gov",
       "covers": {
@@ -81,6 +84,7 @@
     },
     {
       "id": "usda-reap",
+      "name": "USDA Rural Development (REAP)",
       "layer": "federal",
       "domain": "rd.usda.gov",
       "covers": {
@@ -110,6 +114,7 @@
     },
     {
       "id": "cpuc",
+      "name": "CPUC",
       "layer": "regulator",
       "domain": "cpuc.ca.gov",
       "covers": {
@@ -148,6 +153,7 @@
     },
     {
       "id": "cec",
+      "name": "California Energy Commission",
       "layer": "state",
       "domain": "energy.ca.gov",
       "covers": {
@@ -180,6 +186,7 @@
     },
     {
       "id": "tech-clean-ca",
+      "name": "TECH Clean California",
       "layer": "state",
       "domain": "techcleanca.com",
       "covers": {
@@ -209,6 +216,7 @@
     },
     {
       "id": "carb",
+      "name": "California Air Resources Board",
       "layer": "state",
       "domain": "ww2.arb.ca.gov",
       "covers": {
@@ -238,6 +246,7 @@
     },
     {
       "id": "energy-upgrade-ca",
+      "name": "Energy Upgrade California",
       "layer": "program_administrator",
       "domain": "energyupgradeca.org",
       "covers": {
@@ -272,6 +281,7 @@
     },
     {
       "id": "golden-state-rebates",
+      "name": "Golden State Rebates",
       "layer": "program_administrator",
       "domain": "goldenstaterebates.com",
       "covers": {
@@ -301,6 +311,7 @@
     },
     {
       "id": "socalren",
+      "name": "SoCalREN",
       "layer": "program_administrator",
       "domain": "socalren.org",
       "covers": {
@@ -332,6 +343,7 @@
     },
     {
       "id": "bayren",
+      "name": "BayREN",
       "layer": "program_administrator",
       "domain": "bayren.org",
       "covers": {
@@ -372,6 +384,7 @@
     },
     {
       "id": "3c-ren",
+      "name": "3C-REN",
       "layer": "program_administrator",
       "domain": "3c-ren.org",
       "covers": {
@@ -405,6 +418,7 @@
     },
     {
       "id": "la-county",
+      "name": "Los Angeles County",
       "layer": "county",
       "domain": "lacounty.gov",
       "covers": {
@@ -439,6 +453,7 @@
     },
     {
       "id": "orange-county",
+      "name": "Orange County",
       "layer": "county",
       "domain": "ocgov.com",
       "covers": {
@@ -473,6 +488,7 @@
     },
     {
       "id": "sacramento-county",
+      "name": "Sacramento County",
       "layer": "county",
       "domain": "saccounty.gov",
       "covers": {
@@ -507,6 +523,7 @@
     },
     {
       "id": "city-los-angeles",
+      "name": "City of Los Angeles",
       "layer": "city",
       "domain": "lacity.gov",
       "covers": {
@@ -541,6 +558,7 @@
     },
     {
       "id": "city-irvine",
+      "name": "City of Irvine",
       "layer": "city",
       "domain": "cityofirvine.org",
       "covers": {
@@ -575,6 +593,7 @@
     },
     {
       "id": "city-anaheim",
+      "name": "City of Anaheim",
       "layer": "city",
       "domain": "anaheim.net",
       "covers": {
@@ -606,6 +625,7 @@
     },
     {
       "id": "city-sacramento",
+      "name": "City of Sacramento",
       "layer": "city",
       "domain": "cityofsacramento.gov",
       "covers": {
@@ -640,6 +660,7 @@
     },
     {
       "id": "sf-environment",
+      "name": "SF Environment",
       "layer": "city",
       "domain": "sfenvironment.org",
       "covers": {
@@ -674,6 +695,7 @@
     },
     {
       "id": "pge",
+      "name": "PG&E",
       "layer": "utility_iou",
       "domain": "pge.com",
       "covers": {
@@ -707,6 +729,7 @@
     },
     {
       "id": "sce",
+      "name": "Southern California Edison",
       "layer": "utility_iou",
       "domain": "sce.com",
       "covers": {
@@ -740,6 +763,7 @@
     },
     {
       "id": "sdge",
+      "name": "SDG&E",
       "layer": "utility_iou",
       "domain": "sdge.com",
       "covers": {
@@ -775,6 +799,7 @@
     },
     {
       "id": "socalgas",
+      "name": "SoCalGas",
       "layer": "utility_iou",
       "domain": "socalgas.com",
       "covers": {
@@ -805,6 +830,7 @@
     },
     {
       "id": "ladwp",
+      "name": "LADWP",
       "layer": "utility_muni",
       "domain": "ladwp.com",
       "covers": {
@@ -838,6 +864,7 @@
     },
     {
       "id": "smud",
+      "name": "SMUD",
       "layer": "utility_muni",
       "domain": "smud.org",
       "covers": {
@@ -871,6 +898,7 @@
     },
     {
       "id": "anaheim-pu",
+      "name": "Anaheim Public Utilities",
       "layer": "utility_muni",
       "domain": "anaheim.net",
       "covers": {
@@ -903,6 +931,7 @@
     },
     {
       "id": "scaqmd",
+      "name": "South Coast AQMD",
       "layer": "air_district",
       "domain": "aqmd.gov",
       "covers": {
@@ -939,6 +968,7 @@
     },
     {
       "id": "baaqmd",
+      "name": "Bay Area AQMD",
       "layer": "air_district",
       "domain": "baaqmd.gov",
       "covers": {
@@ -980,6 +1010,7 @@
     },
     {
       "id": "valleyair",
+      "name": "San Joaquin Valley APCD",
       "layer": "air_district",
       "domain": "valleyair.org",
       "covers": {
@@ -1019,6 +1050,7 @@
     },
     {
       "id": "sacmetro-aqmd",
+      "name": "Sacramento Metropolitan AQMD",
       "layer": "air_district",
       "domain": "airquality.org",
       "covers": {

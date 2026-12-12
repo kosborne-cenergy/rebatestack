@@ -1,0 +1,66 @@
+{
+  "_about": "Lane B. 'What's new' feed (ChangeItem[]), the registry-refresh diff baseline. Every item was checked on its official page (docs/VERIFIED_FACTS.md Update 3, 2026-12-12). Optional only_zip3 limits an item to ZIPs starting with those prefixes; lib/watch.ts strips it before the item reaches the UI.",
+  "refreshed_at": "2026-12-12T18:00:00Z",
+  "items": [
+    {
+      "source_id": "scaqmd",
+      "kind": "reopened",
+      "title": "GO ZERO single-family Phase 2: rebate portal opened Nov 6, 2026",
+      "url": "https://www.aqmd.gov/go-zero/go-zero-background-materials",
+      "date": "2026-11-06",
+      "first_seen": "2026-12-12T18:00:00Z",
+      "goals": ["heat_pump"],
+      "quote": "Phase 2 of the GO ZERO Single Family Rebate Application Portal opened on Friday, November 6, 2026, at 9:00 AM."
+    },
+    {
+      "source_id": "scaqmd",
+      "kind": "reopened",
+      "title": "GO ZERO multifamily Phase 2 opened Dec 4, 2026",
+      "url": "https://www.aqmd.gov/go-zero",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-12T18:00:00Z",
+      "goals": ["heat_pump"],
+      "only_property_type": ["multifamily"]
+    },
+    {
+      "source_id": "tech-clean-ca",
+      "kind": "new_program",
+      "title": "TECH Clean California: $20M for San Fernando Valley (Aliso Canyon) single-family homes",
+      "url": "https://techcleanca.com/incentives/",
+      "date": "2026-11-02",
+      "first_seen": "2026-12-12T18:00:00Z",
+      "goals": ["heat_pump"],
+      "quote": "As of November 2, 2026, $20 million in home electrification and upgrade incentives are available",
+      "only_zip3": ["913", "914", "916"]
+    },
+    {
+      "source_id": "cec",
+      "kind": "upcoming",
+      "title": "CEC HOMES pay-for-performance rebates: implementer being selected (RFP-26-501), no rebates live yet",
+      "url": "https://www.energy.ca.gov/solicitations/2026-10/rfp-26-501-homes-pay-performance-statewide-implementer",
+      "date": null,
+      "first_seen": "2026-12-12T18:00:00Z",
+      "goals": ["heat_pump"],
+      "quote": "P4P: The P4P program will be available to all income levels."
+    },
+    {
+      "source_id": "cec",
+      "kind": "upcoming",
+      "title": "HEEHRA Phase II: date to be announced",
+      "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+      "date": null,
+      "first_seen": "2026-12-12T18:00:00Z",
+      "goals": ["heat_pump"],
+      "quote": "HEEHRA Phase II rebate availability will be announced at a later date."
+    },
+    {
+      "source_id": "cpuc",
+      "kind": "closed",
+      "title": "SGIP: general-market budgets closed (equity budgets waitlisted)",
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "date": null,
+      "first_seen": "2026-12-12T18:00:00Z",
+      "goals": ["solar_battery"]
+    }
+  ]
+}
