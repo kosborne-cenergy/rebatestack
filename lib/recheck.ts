@@ -29,6 +29,11 @@ function keyUrls(p: Program): string[] {
 }
 
 export async function recheckPrograms(programs: Program[], emit: Emit): Promise<Program[]> {
+  return (await recheckProgramsWithPages(programs, emit)).programs;
+}
+
+/** Same as recheckPrograms, and also returns the page text it re-read (for the Claude status step). */
+export async function recheckProgramsWithPages(programs: Program[], emit: Emit): Promise<{ programs: Program[]; pages: { url: string; markdown: string }[] }> {
   const t = () => Date.now();
   const t0 = t();
   // Pick up to MAX_PAGES URLs, taking each program's most important page first.
@@ -98,5 +103,5 @@ export async function recheckPrograms(programs: Program[], emit: Emit): Promise<
     ms: t() - t0,
     t: t(),
   });
-  return out;
+  return { programs: out, pages: livePages.map((p) => ({ url: p.url, markdown: p.markdown })) };
 }

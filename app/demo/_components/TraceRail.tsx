@@ -11,6 +11,7 @@ const ENDPOINT: Record<string, { label: string; kind: "tavily" | "claude" | "loc
   recheck: { label: "Tavily /extract", kind: "tavily" },
   rank: { label: "Claude Haiku", kind: "claude" },
   facts: { label: "Claude Sonnet", kind: "claude" },
+  claude: { label: "Claude (Haiku)", kind: "claude" },
   route: { label: "local", kind: "local" },
   index: { label: "index", kind: "local" },
   stack: { label: "our code", kind: "local" },
