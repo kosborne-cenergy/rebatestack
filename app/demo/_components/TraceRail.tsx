@@ -1,6 +1,21 @@
 "use client";
 import type { AnalysisState } from "@/lib/ui/analysisReducer";
 
+// Which API each step calls, so judges can see the live Tavily work.
+const ENDPOINT: Record<string, { label: string; kind: "tavily" | "claude" | "local" }> = {
+  discover: { label: "Tavily /search", kind: "tavily" },
+  news: { label: "Tavily /search", kind: "tavily" },
+  gapfill: { label: "Tavily /search", kind: "tavily" },
+  map: { label: "Tavily /map", kind: "tavily" },
+  extract: { label: "Tavily /extract", kind: "tavily" },
+  recheck: { label: "Tavily /extract", kind: "tavily" },
+  rank: { label: "Claude Haiku", kind: "claude" },
+  facts: { label: "Claude Sonnet", kind: "claude" },
+  route: { label: "local", kind: "local" },
+  index: { label: "index", kind: "local" },
+  stack: { label: "our code", kind: "local" },
+};
+
 const MODE_LABEL: Record<string, string> = { hybrid: "Index + live re-check", index: "Index only", live: "Live" };
 const STEP_DOWN: Record<string, string> = {
   run_cap: "stepped down: this run hit its credit cap",
@@ -32,7 +47,10 @@ export function TraceRail({ state }: { state: AnalysisState }) {
               <span className="spin" role="img" aria-label="running" />
             )}
             <div>
-              <div className="l">{s.label || s.stage}</div>
+              <div className="l">
+                {s.label || s.stage}
+                {ENDPOINT[s.stage] && <span className={`ep ${ENDPOINT[s.stage].kind}`}>{ENDPOINT[s.stage].label}</span>}
+              </div>
               <div className="m">
                 {s.status === "done" ? "Done" : "Running…"}
                 {s.count !== undefined && ` · ${s.count} found`}

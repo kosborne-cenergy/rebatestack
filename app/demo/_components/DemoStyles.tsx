@@ -100,7 +100,17 @@ background:var(--bg);color:var(--ink);font:19px/1.5 Nunito,"Trebuchet MS",system
 .rs .ready h2{margin:0}
 .rs .errcard{background:var(--badbg);color:var(--bad);border-radius:20px;padding:22px;display:grid;gap:10px}
 .rs .errcard p{margin:0;color:var(--ink)}
-.rs footer.band{background:var(--panel);font-size:16px;color:var(--soft)}
+.rs .ep{display:inline-block;margin-left:8px;padding:0 8px;border-radius:99px;font-size:12px;font-weight:800;vertical-align:middle;line-height:20px}
+.rs .ep.tavily{background:var(--ink);color:var(--bg)}
+.rs .ep.claude{background:var(--infobg);color:var(--info)}
+.rs .ep.local{background:var(--panel);color:var(--soft)}
+.rs .cite{white-space:nowrap}
+.rs .owner-fixed{display:flex;align-items:center;min-height:52px;padding:0 14px;border-radius:12px;background:var(--panel);font-weight:700}
+.rs .cite .fav{vertical-align:-2px;margin-right:5px;border-radius:3px}
+.rs .foot-row{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:8px max(16px,calc((100vw - 1200px)/2));background:var(--panel);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(58,33,22,.08);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.rs .foot-row .confirm{margin:0;color:var(--ink)}
+.rs .foot-mode{display:flex;align-items:center;gap:8px}
+.rs footer.band{padding-bottom:84px;background:var(--panel);font-size:16px;color:var(--soft)}
 .rs footer p{margin:0 0 8px;max-width:80em}
 .rs .drawer{position:fixed;right:16px;bottom:16px;width:min(460px,calc(100vw - 32px));max-height:75vh;overflow:auto;background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;display:grid;gap:12px;box-shadow:0 20px 50px -20px rgba(0,0,0,.5);z-index:20}
 .rs .drawer .item{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:6px}

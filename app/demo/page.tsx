@@ -8,7 +8,8 @@ import { usePlan } from "@/lib/ui/usePlan";
 import { DemoStyles } from "./_components/DemoStyles";
 import { Intake } from "./_components/Intake";
 import { TraceRail } from "./_components/TraceRail";
-import { Footer, Hero, LevelStrip, NewForYou, Traps, WhoServes, YourMoney, YourPlan } from "./_components/Verdict";
+import { Wordmark, MoneyStack } from "@/components/graphics";
+import { Footer, Hero, NewForYou, Traps, WhoServes, YourMoney, YourPlan } from "./_components/Verdict";
 import { PlanDrawer } from "./_components/PlanDrawer";
 
 const DEFAULT_INPUT: RunInput = {
@@ -39,7 +40,7 @@ export default function DemoPage() {
       <header>
         <nav>
           <div className="wrap">
-            <b>RebateStack · Rebate finder</b>
+            <Wordmark height={34} />
             <button type="button" className="pill" onClick={() => setDrawer((d) => !d)} aria-expanded={drawer}>
               My plan{plan.items.length ? ` (${plan.items.length})` : ""}
             </button>
@@ -101,7 +102,7 @@ export default function DemoPage() {
             {report && (
               <>
                 <Hero report={report} final={state.reportFinal} />
-                <LevelStrip report={report} />
+                <MoneyStack by_level={report.by_level} total={report.total} />
                 <WhoServes report={report} />
                 <YourMoney
                   report={report}
@@ -137,7 +138,7 @@ export default function DemoPage() {
         </div>
       </main>
 
-      <Footer report={report} />
+      <Footer report={report} mode={mode} onMode={setMode} />
 
       {drawer && (
         <PlanDrawer plan={plan} totals={totals} onClose={() => setDrawer(false)} onStatus={setStatus} onRemove={untrack} />
