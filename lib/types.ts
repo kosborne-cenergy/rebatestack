@@ -15,7 +15,7 @@ export interface RunInput {
 }
 
 // ---- Lane B output: who governs this ZIP, and which pages to read ----
-export type AgencyLevel = "city" | "county" | "utility" | "air_district" | "state" | "federal";
+export type AgencyLevel = "city" | "county" | "utility" | "cca" | "air_district" | "program_administrator" | "regulator" | "state" | "federal";
 
 export interface Agency {
   name: string;
@@ -148,6 +148,9 @@ export interface Report {
   counts: { agencies: number; pages_read: number; pages_failed: number };
   read_at: string; // ISO timestamp
   registry_refreshed_at: string; // ISO timestamp of the last scripts/refresh-registry.ts run
+  jurisdiction: { name: string; level: AgencyLevel; role?: string }[]; // "Who serves 92805" strip (PRD §0 step 2)
+  meter?: CreditMeter;
+  sample?: boolean; // true only in fixtures/sample-report.json
 }
 
 // ---- Lane A: run modes + credit budget (PRD §11a) ----
@@ -162,11 +165,13 @@ export interface CreditMeter {
 }
 
 // ---- Lane A: SSE events the UI (Lane E) renders ----
-export type TraceStage = "discover" | "map" | "rank" | "extract" | "facts" | "gapfill" | "stack";
+// hybrid flow: route -> index -> stack -> (report) -> recheck + news -> (updated report)
+export type TraceStage = "route" | "index" | "discover" | "map" | "rank" | "extract" | "facts" | "recheck" | "news" | "gapfill" | "stack";
 
 export type RunEvent =
   | { type: "stage_start"; stage: TraceStage; label: string; t: number }
   | { type: "stage_done"; stage: TraceStage; label: string; count?: number; failed?: number; ms: number; t: number }
   | { type: "url"; stage: TraceStage; url: string; ok: boolean; t: number }
-  | { type: "report"; report: Report; t: number }
+  | { type: "report"; report: Report; final: boolean; t: number } // first from the index (final=false), then after the live re-check (final=true)
+  | { type: "meter"; meter: CreditMeter; t: number }
   | { type: "error"; message: string; t: number }; // non-fatal; the run keeps going where it can

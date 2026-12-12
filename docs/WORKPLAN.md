@@ -16,17 +16,17 @@ Next.js App Router + TypeScript, one repo, deploy to Vercel (or localhost for th
 
 ## PRD is frozen at v1.3. Build to this cutline.
 
-**Tier 1 — must work end to end by 2:30**
+**Must-have — works end to end by 2:30**
 - Irvine (92618) and Anaheim (92805), heat pump, property owner: runs live in `hybrid` mode.
 - Trace rail streams both live Tavily calls: the restricted announcement `/search` and the `/extract` re-check.
 - Cited cards: Open · Excluded / conflict · Closed (HEEHRA, federal §25C), each with contractor rule + finder link + who files.
 - Live / cached switch works with Wi-Fi off.
 
-**Tier 2 — only after Tier 1 is green**
+**Stretch — only after the must-have list is green**
 - Third demo ZIP (SMUD or Bay Area).
 - AI answer sheet for one program (GO ZERO single-family).
 - Funds-left meter.
-- Verifying sources beyond the core 6–8.
+- Verifying sources beyond the core 8–10.
 
 **Hard rules**
 - Only Lane A edits `lib/types.ts`. Need a field? Ask in the Lane A issue.

@@ -54,8 +54,20 @@ Read on official pages on 2026-12-12 by research agents. Amounts are subject to 
 ## Federal (IRS FAQ on P.L. 119-21) — verified
 §25C and §25D ended after Dec 31, 2025 (placed in service / expenditures made). §30D and §25E ended for vehicles acquired after Sep 30, 2025. §30C ended for property placed in service after Jun 30, 2026. See PRD §13.
 
+
+## Update 2 (checked 2026-12-12, official pages)
+| Fact | Status | Quote / note | URL |
+|---|---|---|---|
+| **GO ZERO pays only when a gas/propane furnace or water heater is replaced**; heat pump replacing AC only is excluded | verified | "Rebates are not provided for heat pumps only replacing an AC without also replacing a gas or propane furnace." | https://www.aqmd.gov/home/go-zero-faqs |
+| GO ZERO small business $4,000 = **heat pump water heater replacing gas/propane only**, one per business, installs on/after Dec 8, 2025 | verified | "For small business rebates, the program incentivizes heat pump water heaters replacing a gas or propane water heater." | https://www.aqmd.gov/home/go-zero-faqs · https://gozerosmallbusiness.com/ |
+| TECH Clean California $20M single-family offering (two $10M budgets: general market ≥80% AMI, income-qualified <80% AMI), projects started on/after Nov 2, 2026, **San Fernando Valley / Aliso Canyon priority ZIPs only** (91303–91313, 91316, 91324–91330, 91335, 91337, 91343, 91344, 91401–91413, 91416, 91423, 91426, 91436); rest of SFV in 2027 | verified | "$20 million dollars of single-family incentives are now available to residents in the San Fernando Valley impacted by the Aliso Canyon gas storage facility" | https://techcleanca.com/incentives/sanfernandovalley/ |
+| SCE factsheet "$1,000 heat pump HVAC … while funding lasts" | **stale, undated** (only dated text is a 2023–24 income table) | treat as a TRAP: no open general-market TECH single-family offering found for Irvine 92618 | https://www.sce.com/factsheet/ConsolidatedHeatPumpPrograms |
+| TECH "single-family reservations closed Nov 14, 2025" (AI claim) | **not found** | don't use; the TECH budget table is JS-rendered, so check it in a browser | https://techcleanca.com/heat-pump-data/budget-report/ |
+
+**Demo implications:** the demo homeowner is **replacing a gas furnace + AC with a heat pump** (otherwise GO ZERO doesn't apply). Irvine: GO ZERO only, and the app flags SCE's $1,000 TECH line as a stale page contradicted by TECH (Irvine isn't in the SFV ZIP list). Anaheim: APU $200/ton + GO ZERO.
+
 ## What this means for the demo
 The real story is **not** "Irvine $0 vs Anaheim lots". It's: *same county, same air district, different utility → different stack and different paperwork.*
 - Anaheim: APU $200/ton (you apply, within 1 year) + GO ZERO.
-- Irvine: the TECH $1,000 heat pump incentive (your contractor claims it, while funds last) + GO ZERO.
+- Irvine: GO ZERO only. SCE's "$1,000 TECH" line is a stale-page trap (see Update 2).
 - Both: HEEHRA single-family fully reserved, and the federal §25C credit ended.

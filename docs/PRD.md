@@ -1,6 +1,15 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v1.3 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · v1.3 (frozen) for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+
+> ## Build this (read first: 60 seconds)
+> - **Customer:** a California **property owner or business owner**. **Input:** ZIP + goal + three toggles (who you are · property type · Standard / Income-qualified).
+> - **Data:** a registry of official CA sources (`data/ca-sources.json`) → mapped and extracted ahead of time into a program index. **No open-web search.**
+> - **Query (`hybrid`, the default):** filter the index (≤2 s answer) → re-check the matched 3–8 pages live with Tavily `/extract` + one `/search` restricted to the ZIP's sources (≤20 s) → update the cards.
+> - **Output:** total by level, Open / Excluded / Closed cards with quotes, contractor rule + who files, New for you, an ordered checklist. Claude quotes; **code does the math**.
+> - **Demo:** Anaheim 92805 vs Irvine 92618, homeowner replacing a **gas furnace + AC** with a heat pump. Facts are in `docs/VERIFIED_FACTS.md`.
+> - **Scope / clock / lanes:** `docs/WORKPLAN.md` (Must-have by 2:30). **Data types:** `lib/types.ts`.
+> - **When sections disagree, §0, §0b, WORKPLAN.md and lib/types.ts win.** §1 onward is earlier, more detailed reference: §7 describes only the `live` mode and per-source fallback, and §12's clock is replaced by WORKPLAN.
 
 ## 0. The customer experience (start with the end in mind)
 
@@ -26,11 +35,11 @@ Everything in this PRD exists to produce this experience. If a feature doesn't s
 
 ### The journey: one page, top to bottom
 
-**Step 1 — Ask (5 seconds).** Headline: *"California rebates you can actually get, checked today."* The customer enters a ZIP, picks a goal (heat pump · EV + charger · small-business upgrade · solar + battery), says whether they own, rent or run a business, and ticks whether they're income-qualified. Two example chips, "Anaheim heat pump" and "Irvine heat pump", let a judge try it in one click.
+**Step 1 — Ask (5 seconds).** Headline: *"California rebates you can actually get, checked today."* The customer enters a ZIP, picks a goal (heat pump · EV + charger · small-business upgrade · solar + battery), picks who they are (property owner or business owner) and the property type, and ticks Standard or Income-qualified. Two example chips, "Anaheim heat pump" and "Irvine heat pump", let a judge try it in one click.
 
 **Step 2 — The answer (about 1 second, from the index).**
 > **Up to $X available now for a heat pump in 92805**
-> Federal $0 (checked) · State $0 (checked) · Air district $X · Utility $Y · City $0 (checked) · County $0 (checked)
+> Federal $0 (checked) · State $0 (checked) · Utility / air district $X · County $0 (checked) · City $0 (checked)
 > 9 official sources checked · index built 11:40
 >
 > **Who serves 92805:** City of Anaheim · Orange County · Anaheim Public Utilities (electric) · SoCalGas (gas) · South Coast AQMD · CPUC · California · Federal
@@ -88,7 +97,7 @@ RebateStack answers one question for one person: **"What money can I actually ge
 
 | Actor | What they need | How they reach it (Build Day) | Later |
 |---|---|---|---|
-| **Customer** (California property owner or business owner) | Their total, what's excluded and why, what's new for them, approved contractors, how to apply | The **website**: ZIP + goal + 2 toggles → report | Shareable report link; "watch this for me" alerts; an API/MCP endpoint so other AI agents can ask on a customer's behalf |
+| **Customer** (California property owner or business owner) | Their total, what's excluded and why, what's new for them, approved contractors, how to apply | The **website**: ZIP + goal + three toggles (who you are, property type, tier) → report | Shareable report link; "watch this for me" alerts; an API/MCP endpoint so other AI agents can ask on a customer's behalf |
 | **Judge / visitor** | Proof it's real: live Tavily + Claude work, a citation that clicks through | The same website, with the trace rail visible | n/a |
 | **Our team (operator)** | Sources kept current, index fresh, credits under control | Scripts + ledger + a "last refreshed" line | Scheduled runs, an admin page |
 
@@ -145,11 +154,11 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 - **D6** Ended and fully reserved programs stay in the index on purpose (e.g. §25C, HEEHRA single-family), so the customer is warned instead of left to assume.
 
 **Customer experience (X)**
-- **X1** California ZIP + 4 goal presets + 2 toggles; anything outside California is politely declined.
+- **X1** California ZIP + 4 goal presets + three toggles (who you are, property type, tier); anything outside California is politely declined.
 - **X2** The first answer comes from the index in ≤2 s; live re-check results land within ≤20 s.
 - **X3** The report shows: total split by level; stackable programs; excluded with reason + clause; closed / waitlisted / unknown; New for you; contractor + who-files per program; ordered checklist; sources checked; times.
 - **X4** Every number opens its source page and shows its quote.
-- **X5** No account, no personal data stored. Only ZIP, goal and two toggles are used, and income is a tier, never an amount.
+- **X5** No account, no personal data stored. Only ZIP, goal, who-you-are, property type and tier are used, and income is a tier, never an amount.
 - **X6** The app shows "estimates, confirm with the program" everywhere. It gives no tax or legal advice.
 - **X7** Funds remaining are shown only from the program's own published figure, with its as-of date. Otherwise the card says no figure is published.
 - **X8** Application help prepares, the customer submits. Answers are session-only; Claude fills an answer sheet from the program's own form fields; the official portal opens in a new tab; the customer reviews and submits. We never submit, create accounts, or handle passwords, payment or bank details.
@@ -171,13 +180,13 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 **Non-goals for Build Day:** alerts and emails, accounts, saved reports, an outside API/MCP, states other than California, **submitting** applications for people (we fill, they submit).
 
 ### 0b.5 Decisions the team must make in the first 30 minutes
-1. The three demo ZIPs (§4a).
+1. Demo ZIPs are decided: 92618 (Irvine, SCE) and 92805 (Anaheim, APU). A third (SMUD or Bay Area) is a stretch goal.
 2. Who runs A1–A3 on Build Day: Lane B runs A1 + A3, Lane C runs A2, and Lane D runs A4.
 3. One demo Tavily key and one demo Anthropic key, and who holds them.
 
 ## 1. One-line pitch
 
-Enter a California ZIP code, an upgrade goal and two profile toggles. RebateStack checks all four levels of government (city, county, California state and federal), the Public Utilities Commission and the program administrators it authorizes, plus the person's utility and air district, finds every incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
+Enter a California ZIP code, an upgrade goal and three toggles (who you are, property type, tier). RebateStack checks all four levels of government (city, county, California state and federal), the Public Utilities Commission and the program administrators it authorizes, plus the person's utility and air district, finds every incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
 
 ## 1a. The moat: where to look, what's new, what's relevant to you
 
@@ -205,7 +214,7 @@ A plain LLM can't fix this, because its knowledge stops at its training cutoff a
 **Non-goals (cut for the 5-hour build)**
 
 - No login, accounts, saved searches or database.
-- No application filing or form pre-fill.
+- We never submit applications. Build Day includes an AI answer sheet for one program (GO ZERO single-family); in-browser autofill is a stretch goal.
 - **California only.** A non-California ZIP gets a polite "California only for now" message. The concept proof is that two California ZIPs a few miles apart give different, cited stacks. Other states are a roadmap slide, not a build item.
 - No tax or legal advice. Output is an estimate with a disclaimer.
 
@@ -217,7 +226,7 @@ A plain LLM can't fix this, because its knowledge stops at its training cutoff a
 
 ## 4a. California scope: the sources we expect to hit
 
-California is a good single-state proof because one ZIP can sit under several layers at once: an investor-owned or municipal utility, a regional air district, a city and the state. The pipeline still discovers sources live. The list below is a seed so Lane B can test discovery and Lane D can build the answer key. **Every program on it must be confirmed on its own page on Build Day before it appears anywhere.** Programs open and close mid-year.
+California is a good single-state proof because one ZIP can sit under several layers at once: an investor-owned or municipal utility, a regional air district, a city and the state. The pipeline does **not** discover sources live; it reads the registry (§7a). The list below is a seed so Lane B can test discovery and Lane D can build the answer key. **Every program on it must be confirmed on its own page on Build Day before it appears anywhere.** Programs open and close mid-year.
 
 | Layer | Examples to check (not claims) |
 |---|---|
@@ -259,6 +268,8 @@ Presets instead of free text keep every search query sharp, and an odd input can
 7. **Footer:** "Estimates from official pages read at [timestamp]. Sources last refreshed [timestamp]. Confirm with each program before buying."
 
 ## 7. Pipeline
+
+> **This is the `live` run mode and the per-source fallback only.** The default `hybrid` path is §7b: filter the index, then re-check 3–8 pages.
 
 The app is stateless. One API route streams typed events to the browser over SSE.
 
@@ -341,7 +352,7 @@ Contractor and application fields come from each source's `contractor_paths` pag
 
 ## 10. UX layout
 
-- **Top bar:** ZIP · goal · two toggles · Run.
+- **Top bar:** ZIP · goal · three toggles (who you are, property type, tier) · Run.
 - **Left (trace rail):** live cards ("Finding agencies → Mapping 18 pages → Reading 12 pages (1 failed) → Checking stacking rules"), each with an endpoint badge, a count and a time.
 - **Right (verdict):** the §6 output.
 - **Footer:** Live / Cached switch (§11).
@@ -377,7 +388,7 @@ Plus the background jobs: registry refresh (~2 credits / 10 pages mapped) and in
 
 **Claude tokens get the same treatment:** extraction runs at index-build time, not per visitor. A visitor query sends Claude only the re-checked pages (or nothing in `index` mode). The large system prompt is cached.
 
-## 12. Build plan (5 hours)
+## 12. Build plan (superseded: see WORKPLAN.md for the clock and cutline; only the demo script below still applies)
 
 | Time | Work | Done when |
 |---|---|---|
@@ -434,7 +445,7 @@ The app's own output avoids this problem by design: every number is quoted from 
 
 ## 16. Open questions
 
-1. The three California demo ZIPs (needed in the first 30 minutes; see §4a).
+1. Demo ZIPs are decided: 92618 and 92805 (see the box at the top).
 2. Stack: a single Next.js app (recommended) or Vite + FastAPI?
 3. Team size, and who owns the backend and who owns the UI.
 4. The assumed project cost per preset for percent-based rebates.
