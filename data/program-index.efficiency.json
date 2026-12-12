@@ -1,0 +1,2222 @@
+{
+  "built_at": "2026-12-12T21:17:16.948Z",
+  "sources": 8,
+  "programs": [
+    {
+      "program_id": "smud-induction-electric-to-induction",
+      "name": "SMUD Induction Cooktop/Range Rebate (electric-to-induction)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 100,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://smud.formstack.com/forms/induction_cooktop_application",
+        "documents": [],
+        "window": "within 180 days of purchase"
+      },
+      "cannot_combine_with": [
+        "smud-induction-gas-to-induction"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Electric-to-induction replacements qualify for a $100 rebate.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Apply for your $100-$750 induction cooktop/range rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Rebate application must be received within 180 days of purchase.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Resident or homeowner must an active SMUD customer with an active SMUD account.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Cooktop or range must measure 24 inches or larger; portable units do not qualify. Gas-to-induction replacements get $750. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one induction cooktop/range replacement: electric-to-induction ($100) or gas-to-induction ($750). Not combinable with smud-induction-gas-to-induction.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-induction-gas-to-induction",
+      "name": "SMUD Induction Cooktop/Range Rebate (gas-to-induction)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 750,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://smud.formstack.com/forms/induction_cooktop_application",
+        "documents": [
+          "before photo of old gas cooktop/range",
+          "after photo of new induction cooktop/range"
+        ],
+        "window": "within 180 days of purchase"
+      },
+      "cannot_combine_with": [
+        "smud-induction-electric-to-induction"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Gas-to-induction replacements qualify for a $750 rebate.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Apply for your $100-$750 induction cooktop/range rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Rebate application must be received within 180 days of purchase.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Resident or homeowner must an active SMUD customer with an active SMUD account.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Requires before and after photos. Cooktop or range must measure 24 inches or larger. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one induction cooktop/range replacement: electric-to-induction ($100) or gas-to-induction ($750). Not combinable with smud-induction-electric-to-induction.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-hpwh-gas-to-electric-50gal",
+      "name": "SMUD Heat Pump Water Heater Rebate (gas-to-electric, 50 gallon+)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 3000,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://www.smudcontractornetwork.org"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-65gal",
+        "smud-hpwh-gas-to-electric-80gal",
+        "smud-hpwh-electric-to-electric"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Heat pump water heater upgrade  (gas-to-electric)  50 gallon+ | $3,000",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Rebates need to be submitted by a qualified participating contractor",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Your contractor will provide the rebate application for your signature and submit the rebate for you.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Multi-unit dwellings (up to 4 units) must be individually metered.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-65gal, smud-hpwh-gas-to-electric-80gal, smud-hpwh-electric-to-electric.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-hpwh-gas-to-electric-65gal",
+      "name": "SMUD Heat Pump Water Heater Rebate (gas-to-electric, 65 gallon+)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 3500,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://www.smudcontractornetwork.org"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-50gal",
+        "smud-hpwh-gas-to-electric-80gal",
+        "smud-hpwh-electric-to-electric"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Heat pump water heater upgrade  (gas-to-electric)  65 gallon+ | $3,500",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Rebates need to be submitted by a qualified participating contractor",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Your contractor will provide the rebate application for your signature and submit the rebate for you.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Multi-unit dwellings (up to 4 units) must be individually metered.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-50gal, smud-hpwh-gas-to-electric-80gal, smud-hpwh-electric-to-electric.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-hpwh-gas-to-electric-80gal",
+      "name": "SMUD Heat Pump Water Heater Rebate (gas-to-electric, 80 gallon+)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 4000,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://www.smudcontractornetwork.org"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-50gal",
+        "smud-hpwh-gas-to-electric-65gal",
+        "smud-hpwh-electric-to-electric"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Heat pump water heater upgrade  (gas-to-electric)  80 gallon+ | $4,000",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Rebates need to be submitted by a qualified participating contractor",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Your contractor will provide the rebate application for your signature and submit the rebate for you.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Multi-unit dwellings (up to 4 units) must be individually metered.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-50gal, smud-hpwh-gas-to-electric-65gal, smud-hpwh-electric-to-electric.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-hpwh-electric-to-electric",
+      "name": "SMUD Heat Pump Water Heater Rebate (electric-to-electric, all sizes)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 1000,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://www.smudcontractornetwork.org"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-50gal",
+        "smud-hpwh-gas-to-electric-65gal",
+        "smud-hpwh-gas-to-electric-80gal"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Heat pump water heater upgrade  (electric-to-electric)  All sizes | $1,000",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Rebates need to be submitted by a qualified participating contractor",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Your contractor will provide the rebate application for your signature and submit the rebate for you.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Multi-unit dwellings (up to 4 units) must be individually metered.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-50gal, smud-hpwh-gas-to-electric-65gal, smud-hpwh-gas-to-electric-80gal.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-go-electric-smart-panel",
+      "name": "SMUD Go Electric Smart Panel Rebate",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 2000,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "smud-go-electric-smart-panel-meter-replacement",
+        "smud-go-electric-meter-panel-replacement"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Smart panel installation: $2,000 rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Must use a participating contractor in the SMUD Contractor Network to submit rebates.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Homeowners install one to enable whole home electrification without upgrading the meter panel.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Our Go Electric rebates help you make your house electric ready.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "For projects that do not increase panel size; limited to service amperage of 200 amps or less and listed qualified smart panel models. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one panel project: smart panel ($2,000), smart panel with like-for-like meter panel replacement ($2,500), or like-for-like meter panel replacement ($1,500). Not combinable with smud-go-electric-smart-panel-meter-replacement, smud-go-electric-meter-panel-replacement.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-go-electric-smart-panel-meter-replacement",
+      "name": "SMUD Go Electric Like-for-Like Meter Panel Replacement with Smart Panel",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 2500,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "smud-go-electric-smart-panel",
+        "smud-go-electric-meter-panel-replacement"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Like-for-like meter panel replacement with smart panel installation: $2,500 rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Must use a participating contractor in the SMUD Contractor Network to submit rebates.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "Like-for-like meter panel replacement must replace an unsafe panel to qualify.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Our Go Electric rebates help you make your house electric ready.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Like-for-like replacement must keep the same amperage and must replace an unsafe panel. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one panel project: smart panel ($2,000), smart panel with like-for-like meter panel replacement ($2,500), or like-for-like meter panel replacement ($1,500). Not combinable with smud-go-electric-smart-panel, smud-go-electric-meter-panel-replacement.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-go-electric-meter-panel-replacement",
+      "name": "SMUD Go Electric Like-for-Like Meter Panel Replacement (with heat pump conversion)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 1500,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "smud-go-electric-smart-panel",
+        "smud-go-electric-smart-panel-meter-replacement"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Like-for-like meter panel replacement: $1,500",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Must use a participating contractor in the SMUD Contractor Network to submit rebates.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "customer must replace an existing gas furnace or gas water heater to a qualifying heat pump.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Our Go Electric rebates help you make your house electric ready.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Requires completing a heat pump conversion replacing a gas furnace or gas water heater; panel amperage must stay the same and the old panel must be unsafe. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one panel project: smart panel ($2,000), smart panel with like-for-like meter panel replacement ($2,500), or like-for-like meter panel replacement ($1,500). Not combinable with smud-go-electric-smart-panel, smud-go-electric-smart-panel-meter-replacement.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-go-electric-circuits",
+      "name": "SMUD Go Electric sub-panel and new circuits (range, cooktop, dryer)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 2000,
+        "unit": "sub-panels and circuits combined",
+        "cap": 2000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Sub-panel installation: $500 rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "$500 paid for each eligible subpanel or circuit, up to a total of $2,000.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Must use a participating contractor in the SMUD Contractor Network to submit rebates.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Our Go Electric rebates help you make your house electric ready.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Add new range circuit: $500 rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Add new cooktop circuit: $500 rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Add new dryer circuit: $500 rebate",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "$500 per sub-panel or new range, cooktop or dryer circuit, up to $2,000 combined. Listed under 'If also completing a heat pump conversion': these rebates require replacing a gas furnace or gas water heater with a qualifying heat pump. Circuits must be wired to the source (wire and breaker).",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "smud-seal-and-insulate",
+      "name": "SMUD Seal and Insulate Rebate",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 3000,
+        "unit": "project",
+        "cap": 3000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://smudcontractornetwork.org"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates up to $3,000",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Seal-and-Insulate",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "you must select a Home Performance Program Contractor.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Seal-and-Insulate",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Seal-and-Insulate",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Single-family homes, townhomes, and condominiums qualify for the full Seal & Insulate rebate.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "Apartment complexes of more than four units and mobile homes are not eligible for this program.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+          "verified": true
+        }
+      ],
+      "notes": "Duplexes, triplexes and quadplexes get 50% of the full rebate per unit; apartment complexes over four units and mobile homes are not eligible.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "smud"
+    },
+    {
+      "program_id": "ladwp-crp-pool-pump",
+      "name": "Consumer Rebate Program - Variable Speed Pool Pump and Motor",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 500,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "copy of LADWP bill (Page 1)",
+          "original proof of purchase (with manufacturer, product make and model number)"
+        ],
+        "window": "Higher $750 rebate: purchased and installed between June 1, 2026, and September 30, 2026"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "CRP Rebate $500",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Get $750 back on the purchase of a qualifying variable speed/variable flow pool pump and motor.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funding is limited and available on a first-come, first-served basis.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Limit 1 per residence.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Customers have two options for submitting their application: online or by mail.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "applications must be submitted by December 31, 2026, in order to be eligible for the higher rebate",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Standard rebate is $500; a higher $750 rebate applies to pool pumps purchased and installed June 1-Sept 30, 2026 with applications submitted by Dec 31, 2026. Limit 1 per residence.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "ladwp-crp-windows",
+      "name": "Consumer Rebate Program - ENERGY STAR Qualified Windows",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 2,
+        "unit": "sq ft"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "copy of LADWP bill (Page 1)",
+          "original proof of purchase (with manufacturer, product make and model number)"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "CRP Rebate $2 per square foot",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funding is limited and available on a first-come, first-served basis.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Customers have two options for submitting their application: online or by mail.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Installing energy-efficient equipment can help you reduce your bills, save resources, protect the environment, and improve the comfort of your home.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        }
+      ],
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "notes": "Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Paid per square foot of qualifying product; the page states no cap. A stacked total counts this rate times the engine's default unit multiplier, not your window area, unless you enter the area.",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "ladwp-crp-whole-house-fan",
+      "name": "Consumer Rebate Program - Whole House Fan",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 200,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "copy of LADWP bill (Page 1)",
+          "original proof of purchase (with manufacturer, product make and model number)"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "CRP Rebate $200",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funding is limited and available on a first-come, first-served basis.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Customers have two options for submitting their application: online or by mail.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "Must be a whole house fan. Attic fans do not qualify.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Installing energy-efficient equipment can help you reduce your bills, save resources, protect the environment, and improve the comfort of your home.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Attic fans do not qualify. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "ladwp-crp-heat-pump-water-heater",
+      "name": "Consumer Rebate Program - ENERGY STAR Qualified Heat Pump Water Heater",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 2500,
+        "unit": "unit",
+        "cap": 2500
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "copy of LADWP bill (Page 1)",
+          "original proof of purchase (with manufacturer, product make and model number)"
+        ],
+        "window": "equipment purchased and installed on or after November 1, 2025"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Heat Pump Water Heaters are eligible for up to $2,500* per unit",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funding is limited and available on a first-come, first-served basis.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "homes or multi-residential dwellings may be eligible for a rebate on more than one unit, if applied for at one time.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Customers have two options for submitting their application: online or by mail.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "New construction, additions, and Accessory Dwelling Units (ADUs) are not eligible.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate depends on tank size and UEF, from $1,500 to $2,500 per unit. New construction, additions and ADUs are not eligible.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "sce-smart-thermostat-demand-response",
+      "name": "Smart Thermostat Incentive",
+      "agency": "Southern California Edison",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 75,
+        "unit": "bill credit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Receive a $75 bill credit when you allow SCE to temporarily adjust your eligible smart thermostat by up to four degrees during demand response events.",
+          "url": "https://www.sce.com/save-money/rebates-financial-assistance/rebates-sce-marketplace",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Residential Capacity Bidding Program-Elect (CBP-E) customers",
+          "url": "https://www.sce.com/save-money/rebates-financial-assistance/rebates-sce-marketplace",
+          "verified": true
+        }
+      ],
+      "notes": "Bill credit for letting SCE adjust your eligible smart thermostat during demand response events; only for customers enrolled in CBP-E, CPP or SEP.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "sce"
+    },
+    {
+      "program_id": "3cren-mhes-heat-pump-water-heater-in-unit",
+      "name": "Multifamily Home Energy Savings - In-unit Heat Pump Water Heater",
+      "agency": "3C-REN",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 1500,
+        "unit": "item"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://www.3c-ren.org/multifamily-form/",
+        "documents": [
+          "receipts of purchase",
+          "contractor invoices or receipts",
+          "in-house labor hours and rates"
+        ]
+      },
+      "cannot_combine_with": [
+        "3cren-mhes-heat-pump-water-heater-central"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "In-unit Heat Pump Water Heater—$1,500 per item",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Existing multifamily properties with 5 or more dwelling units",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Start by filling out the [program interest form](https://www.3c-ren.org/multifamily-form/).",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate cannot exceed project cost; applies to existing multifamily properties with 5+ units in San Luis Obispo, Santa Barbara or Ventura Counties. Alternatives, one per home: one water-heating system per apartment: in-unit ($1,500 per item) or central ($1,250 per apartment served). Not combinable with 3cren-mhes-heat-pump-water-heater-central.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "3c-ren"
+    },
+    {
+      "program_id": "3cren-mhes-heat-pump-water-heater-central",
+      "name": "Multifamily Home Energy Savings - Central Heat Pump Water Heater",
+      "agency": "3C-REN",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 1250,
+        "unit": "apartment served"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://www.3c-ren.org/multifamily-form/",
+        "documents": [
+          "receipts of purchase",
+          "contractor invoices or receipts",
+          "in-house labor hours and rates"
+        ]
+      },
+      "cannot_combine_with": [
+        "3cren-mhes-heat-pump-water-heater-in-unit"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Central Heat Pump Water Heater—$1,250 per apt. served",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Existing multifamily properties with 5 or more dwelling units",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Start by filling out the [program interest form](https://www.3c-ren.org/multifamily-form/).",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate cannot exceed project cost; applies to existing multifamily properties with 5+ units in San Luis Obispo, Santa Barbara or Ventura Counties. Alternatives, one per home: one water-heating system per apartment: in-unit ($1,500 per item) or central ($1,250 per apartment served). Not combinable with 3cren-mhes-heat-pump-water-heater-in-unit.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "3c-ren"
+    },
+    {
+      "program_id": "3cren-mhes-heat-pump-clothes-dryer",
+      "name": "Multifamily Home Energy Savings - In-unit Heat Pump Clothes Dryer",
+      "agency": "3C-REN",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 250,
+        "unit": "item"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://www.3c-ren.org/multifamily-form/",
+        "documents": [
+          "receipts of purchase",
+          "contractor invoices or receipts",
+          "in-house labor hours and rates"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "In-unit Heat Pump Clothes Dryer—$250 per item",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Existing multifamily properties with 5 or more dwelling units",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Start by filling out the [program interest form](https://www.3c-ren.org/multifamily-form/).",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate cannot exceed project cost; applies to existing multifamily properties with 5+ units in San Luis Obispo, Santa Barbara or Ventura Counties.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "3c-ren"
+    },
+    {
+      "program_id": "3cren-mhes-electrical-upgrade-in-unit",
+      "name": "Multifamily Home Energy Savings - In-unit Electrical Upgrades",
+      "agency": "3C-REN",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 2000,
+        "unit": "apartment served"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://www.3c-ren.org/multifamily-form/",
+        "documents": [
+          "receipts of purchase",
+          "contractor invoices or receipts",
+          "in-house labor hours and rates"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "In-unit Electrical Upgrades—$500-$2,000 per apartment served",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Existing multifamily properties with 5 or more dwelling units",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Start by filling out the [program interest form](https://www.3c-ren.org/multifamily-form/).",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        }
+      ],
+      "notes": "Add-on for panel and wiring upgrades if needed, ranging from $500 to $2,000 per apartment served; rebate cannot exceed project cost.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "3c-ren"
+    },
+    {
+      "program_id": "3cren-mhes-electrical-upgrade-common-area",
+      "name": "Multifamily Home Energy Savings - Common Area Electrical Upgrade",
+      "agency": "3C-REN",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 5000,
+        "unit": "property"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://www.3c-ren.org/multifamily-form/",
+        "documents": [
+          "receipts of purchase",
+          "contractor invoices or receipts",
+          "in-house labor hours and rates"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Common Area Electrical Upgrade—$5,000 per property",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Existing multifamily properties with 5 or more dwelling units",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Start by filling out the [program interest form](https://www.3c-ren.org/multifamily-form/).",
+          "url": "https://www.3c-ren.org?p=13701",
+          "verified": true
+        }
+      ],
+      "notes": "Add-on for panel and wiring upgrades if needed; rebate cannot exceed project cost.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "3c-ren"
+    },
+    {
+      "program_id": "socalgas-heer-tankless-water-heater",
+      "name": "Home Energy Efficiency Rebate Program - High-Efficiency Tankless Water Heaters (natural gas)",
+      "agency": "SoCalGas",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 1500,
+        "unit": "unit",
+        "cap": 1500
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": "2026-12-31",
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://eecp.socalgas.com/m/rebates/3702M/2023TWH",
+        "documents": [
+          "photo of receipt",
+          "photo of model tag"
+        ],
+        "window": "purchased and installed within the calendar year"
+      },
+      "cannot_combine_with": [
+        "socalgas-heer-storage-water-heater"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$80-$1,500",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funds, including any funds utilized for rebates or incentives, will be allocated on a first-come, first-served basis until December 31, 2026 or until such funds are no longer available.",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Tankless water heaters must replace a tank-type unit in a single-family detached home.",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "click on the appliance you purchased and installed to complete the online rebate application.",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "until December 31, 2026 or until such funds are no longer available",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate ranges from $80 to $1,500; the unit must replace a tank-type water heater in a single-family detached home. Alternatives, one per home: one water heater replacement: tankless or storage. Not combinable with socalgas-heer-storage-water-heater.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "socalgas"
+    },
+    {
+      "program_id": "socalgas-heer-storage-water-heater",
+      "name": "Home Energy Efficiency Rebate Program - High-Efficiency Storage Water Heaters (natural gas)",
+      "agency": "SoCalGas",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 575,
+        "unit": "unit",
+        "cap": 575
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": "2026-12-31",
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://eecp.socalgas.com/m/rebates/3702M/2019SWH",
+        "documents": [
+          "photo of receipt",
+          "photo of model tag"
+        ],
+        "window": "purchased and installed within the calendar year"
+      },
+      "cannot_combine_with": [
+        "socalgas-heer-tankless-water-heater"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$300-$575",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funds, including any funds utilized for rebates or incentives, will be allocated on a first-come, first-served basis until December 31, 2026 or until such funds are no longer available.",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Confirm you have purchased and installed a new, qualifying natural gas appliance within the calendar year in an existing residential property.",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "not be purchased from a statewide participating retailer",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "click on the appliance you purchased and installed to complete the online rebate application.",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "until December 31, 2026 or until such funds are no longer available",
+          "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate ranges from $300 to $575; unit must have UEF 0.64 or higher, be 55 gallons or less, and not be bought from a statewide participating retailer. Alternatives, one per home: one water heater replacement: tankless or storage. Not combinable with socalgas-heer-tankless-water-heater.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "socalgas"
+    },
+    {
+      "program_id": "cec-heehra-multifamily-efficiency",
+      "name": "HEEHRA Phase I Multifamily (income-qualified home electrification and appliance rebates)",
+      "agency": "California Energy Commission",
+      "level": "federal",
+      "administered_by": "TECH Clean California",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 14000,
+        "unit": "unit",
+        "cap": 14000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list",
+        "training_required": true,
+        "finder_url": "https://www.switchison.org/contractor-finder"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "portal_url": "https://techcleanca.com/incentives/heehrarebates/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "providing up to $14,000 per unit in rebates to income-qualified multifamily properties",
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "HEEHRA rebates are still available statewide for multifamily homes.",
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "HEEHRA rebates are only available through TECH-certified and HEEHRA-trained contractor.",
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Homeowners with approved HEEHRA income verifications can work with their certified contractor to submit a reservation request for approval before beginning a project.",
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "Projects must have an approved reservation (preapproval) or will not be funded with HEEHRA.",
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+          "verified": true
+        }
+      ],
+      "notes": "Covers heat pump water heaters, cooktops, ranges, ovens, heat pump clothes dryers, and electrical panel upgrades and wiring, as well as heat pump HVAC. Funds are limited and rebates are not retroactive. Same HEEHRA multifamily allocation as the heat_pump record cec-heehra-multifamily: one per-unit cap, do not add across goals.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "cec"
+    },
+    {
+      "program_id": "rpu-weatherization-duct-replacement",
+      "name": "Weatherization Rebate - Duct Replacement",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 150,
+        "unit": "system",
+        "cap": 150
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| Duct replacement | Entire duct system must be replace with insulated ducts R-6 minimum | $150 (max for entire duct system replacement) |",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "Duct sealing and blower door test incentive applies to older, existing systems only; new systems do not qualify.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        }
+      ],
+      "notes": "Entire duct system must be replaced with insulated ducts, R-6 minimum. Duct sealing and blower door test incentive applies to older existing systems only. Status left unknown: the page's line describes who may apply, not whether applications are open.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-weatherization-smart-thermostat",
+      "name": "Weatherization Rebate - Smart Programmable Thermostat",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 50,
+        "unit": "thermostat"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| Smart programmable thermostat | WiFi-enabled smart device | $50 |",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        }
+      ],
+      "notes": "Must be a WiFi-enabled smart device. Status left unknown: the page's line describes who may apply, not whether applications are open.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-weatherization-windows-glass-doors",
+      "name": "Weatherization Rebate - Windows and Glass Doors",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 1,
+        "unit": "sq ft"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| Windows/glass doors | Energy Star-Rated | $1 per sq. ft. |",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        }
+      ],
+      "notes": "Windows and glass doors must be Energy Star-rated. Status left unknown: the page's line describes who may apply, not whether applications are open. Paid per square foot of qualifying product; the page states no cap. A stacked total counts this rate times the engine's default unit multiplier, not your window area, unless you enter the area.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-weatherization-window-film",
+      "name": "Weatherization Rebate - Window Film",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 1,
+        "unit": "sq ft"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| Window film | NFRC certified | $1 per sq. ft. |",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        }
+      ],
+      "notes": "Window film must be NFRC certified. Status left unknown: the page's line describes who may apply, not whether applications are open. Paid per square foot of qualifying product; the page states no cap. A stacked total counts this rate times the engine's default unit multiplier, not your window area, unless you enter the area.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-pool-spa-pump",
+      "name": "Pool & Spa Pump Rebate",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 200,
+        "unit": "pump"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "application form",
+          "dated sales receipt",
+          "manufacturer energy efficiency information"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$200 per pump (maximum two pumps) when installing a qualifying multi-flow or variable-speed pool pumps",
+          "url": "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/pool-spa-pump",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "This program offers Riverside Public Utilities electric customers, who have newly constructed or existing in-ground pools and spas",
+          "url": "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/pool-spa-pump",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/pool-spa-pump",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "two speed pumps do not qualify",
+          "url": "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/pool-spa-pump",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "This program offers Riverside Public Utilities electric customers, who have newly constructed or existing in-ground pools and spas the opportunity to receive rebates",
+          "url": "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/pool-spa-pump",
+          "verified": true
+        }
+      ],
+      "notes": "Maximum two pumps; multi-flow or variable-speed pumps with controllers only, two-speed pumps do not qualify. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Status left unknown: the page's line describes who may apply, not whether applications are open.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "bayren-induction-cooktop",
+      "name": "BayREN Induction Cooktop/Range Rebate",
+      "agency": "BayREN",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 750,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "rebate of $750",
+          "url": "https://www.bayren.org/news/cooking-with-induction",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "when you replace your natural gas stove with an induction range or cooktop – an offer that is available to both homeowners and renters",
+          "url": "https://www.bayren.org/news/cooking-with-induction",
+          "verified": true
+        }
+      ],
+      "notes": "This is a news post that appears to date from 2022 and does not state current availability, so check the BayREN induction cooktop page before applying. The rebate is for replacing a natural gas stove and is open to renters as well as homeowners.",
+      "indexed_at": "2026-12-12T21:17:16.948Z",
+      "source_id": "bayren"
+    }
+  ]
+}
