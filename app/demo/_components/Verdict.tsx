@@ -11,6 +11,7 @@ import {
   money,
   newForYouGroups,
   programCards,
+  timeLabel,
   trapCards,
   AGENCY_LEVEL_LABEL,
   type NewItem,
@@ -26,8 +27,13 @@ const TRAP_TAG: Record<TrapLabel, string> = {
   "Amount not verified": "check",
 };
 
-export function Hero({ report, final }: { report: Report; final: boolean }) {
+export function Hero({ report, final, recorded = false }: { report: Report; final: boolean; recorded?: boolean }) {
   const h = heroLine(report, final);
+  // Cached mode replays a recorded run: its re-check happened when it was recorded, not now. Say when.
+  if (recorded && h.sub.endsWith("re-checked live")) {
+    const at = report.stack.map((x) => x.program.recheck?.at).filter((a): a is string => !!a).sort().pop();
+    h.sub = `${h.sub}${at ? ` at ${timeLabel(at)}` : ""} (recorded run)`;
+  }
   return (
     <section className="hero" aria-live="polite">
       <div className="big">{h.text}</div>
@@ -302,6 +308,27 @@ export function YourPlan({ report }: { report: Report }) {
         </p>
       ))}
     </section>
+  );
+}
+
+// Lily's approval-cadence graphic (PR #21, rebate-finder/art/approval-cadence.png, downscaled to 2000 px).
+export function ApprovalCadence() {
+  return (
+    <figure className="panel" style={{ margin: 0 }}>
+      <h2 style={{ marginBottom: 0 }}>How long approval takes</h2>
+      <p className="subline" style={{ margin: 0 }}>
+        A contractor list saved last month can already be wrong, so check the program’s own finder before you book.
+      </p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/lane-e/approval-cadence.png"
+        width={2000}
+        height={1605}
+        loading="lazy"
+        style={{ width: "100%", height: "auto", borderRadius: 12 }}
+        alt="How rebate programs approve contractors and retailers across one program year. Contractors are approved on a rolling basis, usually a few weeks after applying, re-certified every year, and can be dropped at any time, so a list saved last month can already be wrong. Retailers sign up once a year when the program year resets, and qualifying products change more often than the store list. When a program gets a new budget or a new administrator, contractors and retailers may have to sign up again. Timing differs by program."
+      />
+    </figure>
   );
 }
 
