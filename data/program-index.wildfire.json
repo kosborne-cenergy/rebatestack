@@ -1,0 +1,487 @@
+{
+  "built_at": "2026-12-12T21:44:35.950Z",
+  "sources": 3,
+  "programs": [
+    {
+      "goal": "smb_efficiency",
+      "deadline": null,
+      "funding": {
+        "published": false
+      },
+      "indexed_at": "2026-12-12T21:44:35.950Z",
+      "agency": "California Wildfire Mitigation Program (Cal OES + CAL FIRE)",
+      "level": "state",
+      "source_id": "cwmp",
+      "program_id": "cwmp-hardening-iq-le120ami",
+      "name": "Wildfire hardening — California Wildfire Mitigation Program (household income at or below 120% AMI)",
+      "amount": {
+        "type": "up_to",
+        "value": 40000,
+        "unit": "household"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://wildfiremitigation.caloes.ca.gov/cwmp/s/?language=en_US",
+        "documents": [
+          "proof of ownership (deed, title, or property records)"
+        ],
+        "window": "home assessment before any work; implementing agency sets the scope of work"
+      },
+      "cannot_combine_with": [
+        "cwmp-hardening-cost-share-gt120ami"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/Framework/A8-OutreachToolkit-September-10-2025.pdf",
+          "quote": "Households may receive as much as $40,000 in assistance towards mitigation efforts.",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "the program covers the full cost of retrofit and defensible space implementation, upwards of $40,000, for homeowners earning up to 120 percent of the area median income.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "120% or less|0% $0",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/Recovery/Documents/CWMP-Framework-v2.2.pdf",
+          "quote": "The CWMP framework suggests prioritizing single-family residential homes, including mobile/manufactured homes.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "Within each county, project areas were selected with input from local representatives",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/Framework/A8-OutreachToolkit-September-10-2025.pdf",
+          "quote": "Assistance connecting with pre-approved contractors will also be provided through the program.",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/Recovery/Documents/CWMP-Framework-v2.2.pdf",
+          "quote": "Proof of ownership, such as a deed, title, or property records, is required as part of the eligibility determination.",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "You apply to the state at wildfiremitigation.caloes.ca.gov",
+          "verified": true
+        },
+        {
+          "field": "status_note",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "The Shasta team has stopped accepting new applications due to limited remaining project funding.",
+          "verified": true
+        }
+      ],
+      "notes": "Only in designated CWMP project areas inside Lake, Shasta, Siskiyou, El Dorado and Tuolumne counties (\"Within each county, project areas were selected with input from local representatives\") — confirm your address with the local program. Homeowner cost share is 0% at or below 120% AMI. Amount: the 2025 Cal OES outreach toolkit says \"as much as $40,000\"; the July 2026 status report says the program covers the full cost, \"upwards of $40,000\", so $40,000 may understate the work done. Status unknown statewide: the July 2026 status report says the Shasta team has stopped accepting new applications; no open/closed line was read for the other counties. Multi-unit homes \"may be eligible depending on the goals and priorities of the entity implementing the program\" (framework). Insurance discounts for the finished work are separate and not counted here."
+    },
+    {
+      "goal": "smb_efficiency",
+      "deadline": null,
+      "funding": {
+        "published": false
+      },
+      "indexed_at": "2026-12-12T21:44:35.950Z",
+      "agency": "California Wildfire Mitigation Program (Cal OES + CAL FIRE)",
+      "level": "state",
+      "source_id": "cwmp",
+      "program_id": "cwmp-hardening-cost-share-gt120ami",
+      "name": "Wildfire hardening — California Wildfire Mitigation Program (household income above 120% AMI, cost share)",
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://wildfiremitigation.caloes.ca.gov/cwmp/s/?language=en_US",
+        "documents": [
+          "proof of ownership (deed, title, or property records)"
+        ],
+        "window": "home assessment before any work; implementing agency sets the scope of work"
+      },
+      "cannot_combine_with": [
+        "cwmp-hardening-iq-le120ami"
+      ],
+      "evidence": [
+        {
+          "field": "benefit",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "AMI Income Bracket Homeowner Cost Share Cap Per Resolution 2025-03",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "Greater than 120% - 200%|10% $3,000||Greater than 200% $6,000|25%",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/Recovery/Documents/CWMP-Framework-v2.2.pdf",
+          "quote": "The CWMP framework suggests prioritizing single-family residential homes, including mobile/manufactured homes.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "Within each county, project areas were selected with input from local representatives",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/Framework/A8-OutreachToolkit-September-10-2025.pdf",
+          "quote": "Assistance connecting with pre-approved contractors will also be provided through the program.",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/Recovery/Documents/CWMP-Framework-v2.2.pdf",
+          "quote": "Proof of ownership, such as a deed, title, or property records, is required as part of the eligibility determination.",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "You apply to the state at wildfiremitigation.caloes.ca.gov",
+          "verified": true
+        }
+      ],
+      "notes": "No dollar figure published for this tier, so it adds $0 to a total. The program pays for the assessed retrofit and defensible-space work minus a homeowner cost share: above 120% to 200% AMI the homeowner pays 10% (capped at $3,000); above 200% AMI the homeowner pays 25% (capped at $6,000) — per the July 2026 status report table (Resolution 2025-03). Only in designated CWMP project areas inside Lake, Shasta, Siskiyou, El Dorado and Tuolumne counties — confirm your address. Shasta has stopped accepting new applications (status report)."
+    },
+    {
+      "goal": "smb_efficiency",
+      "deadline": null,
+      "funding": {
+        "published": false
+      },
+      "indexed_at": "2026-12-12T21:44:35.950Z",
+      "agency": "County of San Diego Fire (California Wildfire Mitigation Program)",
+      "level": "county",
+      "source_id": "sdcounty-fire-cwmp",
+      "program_id": "sdcounty-cwmp-hardening-iq-le120ami",
+      "name": "Wildfire hardening — San Diego County CWMP home hardening pilot (low/moderate income)",
+      "amount": {
+        "type": "up_to",
+        "value": 40000,
+        "unit": "household"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "closed",
+      "status_as_of": "2026-12-12",
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://wildfiremitigation.caloes.ca.gov/cwmp/s/?language=en_US",
+        "documents": [
+          "deed in the applicant's name"
+        ],
+        "window": "state accepts the application, then County Fire assesses the home before work"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/Framework/A8-OutreachToolkit-September-10-2025.pdf",
+          "quote": "Households may receive as much as $40,000 in assistance towards mitigation efforts.",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "the program covers the full cost of retrofit and defensible space implementation, upwards of $40,000, for homeowners earning up to 120 percent of the area median income.",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "San Diego County Fire is Currently Not Accepting any New Applications",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "A pilot program can pay for contractors to create defensible space or make safety improvements to your home. The program is for residents with low or moderate income.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "You must be the legal homeowner to apply. Your name must be on the deed.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "Multi-family, but not apartment complexes",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "The state chose three San Diego County communities for the pilot. They may add more in the future.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "Biological Assessment approved for all three project areas, Dulzura, Campo, and Potrero, including the expanded areas.",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "url": "https://www.sandiegocounty.gov/content/dam/sdc/sdcfa/documents/residentialknoxbox/HomeHardening%20SD%20flyer%20ACH%206-16-22%20English%20%20.pdf",
+          "quote": "Pre-approved contractors will be provided to complete the work, and the payment for the work performed goes directly from the program to the contractor.",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "You apply to the state at wildfiremitigation.caloes.ca.gov",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "If the state accepts your application, we will come to assess your home and create a report.",
+          "verified": true
+        }
+      ],
+      "notes": "Only in the Dulzura, Campo and Potrero project areas of San Diego County — confirm your address with County Fire (858-974-5929). Closed: County Fire's page says it is not accepting new applications. Covers single-family, duplexes, quadplexes, manufactured and mobile homes and multi-family \"but not apartment complexes\"; rentals OK, owner applies. Amount: \"as much as $40,000\" (2025 Cal OES toolkit); the July 2026 status report says the full cost is covered, \"upwards of $40,000\", for homeowners at or below 120% AMI. No above-120%-AMI record for San Diego: the county page limits the pilot to low or moderate income."
+    },
+    {
+      "goal": "smb_efficiency",
+      "deadline": null,
+      "funding": {
+        "published": false
+      },
+      "indexed_at": "2026-12-12T21:44:35.950Z",
+      "agency": "Fire Safe Council of San Diego County (funded by SDG&E)",
+      "level": "program_administrator",
+      "source_id": "fsc-san-diego",
+      "program_id": "fscsdc-defensible-space-assistance",
+      "name": "Wildfire hardening — Fire Safe Council of San Diego County Defensible Space Assistance Program",
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "closed",
+      "status_as_of": "2026-12-12",
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "proof of income (tax return or comparable)"
+        ],
+        "window": "Home Assessment Program visit first; one day of service per household"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "benefit",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "as we can only complete one day of service per household, we do not guarantee we will complete 100 feet of defensible space",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "The Defensible Space Assistance Program is currently closed through the end of 2026.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "to be eligible for our program, participants must meet the very low income guideline of 50% of the County’s AMI.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "You must be the legal owner of the property",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "This program is not available in Fallbrook.",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "Defensible space work is performed by professional contractors, who are bonded and insured.",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "The property owner must be the individual to apply for the home assessment.",
+          "verified": true
+        },
+        {
+          "field": "funding_source",
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "Funding is provided by the San Diego Gas & Electric.",
+          "verified": true
+        }
+      ],
+      "notes": "No cost — the program's crew does one day of defensible-space work (brush clearance, pole-saw trimming, chipping left on site); no dollar figure, so it adds $0 to a total. Only in the Fire Safe Council's south-county priority service area (not Fallbrook) — confirm your address on its map. Very low income only (50% of San Diego County AMI). Closed through the end of 2026. Page says \"homes\" and sets no housing type; listed as single_family only."
+    },
+    {
+      "goal": "smb_efficiency",
+      "deadline": null,
+      "funding": {
+        "published": false
+      },
+      "indexed_at": "2026-12-12T21:44:35.950Z",
+      "agency": "Fire Safe Council of San Diego County (funded by SDG&E)",
+      "level": "program_administrator",
+      "source_id": "fsc-san-diego",
+      "program_id": "fscsdc-compliance-assistance",
+      "name": "Wildfire hardening — Fire Safe Council of San Diego County Compliance Assistance Program (notice to abate)",
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "closed",
+      "status_as_of": "2026-12-12",
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "fire-agency citation or notice to abate",
+          "proof of income (tax return or comparable)"
+        ],
+        "window": "waitlist application, then a staff site visit; one day of service per household"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "benefit",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "The Compliance Assistance Program is a no-cost assistance program, dependent on grant funding",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "as we can only complete one day of service per household",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "The Compliance Assistance Program is currently closed through the end of 2026.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "You must have received a citation or notice to abate from a fire agency.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "to be eligible for our program, participants must meet the very low income guideline of 50% of the County’s AMI.",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "You must be the legal owner of the property.",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "Assistance is provided through one of our contracted tree care companies.",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "Join our program waitlist by completing an application.",
+          "verified": true
+        },
+        {
+          "field": "funding_source",
+          "url": "https://firesafesdcounty.org/compliance/",
+          "quote": "Funding is provided by the San Diego Gas & Electric.",
+          "verified": true
+        }
+      ],
+      "notes": "No cost — one day of defensible-space work by a contracted tree care company for owners cited by a fire agency who cannot do the work because of economic AND physical barriers; no dollar figure, so it adds $0 to a total. Countywide in San Diego County (offered outside the DSAP service area). Very low income only (50% of County AMI). Closed through the end of 2026. Page sets no housing type; listed as single_family only."
+    }
+  ]
+}
