@@ -121,33 +121,55 @@ export function watchDomains(sources: string[]): string[] {
   return [...new Set([...ALWAYS_WATCH, ...local])];
 }
 
+/** What the live news search did, for the trace rail (PRD must-have: the trace streams the restricted /search). */
+export interface NewsTrace {
+  /** Called once per page the search returned (ok=true), in result order. */
+  onUrl?(url: string, ok: boolean): void;
+  /** Called when the search was skipped (budget) or failed. The run continues with stored items. */
+  onError?(message: string): void;
+}
+
 /** Live restricted search: 1 basic /search (1 credit) through the run's budget. */
-export async function liveChanges(input: RunInput, sources: string[], budget: Budget): Promise<{ items: ChangeItem[]; error?: string }> {
+export async function liveChanges(
+  input: RunInput,
+  sources: string[],
+  budget: Budget,
+  trace?: NewsTrace,
+): Promise<{ items: ChangeItem[]; hits: string[]; domains: string[]; error?: string }> {
+  const domains = watchDomains(sources);
   const replaying = process.env.TAVILY_FIXTURES === "replay";
-  if (!process.env.TAVILY_API_KEY && !replaying) return { items: [] };
+  if (!process.env.TAVILY_API_KEY && !replaying) return { items: [], hits: [], domains };
   const params = {
     query: watchQuery(input.goal),
     topic: "general" as const,
     time_range: "month" as const,
-    include_domains: watchDomains(sources),
+    include_domains: domains,
     max_results: 10,
     search_depth: "basic" as const,
   };
+  const fail = (error: string) => {
+    trace?.onError?.(error);
+    return { items: [], hits: [], domains, error };
+  };
   const r = await withBudget(budget, "search", 1, () => search(params));
-  if (!r.ok) return { items: [], error: `news search skipped: ${r.reason}` };
+  if (!r.ok) return fail(`news search skipped: ${r.reason === "run_cap" ? "run credit cap reached" : "daily credit cap reached"}`);
   const res = r.value;
-  if (!res.ok) return { items: [], error: `news search failed: ${res.error}` };
+  if (!res.ok) return fail(`news search failed: ${res.error}`);
+  const hits = res.results.map((h) => h.url);
+  for (const u of hits) trace?.onUrl?.(u, true);
   const items = res.results.map((h) => classifyHit(h, input, sources)).filter((x): x is ChangeItem => x !== null);
-  return { items };
+  return { items, hits, domains };
 }
 
-/** Pipeline dep: stored registry changes first, then live finds not already known. */
-export async function news(input: RunInput, sources: string[], budget: Budget): Promise<ChangeItem[]> {
+/** Pipeline dep: stored registry changes first, then live finds not already known.
+ *  Optional `trace` reports the live search to the trace rail; without it the behaviour is unchanged. */
+export async function news(input: RunInput, sources: string[], budget: Budget, trace?: NewsTrace): Promise<ChangeItem[]> {
   const stored = storedChanges(input, sources);
   let live: ChangeItem[] = [];
   try {
-    live = (await liveChanges(input, sources, budget)).items;
-  } catch {
+    live = (await liveChanges(input, sources, budget, trace)).items;
+  } catch (e) {
+    trace?.onError?.(`news search failed: ${e instanceof Error ? e.message : String(e)}`);
     live = []; // never kill the run
   }
   const seen = new Set(stored.map((c) => c.url));

@@ -196,3 +196,28 @@ test("news replays the recorded 92618 search at 0 credits", async () => {
     delete process.env.TAVILY_FIXTURE_DIR;
   }
 });
+
+test("news trace: replayed 92805 search reports every result page; budget refusal reports an error, run continues", async () => {
+  process.env.TAVILY_FIXTURES = "replay";
+  process.env.TAVILY_FIXTURE_DIR = "fixtures/92805";
+  try {
+    const r = await discover(base);
+    const urls: string[] = [];
+    const errors: string[] = [];
+    const items = await news(base, r.sources, new Budget({ runId: "t", kind: "query" }), { onUrl: (u, ok) => ok && urls.push(u), onError: (m) => errors.push(m) });
+    assert.ok(urls.length > 0, "search results reported");
+    assert.ok(urls.every((u) => /^https?:\/\//.test(u)));
+    assert.deepEqual(errors, []);
+    assert.ok(items.some((c) => c.source_id === "scaqmd"));
+    // Run cap 0: the search is refused, the trace says why, stored items still come back.
+    process.env.TAVILY_RUN_CAP = "0";
+    const errs2: string[] = [];
+    const items2 = await news(base, r.sources, new Budget({ runId: "t2", kind: "query" }), { onError: (m) => errs2.push(m) });
+    assert.match(errs2[0] ?? "", /skipped: run credit cap/);
+    assert.ok(items2.length > 0);
+  } finally {
+    delete process.env.TAVILY_FIXTURES;
+    delete process.env.TAVILY_FIXTURE_DIR;
+    delete process.env.TAVILY_RUN_CAP;
+  }
+});
