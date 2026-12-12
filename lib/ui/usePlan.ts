@@ -18,6 +18,8 @@ export function usePlan() {
 
   useEffect(() => {
     const s = browserStorage();
+    // Load the saved plan once on mount (localStorage only exists in the browser, so it can't be read during render).
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (s) setPlan(store.load(s));
     const onStorage = (e: StorageEvent) => {
       if (e.key === store.STORAGE_KEY && s) setPlan(store.load(s));

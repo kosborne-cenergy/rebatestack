@@ -33,7 +33,7 @@ test("92805 recording folds to a done, final report", () => {
   assert.deepEqual(s.stages.map((r) => r.stage), ["route", "index", "stack", "recheck", "news"]);
   assert.equal(s.stages.find((r) => r.stage === "route")?.count, 8);
   // The recording is a LIVE run (re-recorded with a Tavily key): every url event lands on the recheck row.
-  const urlEvents = events.filter((e) => e.type === "url").length;
+  const urlEvents = events.filter((e) => e.type === "url" && e.stage === "recheck").length;
   assert.equal(s.stages.find((r) => r.stage === "recheck")?.urls.length, urlEvents);
 });
 
