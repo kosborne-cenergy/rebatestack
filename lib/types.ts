@@ -144,6 +144,7 @@ export interface Report {
   stack: { program: Program; value: number }[];
   excluded: Excluded[];
   checklist: string[];
+  warnings?: string[]; // operational conflicts, landlord sign-off, etc. (Lane D buildReport)
   new_for_you: ChangeItem[]; // only this ZIP's sources, filtered to goal + profile
   sources_checked: string[]; // registry ids used for this ZIP (shown as "what we checked")
   counts: { agencies: number; pages_read: number; pages_failed: number };
