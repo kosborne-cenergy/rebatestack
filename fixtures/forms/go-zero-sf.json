@@ -1,0 +1,18 @@
+{
+  "program_id": "aqmd-go-zero-sf",
+  "form": "GO ZERO single-family rebate application (field list built from docs/VERIFIED_FACTS.md, not from the portal form itself; portal not loaded)",
+  "checked": "2026-12-12",
+  "fields": [
+    { "key": "name", "label": "Property owner name", "kind": "text", "required": false, "filled_by": "customer", "source": "assumed" },
+    { "key": "service_address", "label": "Service address", "kind": "text", "required": false, "filled_by": "customer", "source": "assumed" },
+    { "key": "install_date", "label": "Installation date", "kind": "date", "required": true, "filled_by": "customer", "source": "verified: \"installed on or after September 4, 2026 will be eligible\" https://www.aqmd.gov/go-zero" },
+    { "key": "equipment_model", "label": "New heat pump model number", "kind": "text", "required": true, "filled_by": "customer", "source": "verified: model + serial numbers required, https://www.aqmd.gov/go-zero" },
+    { "key": "serial_number", "label": "New heat pump serial number", "kind": "text", "required": true, "filled_by": "customer", "source": "verified: model + serial numbers required, https://www.aqmd.gov/go-zero" },
+    { "key": "replaced_equipment", "label": "Equipment replaced (gas or propane furnace / water heater)", "kind": "text", "required": true, "filled_by": "customer", "source": "verified: \"Rebates are not provided for heat pumps only replacing an AC without also replacing a gas or propane furnace.\" https://www.aqmd.gov/home/go-zero-faqs" },
+    { "key": "permit", "label": "Finalized permit", "kind": "upload", "required": true, "filled_by": "customer", "source": "verified: \"Rebates will not be approved without finalized permits.\" https://www.aqmd.gov/go-zero" },
+    { "key": "photo_old", "label": "Photo of old unit", "kind": "upload", "required": true, "filled_by": "customer", "source": "verified: old/new unit photos, https://www.aqmd.gov/go-zero" },
+    { "key": "photo_new", "label": "Photo of new unit", "kind": "upload", "required": true, "filled_by": "customer", "source": "verified: old/new unit photos, https://www.aqmd.gov/go-zero" },
+    { "key": "invoice", "label": "Invoice", "kind": "upload", "required": false, "filled_by": "customer", "source": "assumed" },
+    { "key": "contractor_name", "label": "Installing contractor", "kind": "text", "required": false, "filled_by": "contractor", "source": "assumed" }
+  ]
+}
