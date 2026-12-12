@@ -91,7 +91,8 @@ export function filterIndex(index: ProgramIndex, input: RunInput, sources: strin
 
 export async function seedMatch(input: RunInput, sources: string[]) {
   const index = seedIndex as unknown as ProgramIndex;
-  return { programs: filterIndex(index, input, sources), built_at: index.built_at };
+  // Index entries never carry a live re-check stamp: only this run's re-check may set `recheck`.
+  return { programs: filterIndex(index, input, sources).map(({ recheck: _r, ...p }) => p as IndexedProgram), built_at: index.built_at };
 }
 
 /** No live re-check without a Tavily key. */

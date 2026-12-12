@@ -55,9 +55,12 @@ export function heroLine(report: Report, reportFinal = false): HeroLine {
   return {
     amount: report.total,
     text: `Up to ${money(report.total)} available now`,
-    sub: reportFinal
-      ? `${n} official source${n === 1 ? "" : "s"} checked · re-checked live`
-      : "From the index · re-checking live…",
+    // Say "live" only when a stacked program was actually re-checked in this run (recheck stamped by the pipeline).
+    sub: !reportFinal
+      ? "From the index · re-checking live…"
+      : report.stack.some((x) => x.program.recheck && x.program.recheck.result !== "failed")
+        ? `${n} official source${n === 1 ? "" : "s"} checked · re-checked live`
+        : `${n} official source${n === 1 ? "" : "s"} checked · from the index (no live re-check this run)`,
   };
 }
 
