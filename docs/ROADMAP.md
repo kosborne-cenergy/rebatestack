@@ -28,5 +28,6 @@ Today's registry (`data/ca-sources.json`) has 31 entries across these layers. 8�
 - "My Plan" tracker with accounts and reminders (today: browser-only stretch).
 - Other states, using the same eight-layer pattern.
 
-## Unverified claims: do not say on stage
-An AI planning note also cited specific programs and figures that **nobody on the team has checked against official pages**: a CEC HOMES "pay-for-performance" solicitation (RFP-26-501, ~$291M, up to $8,000), HEEHRA Phase II timing, MyFirstEV amounts, a municipal battery rebate figure, and §48E dates. An agent is checking the HOMES, HEEHRA and GO ZERO items now (results go into `docs/VERIFIED_FACTS.md`). Until then, describe the *pipeline* that would catch these programs, not the numbers.
+## Checked claims (see `docs/VERIFIED_FACTS.md` Update 3)
+- **Say:** HOMES pay-for-performance is coming (an implementer is being picked, open to all incomes, rebates not live yet). HEEHRA Phase II is "to be announced". GO ZERO Phase 2 opened Nov 6.
+- **Don't say:** "HOMES up to $8,000 for everyone" (wrong); MyFirstEV amounts, the municipal battery figure and §48E dates (still unchecked).

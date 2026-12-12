@@ -66,6 +66,18 @@ Read on official pages on 2026-12-12 by research agents. Amounts are subject to 
 
 **Demo implications:** the demo homeowner is **replacing a gas furnace + AC with a heat pump** (otherwise GO ZERO doesn't apply). Irvine: GO ZERO only, and the app flags SCE's $1,000 TECH line as a stale page contradicted by TECH (Irvine isn't in the SFV ZIP list). Anaheim: APU $200/ton + GO ZERO.
 
+## Update 3: "New for you" items (checked 2026-12-12, official pages)
+| Item | Label for the New-for-you strip | Status | Quote / note | URL |
+|---|---|---|---|---|
+| GO ZERO single-family Phase 2 portal opened **Nov 6, 2026, 9:00 AM** | Just opened | verified | "Phase 2 of the GO ZERO Single Family Rebate Application Portal opened on Friday, November 6, 2026, at 9:00 AM." | https://www.aqmd.gov/go-zero/go-zero-background-materials |
+| GO ZERO multifamily Phase 2 opened Dec 4, 2026, 9:00 AM PT | Just opened | verified | (go-zero main page) | https://www.aqmd.gov/go-zero |
+| TECH San Fernando Valley (Aliso Canyon ZIPs) $20M single-family, from Nov 2, 2026 | Just opened (SFV ZIPs only) | verified | "As of November 2, 2026, $20 million in home electrification and upgrade incentives are available" | https://techcleanca.com/incentives/ |
+| CEC **HOMES** pay-for-performance: RFP-26-501 picks a statewide implementer (pre-bid Nov 10, 2026). **No rebates live yet**; implementer deploys "over $90 million in rebates"; open to all income levels; rate $4,000 per 20% energy reduction (≤80% AMI) / $2,000 (>80% AMI), cap TBD | Coming soon | verified (term start Aug 2027 = likely) | "P4P: The P4P program will be available to all income levels." | https://www.energy.ca.gov/solicitations/2026-10/rfp-26-501-homes-pay-performance-statewide-implementer |
+| HEEHRA Phase II | Coming soon (no date) | verified | "HEEHRA Phase II rebate availability will be announced at a later date." | https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california |
+| SGIP: general-market budgets closed; RSSE AB 209 waitlist; some AB 209 POU / non-POU rows open (which utility unclear) | Closed (equity: waitlist) | verified (open rows: unclear) | "Step Status | Closed" across general budgets | https://www.selfgenca.com/home/program_metrics/ |
+
+**Corrections to an AI planning note:** "HOMES up to $8,000 for all incomes" is **wrong**: $8,000 was HEEHRA Phase I's figure, and the HOMES cap is TBD. The $291,366,906 figure is the whole HOMES award, not the pay-for-performance piece. "HEEHRA Phase I closed Aug 31, 2026" is **wrong**: single-family closed Feb 24 and multifamily Sep 1. The Aug 31 item is an unrelated workforce post.
+
 ## What this means for the demo
 The real story is **not** "Irvine $0 vs Anaheim lots". It's: *same county, same air district, different utility → different stack and different paperwork.*
 - Anaheim: APU $200/ton (you apply, within 1 year) + GO ZERO.
