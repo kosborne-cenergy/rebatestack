@@ -58,6 +58,8 @@ export interface Place {
   needs_address_check: boolean;
   /** Utilities that serve the ZIP but aren't in the registry yet (shown in the strip, not read). */
   unregistered?: { name: string; role: "electric" | "gas" }[];
+  /** "likely" = utility/place assignment not yet confirmed against an official service-territory page. */
+  confidence?: "verified" | "likely";
 }
 
 // Hand-checked demo + test ZIPs. Every other CA ZIP falls back to the ZIP3 -> county table below.
@@ -67,8 +69,12 @@ const ZIPS: Record<string, Omit<Place, "zip">> = {
   "92618": { city: "Irvine", county: "Orange", electric: ["sce"], gas: ["socalgas"], needs_address_check: false },
   // Unscripted test ZIPs (acceptance test 3). Downtown, fully incorporated.
   "95814": { city: "Sacramento", county: "Sacramento", electric: ["smud"], gas: ["pge"], needs_address_check: false },
-  "92101": { city: "San Diego", county: "San Diego", electric: ["sdge"], gas: ["sdge"], needs_address_check: false },
-  "94103": { city: "San Francisco", county: "San Francisco", electric: ["pge"], gas: ["pge"], needs_address_check: false },
+  "92101": { city: "San Diego", county: "San Diego", electric: ["sdge"], gas: ["sdge"], needs_address_check: false, confidence: "likely" },
+  "94103": { city: "San Francisco", county: "San Francisco", electric: ["pge"], gas: ["pge"], needs_address_check: false, confidence: "likely" },
+  // Coverage run 2026-12-12: big-city ZIPs that found nothing local. Utility pages loaded; territory not yet read off an official map.
+  "90012": { city: "Los Angeles", county: "Los Angeles", electric: ["ladwp"], gas: ["socalgas"], needs_address_check: false, confidence: "likely" },
+  "93721": { city: "Fresno", county: "Fresno", electric: ["pge"], gas: ["pge"], needs_address_check: false, confidence: "likely" },
+  "92501": { city: "Riverside", county: "Riverside", electric: ["riverside-pu"], gas: ["socalgas"], needs_address_check: false, confidence: "likely" },
 };
 
 // ZIP3 prefixes that sit wholly inside one county. Prefixes that straddle counties are left out on purpose:
@@ -77,6 +83,7 @@ const ZIP3_COUNTY: Record<string, string> = {
   ...Object.fromEntries(["900", "901", "902", "903", "904", "905", "906", "907", "908", "910", "911", "912", "914", "915", "916", "918"].map((p) => [p, "Los Angeles"])),
   ...Object.fromEntries(["919", "920", "921"].map((p) => [p, "San Diego"])),
   "925": "Riverside",
+  "937": "Fresno",
   ...Object.fromEntries(["926", "927", "928"].map((p) => [p, "Orange"])),
   "931": "Santa Barbara",
   "939": "Monterey",
@@ -94,6 +101,7 @@ const COUNTY_UTILITIES: Record<string, { electric: string[]; gas: string[] }> = 
   "San Diego": { electric: ["sdge"], gas: ["sdge"] },
   Riverside: { electric: ["sce"], gas: ["socalgas"] }, // munis (Riverside PU, IID) not in registry: address check covers it
   "Santa Barbara": { electric: ["sce", "pge"], gas: ["socalgas"] },
+  Fresno: { electric: ["pge", "sce"], gas: ["pge"] }, // mostly PG&E; SCE serves the eastern foothills: tie, not a guess
   Monterey: { electric: ["pge"], gas: ["pge"] },
   "San Francisco": { electric: ["pge"], gas: ["pge"] },
   "San Mateo": { electric: ["pge"], gas: ["pge"] },
@@ -140,6 +148,8 @@ export function sourcesFor(place: Place, input?: Pick<RunInput, "goal" | "applic
   if (place.gas.length === 1) add(place.gas[0]);
   // Regional energy network: SoCalREN for SCE customers.
   if (place.electric.length === 1 && place.electric[0] === "sce") add("socalren");
+  // Community choice aggregators (CleanPowerSF, SD Community Power): generation + their own rebates, by member city.
+  for (const s of SOURCES) if (s.layer === "cca" && covers(s)) add(s.id);
   for (const s of SOURCES) if (s.layer === "program_administrator" && s.covers.counties && covers(s)) add(s.id);
   for (const s of SOURCES) if (s.layer === "air_district" && covers(s)) add(s.id);
   return out;

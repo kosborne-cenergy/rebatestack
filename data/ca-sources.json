@@ -427,7 +427,11 @@
       "announcement_paths": [
         "/.*news.*"
       ],
-      "seed_urls": [],
+      "seed_urls": [
+        "https://www.bayren.org/programs-rebates",
+        "https://www.bayren.org/find-incentives",
+        "https://www.bayren.org/hes"
+      ],
       "verified": false,
       "contractor_paths": [
         "/.*contractor.*",
@@ -436,7 +440,8 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
-      ]
+      ],
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://www.bayren.org/programs-rebates ; https://www.bayren.org/find-incentives ; https://www.bayren.org/hes"
     },
     {
       "id": "3c-ren",
@@ -775,7 +780,11 @@
         "/.*news.*",
         "/.*newsroom.*"
       ],
-      "seed_urls": [],
+      "seed_urls": [
+        "https://www.pge.com/en/save-energy-and-money/rebates-and-incentives.html",
+        "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+        "https://www.pge.com/en/outages-and-safety/outage-preparedness-and-support/general-outage-resources/generator-and-battery-rebate-program.html"
+      ],
       "verified": false,
       "contractor_paths": [
         "/.*contractor.*",
@@ -784,7 +793,8 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
-      ]
+      ],
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://www.pge.com/en/save-energy-and-money/rebates-and-incentives.html ; https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html ; https://www.pge.com/en/outages-and-safety/outage-preparedness-and-support/general-outage-resources/generator-and-battery-rebate-program.html"
     },
     {
       "id": "sce",
@@ -855,7 +865,9 @@
         "/.*news.*",
         "/.*newsroom.*"
       ],
-      "seed_urls": [],
+      "seed_urls": [
+        "https://www.sdge.com/residential/pay-bill/get-payment-bill-assistance/assistance-programs/no-cost-energy-efficient-home-improvements"
+      ],
       "verified": false,
       "contractor_paths": [
         "/.*contractor.*",
@@ -864,7 +876,8 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
-      ]
+      ],
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://www.sdge.com/residential/pay-bill/get-payment-bill-assistance/assistance-programs/no-cost-energy-efficient-home-improvements sdge.com returns 403/404 to scripted fetches on its savings-center pages, so only the no-cost home-improvements page is seeded; /map from the domain root is needed for heat-pump/EV pages."
     },
     {
       "id": "socalgas",
@@ -933,7 +946,12 @@
         "/.*news.*",
         "/.*press.*"
       ],
-      "seed_urls": [],
+      "seed_urls": [
+        "https://www.ladwp.com/residential-services/programs-and-rebates-residential",
+        "https://www.ladwp.com/who-we-are/all-programs-and-rebates",
+        "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/used-electric-vehicle-rebate-program",
+        "https://www.ladwp.com/residential-services/solar-programs"
+      ],
       "verified": false,
       "contractor_paths": [
         "/.*contractor.*",
@@ -942,7 +960,8 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
-      ]
+      ],
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://www.ladwp.com/residential-services/programs-and-rebates-residential ; https://www.ladwp.com/who-we-are/all-programs-and-rebates ; https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/used-electric-vehicle-rebate-program ; https://www.ladwp.com/residential-services/solar-programs"
     },
     {
       "id": "smud",
@@ -1172,13 +1191,19 @@
       ],
       "program_paths": [
         "/.*grant.*",
-        "/.*incentive.*"
+        "/.*incentive.*",
+        "/.*burn-cleaner.*",
+        "/.*drive-clean.*"
       ],
       "announcement_paths": [
         "/.*news.*",
         "/.*press.*"
       ],
-      "seed_urls": [],
+      "seed_urls": [
+        "https://ww2.valleyair.org/grants/burn-cleaner/",
+        "https://ww2.valleyair.org/grants/drive-clean-in-the-san-joaquin/",
+        "https://ww2.valleyair.org/news-outreach-and-education/news/cleaner-air-starts-at-home-expanded-heating-incentives-available-this-winter/"
+      ],
       "verified": false,
       "contractor_paths": [
         "/.*contractor.*",
@@ -1187,7 +1212,8 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
-      ]
+      ],
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://ww2.valleyair.org/grants/burn-cleaner/ ; https://ww2.valleyair.org/grants/drive-clean-in-the-san-joaquin/ ; https://ww2.valleyair.org/news-outreach-and-education/news/cleaner-air-starts-at-home-expanded-heating-incentives-available-this-winter/"
     },
     {
       "id": "sacmetro-aqmd",
@@ -1228,6 +1254,163 @@
           "saved_in": "fixtures/95814/pages.json"
         }
       ]
+    },
+    {
+      "id": "riverside-pu",
+      "name": "Riverside Public Utilities",
+      "layer": "utility_muni",
+      "domain": "riversideca.gov",
+      "covers": {
+        "service_area": "City of Riverside (electric)"
+      },
+      "goals": [
+        "heat_pump",
+        "ev",
+        "smb_efficiency",
+        "solar_battery"
+      ],
+      "program_paths": [
+        "/utilities/.*rebate.*",
+        "/utilities/.*electrify.*",
+        "/utilities/.*solar.*"
+      ],
+      "announcement_paths": [
+        "/utilities/.*news.*",
+        "/.*press.*"
+      ],
+      "seed_urls": [
+        "https://riversideca.gov/utilities/residents/rebates/about",
+        "https://riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates",
+        "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+        "https://riversideca.gov/utilities/residents/rebates/energy-rebates/energy-storage-rebate-program",
+        "https://riversideca.gov/utilities/residents/rebates/electrify-riverside"
+      ],
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ],
+      "verified": false,
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://riversideca.gov/utilities/residents/rebates/about ; https://riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates ; https://riversideca.gov/utilities/residents/rebates/ev-rebates ; https://riversideca.gov/utilities/residents/rebates/energy-rebates/energy-storage-rebate-program ; https://riversideca.gov/utilities/residents/rebates/electrify-riverside"
+    },
+    {
+      "id": "cleanpowersf",
+      "name": "CleanPowerSF",
+      "layer": "cca",
+      "domain": "cleanpowersf.org",
+      "covers": {
+        "cities": [
+          "San Francisco"
+        ]
+      },
+      "goals": [
+        "ev",
+        "solar_battery",
+        "heat_pump"
+      ],
+      "program_paths": [
+        "/.*program.*",
+        "/.*rebate.*",
+        "/.*electric-vehicles.*"
+      ],
+      "announcement_paths": [
+        "/news/.*"
+      ],
+      "seed_urls": [
+        "https://www.cleanpowersf.org/programs-and-rebates-for-residents",
+        "https://www.cleanpowersf.org/electric-vehicles-e-bikes",
+        "https://www.cleanpowersf.org/news/residential-battery-storage-program"
+      ],
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ],
+      "verified": false,
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://www.cleanpowersf.org/programs-and-rebates-for-residents ; https://www.cleanpowersf.org/electric-vehicles-e-bikes ; https://www.cleanpowersf.org/news/residential-battery-storage-program"
+    },
+    {
+      "id": "sd-community-power",
+      "name": "San Diego Community Power",
+      "layer": "cca",
+      "domain": "sdcommunitypower.org",
+      "covers": {
+        "cities": [
+          "San Diego"
+        ],
+        "service_area": "San Diego, Chula Vista, Encinitas, Imperial Beach, La Mesa, National City and other member agencies; confirm per address"
+      },
+      "goals": [
+        "heat_pump",
+        "ev",
+        "solar_battery",
+        "smb_efficiency"
+      ],
+      "program_paths": [
+        "/rebates-incentives-offers.*",
+        "/.*rebate.*",
+        "/save.*"
+      ],
+      "announcement_paths": [
+        "/news.*",
+        "/.*announces.*"
+      ],
+      "seed_urls": [
+        "https://sdcommunitypower.org/rebates-incentives-offers/",
+        "https://sdcommunitypower.org/save/"
+      ],
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ],
+      "verified": false,
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://sdcommunitypower.org/rebates-incentives-offers/ ; https://sdcommunitypower.org/save/"
+    },
+    {
+      "id": "sdapcd",
+      "name": "San Diego County Air District",
+      "layer": "air_district",
+      "domain": "sdapcd.org",
+      "covers": {
+        "counties": [
+          "San Diego"
+        ]
+      },
+      "goals": [
+        "ev",
+        "heat_pump"
+      ],
+      "program_paths": [
+        "/content/sdapcd/grants.*"
+      ],
+      "announcement_paths": [
+        "/.*news.*",
+        "/.*press.*"
+      ],
+      "seed_urls": [
+        "https://www.sdapcd.org/content/sdapcd/grants.html",
+        "https://www.sdapcd.org/content/sdapcd/grants/grants-equipment.html"
+      ],
+      "contractor_paths": [
+        "/.*contractor.*",
+        "/.*find-a-.*",
+        "/.*participating.*",
+        "/.*how-to-apply.*",
+        "/.*application.*",
+        "/.*enroll.*"
+      ],
+      "verified": false,
+      "verified_note": "Seed URLs fetched 2026-12-12 and loaded (HTTP 200, page title matches the program); incentive text not yet extracted to a fixture, so verified stays false. Checked: https://www.sdapcd.org/content/sdapcd/grants.html ; https://www.sdapcd.org/content/sdapcd/grants/grants-equipment.html"
     }
   ],
   "_layers_rule": "Every ZIP is checked at four government levels (federal, state, county, city), plus the regulator (CPUC) that approves and funds utility programs, the program administrators it authorizes (regional energy networks, statewide programs), and whoever delivers power/gas and regulates air there (utility, CCA, air district). City and county entries are added per demo ZIP on Build Day."
