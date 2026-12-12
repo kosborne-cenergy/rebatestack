@@ -305,6 +305,27 @@ export function YourPlan({ report }: { report: Report }) {
   );
 }
 
+// Lily's approval-cadence graphic (PR #21, rebate-finder/art/approval-cadence.png, downscaled to 2000 px).
+export function ApprovalCadence() {
+  return (
+    <figure className="panel" style={{ margin: 0 }}>
+      <h2 style={{ marginBottom: 0 }}>How long approval takes</h2>
+      <p className="subline" style={{ margin: 0 }}>
+        Contractors are approved all year; retailers sign up once a year. A contractor list saved last month can already be wrong, so check the program’s own finder before you book.
+      </p>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/lane-e/approval-cadence.png"
+        width={2000}
+        height={1605}
+        loading="lazy"
+        style={{ width: "100%", height: "auto", borderRadius: 12 }}
+        alt="How rebate programs approve contractors and retailers across one program year. Contractors are approved on a rolling basis, usually a few weeks after applying, re-certified every year, and can be dropped at any time, so a list saved last month can already be wrong. Retailers sign up once a year when the program year resets, and qualifying products change more often than the store list. When a program gets a new budget or a new administrator, contractors and retailers may have to sign up again. Timing differs by program."
+      />
+    </figure>
+  );
+}
+
 export function Footer({
   report,
   mode,

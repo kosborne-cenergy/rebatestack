@@ -9,7 +9,7 @@ import { DemoStyles } from "./_components/DemoStyles";
 import { Intake } from "./_components/Intake";
 import { TraceRail } from "./_components/TraceRail";
 import { Wordmark, MoneyStack } from "@/components/graphics";
-import { Footer, Hero, NewForYou, Traps, WhoServes, YourMoney, YourPlan } from "./_components/Verdict";
+import { ApprovalCadence, Footer, Hero, NewForYou, Traps, WhoServes, YourMoney, YourPlan } from "./_components/Verdict";
 import { PlanDrawer } from "./_components/PlanDrawer";
 
 const DEFAULT_INPUT: RunInput = {
@@ -117,6 +117,7 @@ export default function DemoPage() {
                 <Traps report={report} />
                 <NewForYou report={report} />
                 <YourPlan report={report} />
+                <ApprovalCadence />
                 {neighbor && (
                   <div>
                     <button
