@@ -1,5 +1,7 @@
-// Lane B. Known-source registry (data/ca-sources.json) + ZIP -> place -> sources. Pure code, 0 credits, no network.
+// Lane B. SERVER-ONLY (snapshot loader reads the filesystem). Known-source registry (data/ca-sources.json) + ZIP -> place -> sources. Pure code, 0 credits, no network.
 // PRD §7a step 1: ZIP -> county (static table) -> registry entries that cover it. A restricted /search may break a utility tie later.
+import fs from "node:fs";
+import path from "node:path";
 import registryJson from "../data/ca-sources.json";
 import type { AgencyLevel, Goal, Report, RunInput } from "./types";
 
@@ -172,3 +174,140 @@ export function jurisdictionFor(place: Place): Report["jurisdiction"] {
 
 /** Official domains for this run's sources (for restricted /search include_domains). */
 export const domainsFor = (ids: string[]): string[] => [...new Set(ids.map((id) => sourceById(id)?.domain).filter((d): d is string => !!d))];
+
+// ---- Mapped program pages (scripts/refresh-registry.ts writes data/registry-pages/<id>.json) ----
+
+export type PageKind = "program" | "announcement" | "contractor";
+
+export interface MappedPage {
+  url: string;
+  kinds: PageKind[];
+  first_seen?: string; // ISO: refresh that first found it (seeds: first refresh)
+  last_seen?: string; // ISO: last refresh whose /map returned it (or seed)
+}
+
+export interface PageSnapshot {
+  id: string;
+  domain: string;
+  root: string; // URL /map started from
+  mapped_at: string; // ISO
+  credits: number;
+  mapped: number; // URLs /map itself returned; 0 = the site blocks mapping, so only seed_urls are known
+  limit?: number; // /map limit used; mapped < limit means the map saw every matching page (a full listing)
+  pages: MappedPage[]; // cumulative: every page any refresh has found (a capped /map returns a different sample each run)
+}
+
+export interface PageDiff {
+  id: string;
+  previous_at: string | null; // null on the first refresh: nothing to compare yet
+  added: MappedPage[];
+  removed: string[];
+}
+
+const pathOf = (url: string): string => {
+  try {
+    const u = new URL(url);
+    return u.pathname + u.search;
+  } catch {
+    return "";
+  }
+};
+
+const safeRe = (p: string): RegExp | null => {
+  try {
+    return new RegExp(p, "i");
+  } catch {
+    return null;
+  }
+};
+
+/** Which of the source's path patterns a URL matches (program / announcement / contractor). */
+export function pageKinds(s: Source, url: string): PageKind[] {
+  const p = pathOf(url);
+  const hit = (pats: string[] | undefined) => (pats ?? []).some((x) => safeRe(x)?.test(p) ?? false);
+  const kinds: PageKind[] = [];
+  if (hit(s.program_paths)) kinds.push("program");
+  if (hit(s.announcement_paths)) kinds.push("announcement");
+  if (hit(s.contractor_paths)) kinds.push("contractor");
+  return kinds;
+}
+
+/** Normalise for comparison: https, no www., no fragment, no trailing slash, lower-case host. */
+export function normUrl(url: string): string {
+  try {
+    const u = new URL(url);
+    u.hash = "";
+    u.protocol = "https:";
+    u.hostname = u.hostname.toLowerCase().replace(/^www\./, "");
+    return u.toString().replace(/\/$/, "");
+  } catch {
+    return url.trim();
+  }
+}
+
+// Translated copies of the same page (ladwp.com/fil/..., /zh-hant/...): same program, so never "new".
+const LOCALE_PREFIX = /^\/(es|fil|tl|zh|zh-hant|zh-hans|zh-tw|zh-cn|ko|vi|ru|hy|ar|fa|ja|km|pa|th|hi)(\/|$)/i;
+const isLocaleCopy = (url: string): boolean => LOCALE_PREFIX.test(pathOf(url));
+
+/** Build a snapshot's page list: seed URLs first (always kept), then mapped URLs that match a path pattern.
+ *  Deduped (www / trailing slash / http), translated copies dropped. Stamps first_seen/last_seen = `now`. */
+export function toPages(s: Source, mapped: string[], now = new Date().toISOString()): MappedPage[] {
+  const out = new Map<string, MappedPage>();
+  for (const url of s.seed_urls) {
+    const k = pageKinds(s, url);
+    out.set(normUrl(url), { url, kinds: k.length ? k : ["program"], first_seen: now, last_seen: now });
+  }
+  for (const url of mapped) {
+    const key = normUrl(url);
+    if (out.has(key) || isLocaleCopy(url)) continue;
+    const k = pageKinds(s, url);
+    if (k.length) out.set(key, { url, kinds: k, first_seen: now, last_seen: now });
+  }
+  return [...out.values()];
+}
+
+/** Merge this refresh's pages into the previous snapshot: keep every page ever seen, keep its first_seen. */
+export function mergeSnapshots(prev: PageSnapshot | null, next: PageSnapshot): PageSnapshot {
+  if (!prev) return next;
+  const pages = new Map<string, MappedPage>();
+  for (const p of prev.pages) pages.set(normUrl(p.url), { ...p, first_seen: p.first_seen ?? prev.mapped_at, last_seen: p.last_seen ?? prev.mapped_at });
+  for (const p of next.pages) {
+    const key = normUrl(p.url);
+    const old = pages.get(key);
+    pages.set(key, old ? { ...old, kinds: [...new Set([...old.kinds, ...p.kinds])], last_seen: p.last_seen } : p);
+  }
+  // A full listing (map returned fewer than its limit) is authoritative: drop pages it no longer has, except seeds.
+  const full = next.limit !== undefined && next.mapped > 0 && next.mapped < next.limit;
+  if (full) {
+    const now = new Set(next.pages.map((p) => normUrl(p.url)));
+    for (const key of [...pages.keys()]) if (!now.has(key)) pages.delete(key);
+  }
+  return { ...next, pages: [...pages.values()] };
+}
+
+/** What changed since `prev`. `next` is the MERGED snapshot (mergeSnapshots).
+ *  added: pages no earlier refresh had ever seen. removed: only when this map was a full listing (else a page
+ *  missing from a capped sample proves nothing). */
+export function diffSnapshots(prev: PageSnapshot | null, next: PageSnapshot): PageDiff {
+  if (!prev) return { id: next.id, previous_at: null, added: [], removed: [] };
+  const before = new Set(prev.pages.map((p) => normUrl(p.url)));
+  const after = new Set(next.pages.map((p) => normUrl(p.url)));
+  return {
+    id: next.id,
+    previous_at: prev.mapped_at,
+    added: next.pages.filter((p) => !before.has(normUrl(p.url))),
+    removed: prev.pages.filter((p) => !after.has(normUrl(p.url))).map((p) => p.url),
+  };
+}
+
+export const REGISTRY_PAGES_DIR = "data/registry-pages";
+
+/** Last saved snapshot for a source, or null (never throws). Server-only: reads the filesystem. */
+export function loadSnapshot(id: string, which: "current" | "prev" = "current"): PageSnapshot | null {
+  try {
+    const f = path.resolve(process.cwd(), REGISTRY_PAGES_DIR, which === "prev" ? `${id}.prev.json` : `${id}.json`);
+    return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, "utf8")) as PageSnapshot) : null;
+  } catch {
+    return null;
+  }
+}

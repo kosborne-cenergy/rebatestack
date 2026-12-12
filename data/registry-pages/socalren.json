@@ -1,0 +1,174 @@
+{
+  "id": "socalren",
+  "domain": "socalren.org",
+  "root": "https://socalren.org",
+  "mapped_at": "2026-12-12T19:43:55.352Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://socalren.org/workforce-development-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/residential",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/about/news",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/ag/incentives-and-technical-support",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/wet/contractor-program",
+      "kinds": [
+        "program",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/multifamily/contractors",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/gpc/program-resources",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/residential/homeowners",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/commercial/food-desert-energy-efficiency-equity-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/commercial/business-energy-advisor-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/gpc/enrollment-login",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/multifamily/small_multifamily_hard-to_reach_program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/wet/contractor-program/participating",
+      "kinds": [
+        "program",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/multifamily/contractors/resources",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/about/kits-for-kids/enrollment",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/multifamily/property-owners/whole-building-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/multifamily/contractors/archive",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/wet/contractor-program/resources",
+      "kinds": [
+        "program",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/workforce-education-and-training/ACES/enrollment",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    },
+    {
+      "url": "https://socalren.org/ag/incentives-and-technical-support/overview",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:55.352Z",
+      "last_seen": "2026-12-12T19:43:55.352Z"
+    }
+  ]
+}

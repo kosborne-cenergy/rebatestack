@@ -1,0 +1,171 @@
+{
+  "id": "valleyair",
+  "domain": "valleyair.org",
+  "root": "https://valleyair.org",
+  "mapped_at": "2026-12-12T19:44:29.085Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://valleyair.org/news-outreach-and-education",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/locomotive-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/electrified-dairy-feed-mixing",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/ab-836-clean-air-centers-pilot-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/zero-emission-forklift-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/clean-green-yard-machines-commercial",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/proposition-1b-goods-movement",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/fireplace-and-woodstove-change-out",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/low-dust-nut-harvester-replacement-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/clean-alternatives-to-fireworks-pilot-incentive-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/clean-air-rooms-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/clean-green-yard-machines-residential",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/alternative-fuel-vehicle-mechanic-training",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/news-outreach-and-education/news",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/drive-clean-in-the-san-joaquin",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/plug-in-electric-vehicle-resources-center",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/news-outreach-and-education/news-room",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/technology-advancement-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/news-outreach-and-education/news-archive",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:29.085Z",
+      "last_seen": "2026-12-12T19:44:29.085Z"
+    }
+  ]
+}

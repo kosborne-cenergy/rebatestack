@@ -2,7 +2,7 @@
 // Drop-in for lib/pipeline.ts `defaultDeps.discover` (replaces zipRoute).
 import type { RouteResult } from "./pipeline";
 import type { Agency, CandidateUrl, DiscoveryResult, RunInput } from "./types";
-import { jurisdictionFor, levelOf, placeFor, sourceById, sourcesFor } from "./registry";
+import { jurisdictionFor, levelOf, loadSnapshot, normUrl, placeFor, sourceById, sourcesFor } from "./registry";
 
 export const ADDRESS_NOTE =
   "Parts of this ZIP may be unincorporated county land, where different programs apply. Confirm your street address before applying.";
@@ -24,7 +24,9 @@ export async function discover(input: RunInput): Promise<RouteResult> {
   };
 }
 
-/** Live-path discovery (PRD §7, `live` mode): agencies + candidate URLs from the registry's seed pages. */
+/** Live-path discovery (PRD §7, `live` mode): agencies + candidate URLs from the pre-mapped registry pages
+ *  (data/registry-pages/<id>.json, scripts/refresh-registry.ts), falling back to seed_urls when a source has no snapshot.
+ *  Program and contractor pages only; announcement pages feed the what's-new watch, not fact extraction. */
 export async function discoverLive(input: RunInput): Promise<DiscoveryResult> {
   const route = await discover(input);
   const agencies: Agency[] = [];
@@ -34,9 +36,14 @@ export async function discoverLive(input: RunInput): Promise<DiscoveryResult> {
     const s = sourceById(id);
     if (!s) continue;
     agencies.push({ name: s.name, level: levelOf(s.layer), domain: s.domain });
-    for (const url of s.seed_urls) {
-      if (seen.has(url)) continue;
-      seen.add(url);
+    const snap = loadSnapshot(id);
+    const urls = snap
+      ? snap.pages.filter((p) => p.kinds.includes("program") || p.kinds.includes("contractor")).map((p) => p.url)
+      : s.seed_urls;
+    for (const url of urls) {
+      const key = normUrl(url);
+      if (seen.has(key)) continue;
+      seen.add(key);
       candidates.push({ url, agency: s.name, source: "map" });
     }
   }

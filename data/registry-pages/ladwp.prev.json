@@ -1,0 +1,139 @@
+{
+  "id": "ladwp",
+  "domain": "ladwp.com",
+  "root": "https://ladwp.com",
+  "mapped_at": "2026-12-12T19:44:17.166Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://ladwp.com/commercial-services/programs-and-rebates-commercial",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/who-we-are/all-programs-and-rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/programs-and-rebates-residential",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/my-water-insights-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/community/educational-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/solar-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/community/educational-programs/career-education",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs/efficient-product-marketplace-epm",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs/senior-citizendisability-lifeline-rate",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs/cool-la",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs/low-income-home-energy-assistance-program-liheap",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/community/educational-programs/presentations",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs/ladwp-cares",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/programs-and-rebates-residential/landscape-efficiency-assistance-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs/ca-state-utility-bill-assistance",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:17.166Z",
+      "last_seen": "2026-12-12T19:44:17.166Z"
+    }
+  ]
+}

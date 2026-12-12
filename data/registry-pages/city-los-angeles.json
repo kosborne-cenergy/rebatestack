@@ -1,0 +1,171 @@
+{
+  "id": "city-los-angeles",
+  "domain": "lacity.gov",
+  "root": "https://lacity.gov",
+  "mapped_at": "2026-12-12T19:43:58.403Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://lacity.gov/news",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/1-million-square-feet-cars-inside-las-biggest-auto-tradition",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/los-angeles-metropolitan-opera-brings-free-music-la-families",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/its-lit-10-years-holiday-cheer-broadway-corridor",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/15-free-things-you-can-get-your-la-public-library-card",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/transgender-day-remembrance-los-angeles",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/helping-families-celebrate-1200-turkeys-distributed-van-nuys",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/canoga-parks-madrid-theatre-reopens-its-100th-anniversary",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/how-500000-grant-brings-250-trees-cool-koreatown",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/macarthur-park-transforming-hub-arts-and-culture",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/graffiti-towers-transformation-brings-new-life-downtown-la",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/la-cried-more-more-more-official-billy-idol-day-concert",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/super-bowl-returning-la",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/lights-camera-community-hollywood-plans-future",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/usc-helps-expand-health-access-and-equity-south-la",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/las-best-kept-secrets-recreation-and-parks",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/new-fire-station-planned-sylmar",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/dangerous-and-unpredictable-job-la-park-ranger",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/stay-safe-stay-informed-and-know-who-call-during-emergency",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    },
+    {
+      "url": "https://lacity.gov/news/la-councilmember-tim-mcosker-takes-oath-office",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:58.403Z",
+      "last_seen": "2026-12-12T19:43:58.403Z"
+    }
+  ]
+}

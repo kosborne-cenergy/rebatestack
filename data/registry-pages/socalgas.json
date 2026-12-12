@@ -1,0 +1,211 @@
+{
+  "id": "socalgas",
+  "domain": "socalgas.com",
+  "root": "https://www.socalgas.com",
+  "mapped_at": "2026-12-12T19:44:52.473Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/newsroom",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/savings/rebates-and-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/newsroom/stories",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/newsroom/stories/Volunteer-at-Public-Lands-Close-to-Home",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/business/savings/equipment-rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/newsroom/stories/SoCalGas-Recognizes-Signing-of-SB-1330",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/newsroom/stories/SoCalGas-Technology-Helps-Customers-Avoid-Millions-in-Estimated-Energy-Costs",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/newsroom/stories/SoCalGas-Celebrates-Community-and-Connection-at-Annual-Taste-of-Soul-Festival",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/newsroom/stories/SoCalGas-Volunteers-Continue-Supporting-ReBUILD-LA",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/business/savings/rebates-and-incentives/business-equipment-rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://www.socalgas.com/sites/default/files/2026-03/SCG-Solar-Application.pdf",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3711MA/542329",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3711MA/2021FR",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:12.569Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3702M/542127",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3702M/2023PHR",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:12.569Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3702M/2023TWH",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:12.569Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3711MA/542180",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:12.569Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3711MA/2023ROT",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3702M/541304",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:12.569Z",
+      "last_seen": "2026-12-12T19:44:12.569Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3711MA/502038",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:52.473Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3702M/2019PH",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:52.473Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3702M/540355",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:52.473Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3711MA/542139",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:52.473Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    },
+    {
+      "url": "https://eecp.socalgas.com/m/rebates/3711MA/2021CO",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:52.473Z",
+      "last_seen": "2026-12-12T19:44:52.473Z"
+    }
+  ]
+}
