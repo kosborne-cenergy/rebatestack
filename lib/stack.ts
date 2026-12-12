@@ -70,9 +70,14 @@ export function hasVerifiedAmount(p: Program): boolean {
   return p.amount !== null && p.evidence.some((e) => e.field === "amount" && e.verified);
 }
 
-/** Quantity a per_unit rate is multiplied by: the tons assumption for a per-ton rate (or no unit), else 1. */
+/** Units whose quantity depends on the project's size (area, battery capacity, solar watts): we don't know it, so we don't guess. */
+export const SIZE_UNIT = /sq\.?\s*f|square|\bft\b|kwh|\bwatt|\bkw\b|\bw\b/i;
+
+/** Quantity a per_unit rate is multiplied by: the tons assumption for a per-ton rate (or no unit),
+ *  0 for a size-dependent unit (shown on the card, not counted in the total), else 1. */
 export function perUnitQty(unit: string | undefined, tons: number = DEFAULT_TONS): number {
-  return !unit || /\bton/i.test(unit) ? tons : 1;
+  if (!unit || /\bton/i.test(unit)) return tons;
+  return SIZE_UNIT.test(unit) ? 0 : 1;
 }
 
 /** Dollar value of one program under the run's assumptions. 0 when the amount is null. */

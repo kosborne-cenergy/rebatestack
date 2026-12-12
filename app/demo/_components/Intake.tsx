@@ -11,6 +11,7 @@ const GOALS: [Goal, string][] = [
   ["heat_pump", "Heat pump (replace gas furnace + AC)"],
   ["ev", "EV charging"],
   ["solar_battery", "Solar + battery"],
+  ["smb_efficiency", "Home efficiency + appliances (induction, water heater, panel, insulation)"],
 ];
 const PROPS: [PropertyType, string][] = [
   ["single_family", "Single-family home"],

@@ -180,6 +180,7 @@ export function amountText(program: Program, value: number, opts: { tons?: numbe
     case "per_unit": {
       const unit = a.unit ?? "unit";
       const qty = perUnitQty(a.unit, opts.tons ?? DEFAULT_TONS);
+      if (qty === 0) return `${money(a.value)} per ${unit} — depends on your project size, so it is not counted in the total${capNote}`;
       if (qty === 1 && a.unit) return `${money(a.value)} per ${unit} × 1 = ${money(value)}${capNote}`;
       return `${money(a.value)} per ${unit} × ${qty} ${plural(unit, qty)} = ${money(value)}${capNote}`;
     }
