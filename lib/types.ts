@@ -88,6 +88,18 @@ export interface Excluded {
   clause?: Evidence; // the quote that caused it
 }
 
+// ---- Lane B: the "what's new" watch (registry refresh diff + restricted news search) ----
+export interface ChangeItem {
+  source_id: string; // data/ca-sources.json id
+  kind: "new_program" | "reopened" | "waitlisted" | "closed" | "amount_changed" | "announcement";
+  title: string;
+  url: string;
+  date: string | null; // YYYY-MM-DD from the page, or first-seen date
+  first_seen: string; // ISO timestamp of the refresh that found it
+  goals: Goal[]; // which presets it touches; used to filter "New for you"
+  quote?: string; // verbatim line that shows the change
+}
+
 export interface Report {
   input: RunInput;
   assumed_project_cost: number; // shown on screen for percent-based rebates
@@ -95,8 +107,11 @@ export interface Report {
   stack: { program: Program; value: number }[];
   excluded: Excluded[];
   checklist: string[];
+  new_for_you: ChangeItem[]; // only this ZIP's sources, filtered to goal + profile
+  sources_checked: string[]; // registry ids used for this ZIP (shown as "what we checked")
   counts: { agencies: number; pages_read: number; pages_failed: number };
   read_at: string; // ISO timestamp
+  registry_refreshed_at: string; // ISO timestamp of the last scripts/refresh-registry.ts run
 }
 
 // ---- Lane A: SSE events the UI (Lane E) renders ----

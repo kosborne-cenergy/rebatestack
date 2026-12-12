@@ -1,0 +1,31 @@
+{
+  "_about": "RebateStack known-source registry, California only. Owner: Lane B. SEED LIST: every entry is verified=false until a teammate opens the domain and its program + announcement pages on Build Day and flips it. Add sources by appending an entry, then run scripts/refresh-registry.ts.",
+  "_fields": {
+    "id": "stable slug",
+    "layer": "utility_iou | utility_muni | cca | air_district | state | city | county",
+    "domain": "official domain; /map stays on it (allow_external=false)",
+    "covers": "{statewide:true} | {counties:[...]} | {service_area:'describe; confirm per ZIP with restricted search'}",
+    "goals": "which presets this source can fund",
+    "program_paths": "select_paths regexes for rebate/program pages",
+    "announcement_paths": "select_paths regexes for news/press/program-update pages (the 'what is new' watch)",
+    "seed_urls": "known starting pages, filled in on Build Day",
+    "verified": "false until confirmed live"
+  },
+  "sources": [
+    { "id": "pge", "layer": "utility_iou", "domain": "pge.com", "covers": { "service_area": "Northern & Central CA" }, "goals": ["heat_pump", "ev", "smb_efficiency", "solar_battery"], "program_paths": ["/.*rebate.*", "/.*incentive.*", "/.*save-energy.*"], "announcement_paths": ["/.*news.*", "/.*newsroom.*"], "seed_urls": [], "verified": false },
+    { "id": "sce", "layer": "utility_iou", "domain": "sce.com", "covers": { "service_area": "Southern & Central CA" }, "goals": ["heat_pump", "ev", "smb_efficiency", "solar_battery"], "program_paths": ["/.*rebate.*", "/.*incentive.*", "/.*savings.*"], "announcement_paths": ["/.*news.*", "/.*energized.*"], "seed_urls": [], "verified": false },
+    { "id": "sdge", "layer": "utility_iou", "domain": "sdge.com", "covers": { "counties": ["San Diego", "Orange"] }, "goals": ["heat_pump", "ev", "smb_efficiency", "solar_battery"], "program_paths": ["/.*rebate.*", "/.*incentive.*"], "announcement_paths": ["/.*news.*", "/.*newsroom.*"], "seed_urls": [], "verified": false },
+    { "id": "socalgas", "layer": "utility_iou", "domain": "socalgas.com", "covers": { "service_area": "Central & Southern CA gas" }, "goals": ["heat_pump", "smb_efficiency"], "program_paths": ["/.*rebate.*", "/.*save.*"], "announcement_paths": ["/.*news.*", "/.*newsroom.*"], "seed_urls": [], "verified": false },
+    { "id": "ladwp", "layer": "utility_muni", "domain": "ladwp.com", "covers": { "service_area": "City of Los Angeles" }, "goals": ["heat_pump", "ev", "smb_efficiency", "solar_battery"], "program_paths": ["/.*rebate.*", "/.*incentive.*", "/.*program.*"], "announcement_paths": ["/.*news.*", "/.*press.*"], "seed_urls": [], "verified": false },
+    { "id": "smud", "layer": "utility_muni", "domain": "smud.org", "covers": { "service_area": "Sacramento County (most)" }, "goals": ["heat_pump", "ev", "smb_efficiency", "solar_battery"], "program_paths": ["/.*rebate.*", "/.*incentive.*", "/.*savings.*"], "announcement_paths": ["/.*news.*", "/.*media.*"], "seed_urls": [], "verified": false },
+    { "id": "anaheim-pu", "layer": "utility_muni", "domain": "anaheim.net", "covers": { "service_area": "City of Anaheim" }, "goals": ["heat_pump", "ev", "smb_efficiency", "solar_battery"], "program_paths": ["/.*rebate.*", "/.*utilit.*"], "announcement_paths": ["/.*news.*", "/.*CivicAlerts.*"], "seed_urls": [], "verified": false },
+    { "id": "scaqmd", "layer": "air_district", "domain": "aqmd.gov", "covers": { "counties": ["Los Angeles", "Orange", "Riverside", "San Bernardino"] }, "goals": ["ev", "heat_pump"], "program_paths": ["/.*incentive.*", "/.*rebate.*", "/.*grant.*"], "announcement_paths": ["/.*news.*", "/.*press.*"], "seed_urls": [], "verified": false },
+    { "id": "baaqmd", "layer": "air_district", "domain": "baaqmd.gov", "covers": { "counties": ["Alameda", "Contra Costa", "Marin", "Napa", "San Francisco", "San Mateo", "Santa Clara", "Solano", "Sonoma"] }, "goals": ["ev", "heat_pump"], "program_paths": ["/.*grant.*", "/.*incentive.*", "/.*funding.*"], "announcement_paths": ["/.*news.*", "/.*press.*"], "seed_urls": [], "verified": false },
+    { "id": "valleyair", "layer": "air_district", "domain": "valleyair.org", "covers": { "counties": ["San Joaquin", "Stanislaus", "Merced", "Madera", "Fresno", "Kings", "Tulare", "Kern"] }, "goals": ["ev", "heat_pump"], "program_paths": ["/.*grant.*", "/.*incentive.*"], "announcement_paths": ["/.*news.*", "/.*press.*"], "seed_urls": [], "verified": false },
+    { "id": "sacmetro-aqmd", "layer": "air_district", "domain": "airquality.org", "covers": { "counties": ["Sacramento"] }, "goals": ["ev"], "program_paths": ["/.*incentive.*", "/.*grant.*"], "announcement_paths": ["/.*news.*"], "seed_urls": [], "verified": false },
+    { "id": "cec", "layer": "state", "domain": "energy.ca.gov", "covers": { "statewide": true }, "goals": ["heat_pump", "ev", "solar_battery"], "program_paths": ["/.*rebate.*", "/.*program.*", "/.*funding.*"], "announcement_paths": ["/news.*", "/.*announce.*"], "seed_urls": [], "verified": false },
+    { "id": "tech-clean-ca", "layer": "state", "domain": "techcleanca.com", "covers": { "statewide": true }, "goals": ["heat_pump"], "program_paths": ["/.*incentive.*", "/.*rebate.*"], "announcement_paths": ["/.*news.*", "/.*update.*"], "seed_urls": [], "verified": false },
+    { "id": "carb", "layer": "state", "domain": "ww2.arb.ca.gov", "covers": { "statewide": true }, "goals": ["ev"], "program_paths": ["/.*incentive.*", "/.*clean-cars.*", "/.*our-work/programs.*"], "announcement_paths": ["/news.*"], "seed_urls": [], "verified": false },
+    { "id": "cpuc-sgip", "layer": "state", "domain": "cpuc.ca.gov", "covers": { "statewide": true }, "goals": ["solar_battery"], "program_paths": ["/.*sgip.*", "/.*self-generation.*"], "announcement_paths": ["/news-and-updates.*"], "seed_urls": [], "verified": false }
+  ]
+}

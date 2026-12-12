@@ -1,10 +1,18 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.2 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v0.3 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 1. One-line pitch
 
 Enter a California ZIP code, an upgrade goal and two profile toggles. RebateStack finds every city, county, utility, air-district and California state incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
+
+## 1a. The moat: where to look, what's new, what's relevant to you
+
+Anyone can call a search API. What RebateStack owns:
+
+1. **Where to look.** A maintained registry of the official California sources where incentive money actually lives (§7a), and the exact program and announcement pages on each one. No wide web search, no tokens spent on SEO pages.
+2. **What's new.** Every registry refresh diffs each source's pages against the last snapshot and watches its announcement pages. New programs, reopened waitlists, changed amounts and closures surface as **"New since <date>"**, so the product gets better the longer it runs.
+3. **What's relevant to this person.** Results are filtered and ranked by the person's ZIP (which sources govern them), goal, applicant type and tier. They see only money they can actually claim, plus only the announcements that touch it.
 
 ## 2. Problem
 
@@ -67,7 +75,8 @@ Presets instead of free text keep every search query sharp, and an odd input can
 3. **Excluded (conflict or ineligible):** programs that exist but lose to a better pick or fail a toggle, each with the verbatim clause that excludes it.
 4. **Closed, waitlisted or status unknown:** never counted in the total. "Unknown" is shown honestly rather than guessed.
 5. **Claim checklist:** the order of steps that keeps the money (contractor certification → pre-install reservation → install → receipt upload).
-6. **Footer:** "Estimates from official pages read at [timestamp]. Confirm with each program before buying."
+6. **New for you:** announcements and program changes from this person's sources since the last refresh (new program, reopened, amount changed, closing soon), filtered to their goal and profile, each with its date and link.
+7. **Footer:** "Estimates from official pages read at [timestamp]. Sources last refreshed [timestamp]. Confirm with each program before buying."
 
 ## 7. Pipeline
 
@@ -75,8 +84,8 @@ The app is stateless. One API route streams typed events to the browser over SSE
 
 | # | Step | Engine | Key settings | Output |
 |---|---|---|---|---|
-| 1 | Find local agencies | Tavily /search, 2–3 parallel queries | search_depth advanced (2 credits each), max_results ~8; queries name the California place | City, county, electric + gas utility (IOU, muni or CCA), air district, California state portals; root domains + direct program URLs |
-| 2 | Find the fine-print pages | Tavily /map on top 2–3 domains | instructions = "rebate amounts, eligibility, income limits, stacking rules, funding status" (doubles map cost to 2 credits / 10 pages); max_depth 2; limit 20; **allow_external: false** (default is true); timeout 30 | `results` = plain URL strings |
+| 1 | Pick sources for this ZIP | Registry lookup (code, 0 credits) + at most 1 Tavily /search restricted by `include_domains` to registry domains | ZIP → county (static table) → registry entries covering it; restricted search only to break a utility tie | The 3–6 registry sources that govern this ZIP |
+| 2 | Their program pages | Pre-mapped index (`data/registry-pages/`), refreshed by `scripts/refresh-registry.ts` using Tavily /map | refresh uses `select_paths` + instructions, max_depth 2, limit 20, **allow_external: false**, timeout 30; live run reads the index, with a live `/map` only if a source's index is missing | Candidate program URLs, already known |
 | 3 | Pick the best URLs | Claude Haiku 5.5 (claude-haiku-5-5) | rank by signal; prefer eligibility/status pages over press releases | 10–14 URLs |
 | 4 | Read them | Tavily /extract, one batch (max 20 URLs) | extract_depth advanced; format markdown; query on amounts, exclusions, deadlines, status; chunks_per_source 3–5 (only works with query); include_favicon; timeout ≤30 | `results[].raw_content` + `failed_results[]` (check both even on HTTP 200) |
 | 5 | Extract program facts | Claude Sonnet 5.5 (claude-sonnet-5-5), structured output | one record per program, each field with a verbatim quote + URL | Program records (§8) |
@@ -86,6 +95,19 @@ The app is stateless. One API route streams typed events to the browser over SSE
 Tavily parameters above were checked against docs.tavily.com and its OpenAPI spec on 2026-12-12; see `docs/TAVILY_NOTES.md`. Claude SDK details (structured output via `output_config.format`) are in `docs/CLAUDE_API_NOTES.md`.
 
 **The design choice that matters:** the model reads and quotes, and the code does the arithmetic and the stacking. A judge who clicks a number must find it on the page, and an LLM adding up dollars is the easiest place for the demo to go wrong.
+
+## 7a. Known-source registry: no wide web search
+
+Because the scope is California, we **already know where incentive money lives**: a short list of official utility, air-district, city and state sites. So RebateStack doesn't search the open web for sources. It keeps a **maintained registry** and spends Tavily credits and Claude tokens only on reading those sources' fine print.
+
+- **`data/ca-sources.json`**: one entry per source with its layer, official domain, what it covers (statewide, counties, or a utility service area), seed program URLs, and `select_paths` patterns for its program pages.
+- **Mapped ahead of time.** `scripts/refresh-registry.ts` runs Tavily `/map` on every registry domain and saves the program-page index to `data/registry-pages/<id>.json` with a timestamp. Run it at the start of Build Day and again before the demo. This is what "we maintain the sources" means in the pitch.
+- **Live run:** ZIP → county → registry entries that cover it → their pre-mapped program pages → rank → `/extract` live. Program status comes from a page read in that run, never from the index.
+- **The only search left is narrow:** `/search` with `include_domains` = the registry domains. It's used to (a) confirm which utility serves the ZIP when a county has more than one, and (b) fill a missing funding status. It never runs open-web discovery.
+- **What's-new watch:** the refresh also maps each source's `announcement_paths` and keeps the previous index. **New URLs** and announcement pages dated since the last refresh are queued, and their extracted text is checked for program changes. The live run can also call `/search` with `include_domains` = this ZIP's sources, `topic: "news"` and `time_range: "month"` for the latest announcements. Every change becomes a `ChangeItem` (new program, reopened, waitlisted, closed, amount changed) shown in "New for you".
+- **Coverage gap:** a program on a site outside the registry is missed. A **"not in registry"** note in the UI names what we checked, and adding a source is one JSON entry plus a refresh.
+
+**Why it's better for judges:** faster (no discovery hop), cheaper (a run drops to ~10 credits, mostly `/extract`), more reliable (only official domains, so no SEO spam or third-party blogs), and an easy story to tell: "we don't search the web, we watch the 15–20 places California's money actually lives."
 
 ## 8. Program record schema
 
@@ -130,7 +152,7 @@ Tavily parameters above were checked against docs.tavily.com and its OpenAPI spe
 - Every Tavily call has a timeout, so the run completes with whatever it has.
 - Cached mode replays 2–3 recorded live runs for the demo ZIPs (same event stream, same timing), in case the venue Wi-Fi or a city site fails.
 - Target: under 30 seconds end to end on a live run.
-- Rough Tavily cost: about 15–30 credits per run (advanced search ×3, map ×2–3, advanced extract of ~12 URLs, 1–2 gap searches), well inside the 8,000 credits. Confirm against Tavily's credit table.
+- Tavily cost per live run: about 10 credits (advanced extract of ~14 URLs ≈ 6, plus up to 2 restricted searches ≈ 4). A full registry refresh is about 2 credits per 10 pages mapped per source. Cost isn't the constraint; latency is, and the registry removes the slowest hop.
 
 ## 12. Build plan (5 hours)
 
@@ -183,6 +205,7 @@ The app's own output avoids this problem by design: every number is quoted from 
 | Model misreads a table | Wrong dollar figure | Quote check + code-side math |
 | Latency over 30 s | Weak live demo | Parallel searches, cap URLs at 14, cached mode |
 | Kickoff prompt doesn't fit incentives | Low local-impact score | Fallback: permit / zoning feasibility auditor on the same pipeline |
+| Program lives on a site not in the registry | Missed money | "Not in registry" note lists sources checked; adding a source = one JSON entry + refresh |
 | Overclaiming | Trust loss with judges | Disclaimer, open-only totals, "unknown" bucket |
 
 ## 16. Open questions
