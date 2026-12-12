@@ -1,10 +1,10 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.6 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v0.7 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 1. One-line pitch
 
-Enter a California ZIP code, an upgrade goal and two profile toggles. RebateStack checks all four levels of government (city, county, California state and federal) plus the person's utility and air district, finds every incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
+Enter a California ZIP code, an upgrade goal and two profile toggles. RebateStack checks all four levels of government (city, county, California state and federal), the Public Utilities Commission and the program administrators it authorizes, plus the person's utility and air district, finds every incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
 
 ## 1a. The moat: where to look, what's new, what's relevant to you
 
@@ -48,6 +48,8 @@ California is a good single-state proof because one ZIP can sit under several la
 
 | Layer | Examples to check (not claims) |
 |---|---|
+| Regulator | **California Public Utilities Commission (CPUC)** approves and funds utility programs (energy efficiency, SGIP, EV, low-income). New programs and budget changes show up in its decisions and news first, so it's a key what's-new source |
+| Program administrators (CPUC-authorized) | Regional energy networks (SoCalREN, BayREN, 3C-REN) and statewide programs (Energy Upgrade California hub, Golden State Rebates). They often run the actual rebate, not the utility |
 | Investor-owned utilities | PG&E, SCE, SDG&E (electric); SoCalGas (gas) |
 | Municipal utilities (best for the "different ZIP, different stack" moment) | LADWP, SMUD, Anaheim Public Utilities, Riverside Public Utilities, Glendale / Burbank / Pasadena water & power |
 | Community choice aggregators | e.g. Clean Power Alliance, MCE, Peninsula Clean Energy, Orange County Power Authority |

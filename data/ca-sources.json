@@ -2,7 +2,7 @@
   "_about": "RebateStack known-source registry, California only. Owner: Lane B. SEED LIST: every entry is verified=false until a teammate opens the domain and its program + announcement pages on Build Day and flips it. Add sources by appending an entry, then run scripts/refresh-registry.ts.",
   "_fields": {
     "id": "stable slug",
-    "layer": "federal | state | county | city | utility_iou | utility_muni | cca | air_district",
+    "layer": "federal | regulator | state | program_administrator | county | city | utility_iou | utility_muni | cca | air_district",
     "domain": "official domain; /map stays on it (allow_external=false)",
     "covers": "{national:true} | {statewide:true} | {counties:[...]} | {cities:[...]} | {service_area:'describe; confirm per ZIP with restricted search'}",
     "goals": "which presets this source can fund",
@@ -84,6 +84,36 @@
       "verified": false
     },
     {
+      "id": "cpuc",
+      "layer": "regulator",
+      "domain": "cpuc.ca.gov",
+      "covers": {
+        "statewide": true
+      },
+      "goals": [
+        "heat_pump",
+        "ev",
+        "smb_efficiency",
+        "solar_battery"
+      ],
+      "program_paths": [
+        "/.*sgip.*",
+        "/.*self-generation.*",
+        "/.*energy-efficiency.*",
+        "/.*clean-energy.*",
+        "/.*electric-vehicle.*",
+        "/.*climate-credit.*"
+      ],
+      "announcement_paths": [
+        "/news-and-updates.*",
+        "/.*proposed-decision.*",
+        "/.*decision.*"
+      ],
+      "seed_urls": [],
+      "verified": false,
+      "role": "Regulator: approves and funds utility programs (EE, SGIP, EV, low-income). New programs and budget changes appear here first via decisions + news, so it feeds the what's-new watch."
+    },
+    {
       "id": "cec",
       "layer": "state",
       "domain": "energy.ca.gov",
@@ -150,21 +180,128 @@
       "verified": false
     },
     {
-      "id": "cpuc-sgip",
-      "layer": "state",
-      "domain": "cpuc.ca.gov",
+      "id": "energy-upgrade-ca",
+      "layer": "program_administrator",
+      "domain": "energyupgradeca.org",
       "covers": {
         "statewide": true
       },
       "goals": [
+        "heat_pump",
+        "ev",
+        "smb_efficiency",
         "solar_battery"
       ],
       "program_paths": [
-        "/.*sgip.*",
-        "/.*self-generation.*"
+        "/.*rebate.*",
+        "/.*incentive.*",
+        "/.*save.*"
       ],
       "announcement_paths": [
-        "/news-and-updates.*"
+        "/.*news.*",
+        "/.*blog.*"
+      ],
+      "role": "Statewide CPUC-funded hub that lists programs; useful for discovering programs to add",
+      "seed_urls": [],
+      "verified": false
+    },
+    {
+      "id": "golden-state-rebates",
+      "layer": "program_administrator",
+      "domain": "goldenstaterebates.com",
+      "covers": {
+        "statewide": true
+      },
+      "goals": [
+        "heat_pump"
+      ],
+      "program_paths": [
+        "/.*rebate.*",
+        "/.*product.*"
+      ],
+      "announcement_paths": [
+        "/.*news.*"
+      ],
+      "role": "Statewide instant/retail rebates (check which products and utilities it covers)",
+      "seed_urls": [],
+      "verified": false
+    },
+    {
+      "id": "socalren",
+      "layer": "program_administrator",
+      "domain": "socalren.org",
+      "covers": {
+        "service_area": "SCE + SoCalGas territory (regional energy network)"
+      },
+      "goals": [
+        "heat_pump",
+        "smb_efficiency"
+      ],
+      "program_paths": [
+        "/.*program.*",
+        "/.*incentive.*",
+        "/.*residential.*",
+        "/.*business.*"
+      ],
+      "announcement_paths": [
+        "/.*news.*"
+      ],
+      "seed_urls": [],
+      "verified": false
+    },
+    {
+      "id": "bayren",
+      "layer": "program_administrator",
+      "domain": "bayren.org",
+      "covers": {
+        "counties": [
+          "Alameda",
+          "Contra Costa",
+          "Marin",
+          "Napa",
+          "San Francisco",
+          "San Mateo",
+          "Santa Clara",
+          "Solano",
+          "Sonoma"
+        ]
+      },
+      "goals": [
+        "heat_pump",
+        "smb_efficiency"
+      ],
+      "program_paths": [
+        "/.*rebate.*",
+        "/.*program.*",
+        "/.*incentive.*"
+      ],
+      "announcement_paths": [
+        "/.*news.*"
+      ],
+      "seed_urls": [],
+      "verified": false
+    },
+    {
+      "id": "3c-ren",
+      "layer": "program_administrator",
+      "domain": "3c-ren.org",
+      "covers": {
+        "counties": [
+          "San Luis Obispo",
+          "Santa Barbara",
+          "Ventura"
+        ]
+      },
+      "goals": [
+        "heat_pump",
+        "smb_efficiency"
+      ],
+      "program_paths": [
+        "/.*rebate.*",
+        "/.*program.*"
+      ],
+      "announcement_paths": [
+        "/.*news.*"
       ],
       "seed_urls": [],
       "verified": false
@@ -662,5 +799,5 @@
       "verified": false
     }
   ],
-  "_layers_rule": "Every ZIP is checked at four government levels (federal, state, county, city) plus whoever delivers power/gas and regulates air there (utility, CCA, air district). City and county entries are added for each demo ZIP on Build Day."
+  "_layers_rule": "Every ZIP is checked at four government levels (federal, state, county, city), plus the regulator (CPUC) that approves and funds utility programs, the program administrators it authorizes (regional energy networks, statewide programs), and whoever delivers power/gas and regulates air there (utility, CCA, air district). City and county entries are added per demo ZIP on Build Day."
 }
