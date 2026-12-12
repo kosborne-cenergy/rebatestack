@@ -1,6 +1,6 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v1.0 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v1.1 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 0. The customer experience (start with the end in mind)
 
@@ -21,6 +21,8 @@ Everything in this PRD exists to produce this experience. If a feature doesn't s
 > **Up to $X available now for a heat pump in 92805**
 > Federal $0 (checked) · State $0 (checked) · Air district $X · Utility $Y · City $0 (checked) · County $0 (checked)
 > 9 official sources checked · index built 11:40
+>
+> **Who serves 92805:** City of Anaheim · Orange County · Anaheim Public Utilities (electric) · SoCalGas (gas) · South Coast AQMD · CPUC · California · Federal
 
 **Step 3 — It proves itself live (5–20 seconds).** A slim trace rail on the left fills in: *Re-checking 4 programs on their official pages… ✓ GO ZERO confirmed · ✓ Anaheim PU confirmed · Searching announcements from your 9 sources…* Each card gets a "re-checked live 12 s ago ✓" badge. If anything changed, the card updates in place and says what changed.
 
@@ -55,6 +57,8 @@ A spinner with no steps, an error screen, a number without a source, a guessed s
 | Anaheim Public Utilities; SCE (Irvine) | Being checked; not used until confirmed | anaheim.net · sce.com |
 
 ## 0b. System overview and requirements
+
+**Two loops, one source of truth.** The **project loop** (agents A1–A4) works for RebateStack before anyone arrives: it maps official sources, extracts program rules with quotes, and records what changed. The **customer loop** (agents C1–C4) works for one person inside one request: it routes their ZIP to the bodies that govern it, filters the index, re-checks live, stacks, and hands them a plan. They meet only at the **program index + change feed**. The customer loop never searches the open web; the project loop never sees a customer.
 
 RebateStack answers one question for one person: **"What money can I actually get for this upgrade, here, right now, and what do I do to get it?"** Everything below serves that answer.
 
@@ -103,7 +107,7 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 | Agent | Goal | Tools | Output | Gate |
 |---|---|---|---|---|
 | C1 **Matcher** | Which sources govern this ZIP, and which indexed programs fit this goal + profile | registry + index (no web calls) | candidate programs | profile filters applied in code |
-| C2 **Stacker** | Best legal total; exclusions with reasons | code only | stack, excluded, by-level totals | open-only total; conflict rules |
+| C2 **Stacker** | Best legal total; exclusions with reasons; **operational conflicts** (stacked programs need different contractors / filers, or one needs a reservation before the contract is signed) | code only | stack, excluded, by-level totals, conflict warnings | open-only total; conflict rules |
 | C3 **Re-checker** | Confirm the matched programs are still open at the same amount, and find what's new for this person | /extract (≤8 pages), restricted /search | `recheck` per program, `new_for_you` | run credit cap; steps down to index mode |
 | C4 **Application Guide** | Contractor requirement, finder link, who files, documents, order of steps | from program records | checklist | fields only from quoted evidence |
 
@@ -115,6 +119,7 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 - **D3** Every program field that reaches a customer (amount, status, eligibility, conflicts, contractor, application) has a verbatim quote, verified on its page. Otherwise it is `unknown`.
 - **D4** Every program record carries `indexed_at`, and every re-check carries its own time. Staleness is always visible.
 - **D5** Changes between index builds are recorded with a date and a quote.
+- **D6** Ended and fully reserved programs stay in the index on purpose (e.g. §25C, HEEHRA single-family), so the customer is warned instead of left to assume.
 
 **Customer experience (X)**
 - **X1** California ZIP + 4 goal presets + 2 toggles; anything outside California is politely declined.
@@ -129,6 +134,12 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 - **A2** Every Tavily call goes through the budget wrapper and ledger. Run, daily and build caps step the app down instead of failing.
 - **A3** Every agent emits trace events. The customer-facing trace shows C1–C4; the operator log shows A1–A4.
 - **A4** Contractors are linked from the program's own finder. We never copy, rank or recommend them.
+
+**Build Day cutline**
+- All 31 registry entries are listed (the coverage story). **8–10 are fully verified**: the ones that govern the 3 demo ZIPs, plus HEEHRA and the federal ended-credit rules.
+- One script runs the project loop (refresh → index → changes). No scheduler.
+- All three run modes behind one switch; the demo default is `hybrid`.
+- To check before adding (from an AI summary, not yet verified): additional regional energy networks (Inland, San Diego, rural RENs), BayREN Home+ ending, a TECH Clean California Aliso Canyon offering (Nov 2026), HEEHRA Phase II.
 
 **Non-goals for Build Day:** alerts and emails, accounts, saved reports, an outside API/MCP, states other than California, filing applications for people.
 
