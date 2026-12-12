@@ -111,7 +111,19 @@ export function liveAddable(p: Program, input: RunInput, known: KnownProgram[]):
   const dup = known.some(
     (k) => k.program_id === p.program_id || (normName(k.agency) === normName(p.agency) && normName(k.name) === normName(p.name)),
   ) || p.evidence.some((e) => e.field === "amount" && urls.has(normUrl(e.url)));
-  return amountOk && statusOk && fits && !dup;
+  return amountOk && statusOk && fits && !dup && !liveRestricted(p);
+}
+
+/** Words on a live-found page that narrow who can apply (a disaster rebuild, new construction, a pilot area,
+ *  "limited to"). A live find with any of them is never added to the total: the user may not qualify, and a
+ *  live read can't settle that. It stays in "Found on official sites — not yet verified". (2026-12-12: LADWP
+ *  HOME LA, "$10,000", is limited to owners rebuilding after the Palisades fire.) */
+export const LIVE_RESTRICTED =
+  /\blimited to\b|\bonly (?:for|to|available|open)\b|\brebuild|\bdamaged\b|\bdestroyed\b|\bpilot\b|\bwildfire\b|new construction|\bT-?24\b|\bby invitation\b|\bselected\b/i;
+
+export function liveRestricted(p: Program): boolean {
+  const text = [p.name, String((p as { notes?: string }).notes ?? ""), ...p.evidence.map((e) => e.quote ?? "")].join(" \n ");
+  return LIVE_RESTRICTED.test(text);
 }
 
 /** Second final report: the first one's programs plus addable live finds, re-stacked by `restack`.
