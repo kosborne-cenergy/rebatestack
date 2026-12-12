@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check my home — Home Improvement Rebate Finder</title>
+  <meta name="description" content="Check your home free and get a savings report with the rebates, grants and discounts available where you live.">
+  <link rel="icon" href="graphics/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to form</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="graphics/logo-mark.svg" alt="">
+        <span>Rebate Finder<small>Home Improvement</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#faq">Questions</a>
+        <a class="btn btn-glass" href="index.html">Back to home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="register-wrap">
+    <div class="container">
+      <div class="register-head">
+        <span class="eyebrow"><span class="dot"></span> Free to check</span>
+        <h1>See what your home <span class="gradient-text">can get.</span></h1>
+        <p class="lead">Answer a few quick questions. We’ll find the rebates, grants and discounts for your home and send you a simple savings report.</p>
+      </div>
+
+      <div class="register-grid">
+        <div class="card form-card">
+          <form id="register-form" novalidate data-endpoint="api/register.php">
+            <ol class="progress" aria-label="Sign-up progress">
+              <li class="current">1. Your home</li>
+              <li>2. Your project</li>
+              <li>3. Contact</li>
+            </ol>
+
+            <!-- Honeypot: real people never see or fill this -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this empty</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <!-- STEP 1 -->
+            <fieldset class="step-panel" data-step="1">
+              <legend>About your home</legend>
+              <p class="hint">Programs depend on your exact address, so we ask for it.</p>
+
+              <div class="field">
+                <label for="street">Street address</label>
+                <input type="text" id="street" name="street" autocomplete="address-line1" maxlength="120" required>
+                <span class="error-msg">Enter your street address.</span>
+              </div>
+              <div class="field-row field-row-3">
+                <div class="field">
+                  <label for="city">City</label>
+                  <input type="text" id="city" name="city" autocomplete="address-level2" maxlength="60" required>
+                  <span class="error-msg">Enter your city.</span>
+                </div>
+                <div class="field">
+                  <label for="state">State</label>
+                  <select id="state" name="state" autocomplete="address-level1" required>
+                    <option value="">Choose…</option>
+                  </select>
+                  <span class="error-msg">Choose your state.</span>
+                </div>
+                <div class="field">
+                  <label for="zip">ZIP code</label>
+                  <input type="text" id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" required>
+                  <span class="error-msg">Enter a 5-digit ZIP.</span>
+                </div>
+              </div>
+
+              <div class="group" data-group="ownership">
+                <span class="group-label" id="own-label">Do you own this home?</span>
+                <div class="choices" role="radiogroup" aria-labelledby="own-label">
+                  <label class="choice"><input type="radio" name="ownership" value="own_live" required> I own it and live here</label>
+                  <label class="choice"><input type="radio" name="ownership" value="landlord"> I own it and rent it out</label>
+                  <label class="choice"><input type="radio" name="ownership" value="buying"> I’m buying it</label>
+                </div>
+                <span class="error-msg">Choose one.</span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="home_type">Type of home</label>
+                  <select id="home_type" name="home_type" required>
+                    <option value="">Choose…</option>
+                    <option value="single_family">Single-family house</option>
+                    <option value="townhouse">Townhouse</option>
+                    <option value="condo">Condo</option>
+                    <option value="manufactured">Mobile / manufactured home</option>
+                    <option value="multi_2_4">2–4 unit building</option>
+                  </select>
+                  <span class="error-msg">Choose your type of home.</span>
+                </div>
+                <div class="field">
+                  <label for="year_built">When was it built? <span class="optional">(optional)</span></label>
+                  <select id="year_built" name="year_built">
+                    <option value="">Not sure</option>
+                    <option value="before_1950">Before 1950</option>
+                    <option value="1950_1979">1950–1979</option>
+                    <option value="1980_1999">1980–1999</option>
+                    <option value="2000_later">2000 or later</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="electric_company">Your electric company <span class="optional">(optional)</span></label>
+                  <input type="text" id="electric_company" name="electric_company" maxlength="80" placeholder="Not sure? Leave it blank">
+                </div>
+                <div class="field">
+                  <label for="gas_company">Your gas company <span class="optional">(optional)</span></label>
+                  <input type="text" id="gas_company" name="gas_company" maxlength="80" placeholder="Not sure? Leave it blank">
+                </div>
+              </div>
+              <p class="note" style="text-align:left;margin:0;">Utility companies offer many rebates. If you leave these blank, we’ll look them up from your address.</p>
+            </fieldset>
+
+            <!-- STEP 2 -->
+            <fieldset class="step-panel" data-step="2" hidden>
+              <legend>What do you want to improve?</legend>
+              <p class="hint">Pick everything you might want, or choose “Not sure yet” and we’ll check it all.</p>
+
+              <div class="group" data-group="upgrades">
+                <div class="upgrade-list">
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="heat_pump" data-cap="8000"><img src="graphics/icon-heat-pump.svg" alt=""><span class="u-text">Heating &amp; cooling (heat pump)<small>Up to $8,000</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="roof_windows"><img src="graphics/icon-roof.svg" alt=""><span class="u-text">Roof, windows &amp; doors<small>Varies</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="insulation" data-cap="1600"><img src="graphics/icon-insulation.svg" alt=""><span class="u-text">Insulation &amp; air sealing<small>Up to $1,600</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="solar"><img src="graphics/icon-solar.svg" alt=""><span class="u-text">Solar &amp; batteries<small>Varies</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="panel_wiring" data-cap="6500"><img src="graphics/icon-panel.svg" alt=""><span class="u-text">Electrical panel &amp; wiring<small>Up to $6,500</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="ev_charger"><img src="graphics/icon-ev.svg" alt=""><span class="u-text">EV charger<small>Varies</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="water_heater" data-cap="1750"><img src="graphics/icon-water-heater.svg" alt=""><span class="u-text">Water heater<small>Up to $1,750</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="appliances" data-cap="840"><img src="graphics/icon-stove.svg" alt=""><span class="u-text">Kitchen &amp; laundry appliances<small>Up to $840</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="water_landscaping"><img src="graphics/icon-water.svg" alt=""><span class="u-text">Water-saving &amp; landscaping<small>Varies</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="safety"><img src="graphics/icon-safety.svg" alt=""><span class="u-text">Earthquake &amp; wildfire safety<small>Varies</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="accessibility"><img src="graphics/icon-access.svg" alt=""><span class="u-text">Accessibility &amp; aging in place<small>Varies</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="repairs"><img src="graphics/icon-repair.svg" alt=""><span class="u-text">Repairs &amp; weatherizing<small>Varies</small></span></label>
+                  <label class="choice upgrade"><input type="checkbox" name="upgrades" value="not_sure"><img src="graphics/icon-local.svg" alt=""><span class="u-text">Not sure yet<small>Check everything for me</small></span></label>
+                </div>
+                <span class="error-msg">Pick at least one (or “Not sure yet”).</span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="timing">When do you want to start?</label>
+                  <select id="timing" name="timing" required>
+                    <option value="">Choose…</option>
+                    <option value="0_3_months">In the next 3 months</option>
+                    <option value="3_12_months">In 3–12 months</option>
+                    <option value="just_looking">Just looking for now</option>
+                    <option value="already_started">I already started</option>
+                  </select>
+                  <span class="error-msg">Choose one.</span>
+                  <span class="warn-msg" id="started-warn" hidden>Heads up: many programs won’t pay for work that started before you applied. We’ll check which ones still can.</span>
+                </div>
+                <div class="field">
+                  <label for="has_quote">Do you have a contractor quote?</label>
+                  <select id="has_quote" name="has_quote" required>
+                    <option value="">Choose…</option>
+                    <option value="no">Not yet</option>
+                    <option value="yes">Yes, I have a quote</option>
+                    <option value="product">I picked a product, no quote yet</option>
+                  </select>
+                  <span class="error-msg">Choose one.</span>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="household_size">People living in your home</label>
+                  <select id="household_size" name="household_size" required>
+                    <option value="">Choose…</option>
+                    <option>1</option><option>2</option><option>3</option><option>4</option>
+                    <option>5</option><option>6</option><option>7</option><option value="8+">8 or more</option>
+                  </select>
+                  <span class="error-msg">Choose how many people.</span>
+                </div>
+                <div class="field">
+                  <label for="income_range">Total yearly income (everyone in your home)</label>
+                  <select id="income_range" name="income_range" required>
+                    <option value="">Choose…</option>
+                    <option value="under_40k">Under $40,000</option>
+                    <option value="40k_75k">$40,000–$75,000</option>
+                    <option value="75k_110k">$75,000–$110,000</option>
+                    <option value="110k_150k">$110,000–$150,000</option>
+                    <option value="150k_200k">$150,000–$200,000</option>
+                    <option value="over_200k">Over $200,000</option>
+                    <option value="prefer_not">Prefer not to say</option>
+                  </select>
+                  <span class="error-msg">Choose a range (or “Prefer not to say”).</span>
+                </div>
+              </div>
+              <p class="note" style="text-align:left;margin:0;">Some programs give more to lower incomes. We only use this to check what you can get.</p>
+            </fieldset>
+
+            <!-- STEP 3 -->
+            <fieldset class="step-panel" data-step="3" hidden>
+              <legend>Where should we send your report?</legend>
+              <p class="hint">We’ll email your savings report within 2 business days.</p>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="first_name">First name</label>
+                  <input type="text" id="first_name" name="first_name" autocomplete="given-name" maxlength="60" required>
+                  <span class="error-msg">Enter your first name.</span>
+                </div>
+                <div class="field">
+                  <label for="last_name">Last name</label>
+                  <input type="text" id="last_name" name="last_name" autocomplete="family-name" maxlength="60" required>
+                  <span class="error-msg">Enter your last name.</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" maxlength="160" required>
+                <span class="error-msg">Enter a valid email address.</span>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="phone">Phone <span class="optional">(optional)</span></label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="20">
+                  <span class="error-msg">Enter a 10-digit phone number, or leave it blank.</span>
+                </div>
+                <div class="field">
+                  <label for="contact_pref">Best way to reach you</label>
+                  <select id="contact_pref" name="contact_pref">
+                    <option value="email">Email</option>
+                    <option value="phone">Phone call</option>
+                    <option value="text">Text message</option>
+                  </select>
+                  <span class="error-msg">Add a phone number above, or choose Email.</span>
+                </div>
+              </div>
+
+              <label class="choice help-choice">
+                <input type="checkbox" name="wants_help" value="yes">
+                <span class="u-text"><b>I’d like “Do It for Me” help with the paperwork</b><small>Optional. We’ll explain how it works. Nothing is sent without your OK.</small></span>
+              </label>
+
+              <div class="group" data-group="consent">
+                <label class="consent">
+                  <input type="checkbox" name="consent" value="yes" required>
+                  <span>It’s OK for Home Improvement Rebate Finder to contact me about my savings report by email, and by phone or text if I gave a number. I can say stop any time. I have read the <a href="#">Privacy Policy</a> and <a href="#">Terms</a>.</span>
+                </label>
+                <span class="error-msg">Please check the box to continue.</span>
+              </div>
+            </fieldset>
+
+            <div class="form-alert" id="form-alert" role="alert"></div>
+
+            <div class="form-nav">
+              <button type="button" class="btn btn-glass" id="btn-back" hidden>Back</button>
+              <span class="spacer"></span>
+              <button type="button" class="btn btn-primary" id="btn-next">Continue</button>
+              <button type="submit" class="btn btn-primary" id="btn-submit" hidden>Send my savings report</button>
+            </div>
+          </form>
+
+          <div class="success" id="success" hidden tabindex="-1">
+            <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#16A06A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div>
+            <h2>You’re all set, <span id="success-name">neighbor</span>!</h2>
+            <p>Thanks for signing up. Here’s what happens next:</p>
+            <ol>
+              <li>We check every program for your address.</li>
+              <li>You get your savings report by email within 2 business days.</li>
+              <li>We help you apply <strong>before</strong> any work starts.</li>
+            </ol>
+            <a class="btn btn-glass" href="index.html">Back to home</a>
+          </div>
+        </div>
+
+        <aside class="card estimate-card" aria-live="polite">
+          <div class="label">Energy rebates you may get</div>
+          <div class="estimate-total" id="estimate-total">$0</div>
+          <div class="estimate-sub" id="estimate-sub">Pick projects in step 2 to see your estimate.</div>
+          <ul class="estimate-lines" id="estimate-lines">
+            <li class="empty">No projects picked yet</li>
+          </ul>
+          <p class="fine">The number is the most the federal home energy rebates allow, not a promise. Projects marked “We’ll check” depend on your city, utility companies and other programs. Your report will show those too.</p>
+          <ul class="trust">
+            <li>Free to check</li>
+            <li>No Social Security number</li>
+            <li>Your info is never sold</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="disclaimer">Home Improvement Rebate Finder is an independent company. We are not part of the IRS, the U.S. Department of Energy, or any government agency. Program amounts, rules and availability are different in each place and can change. Signing up does not guarantee any rebate, grant or discount. We do not give tax, legal or financial advice.</p>
+    </div>
+  </footer>
+
+  <script src="register.js"></script>
+</body>
+</html>
