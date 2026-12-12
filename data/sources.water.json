@@ -1,0 +1,111 @@
+[
+  {
+    "id": "mwd-socalwatersmart",
+    "name": "Metropolitan Water District (SoCal Water$mart)",
+    "layer": "program_administrator",
+    "domain": "socalwatersmart.com",
+    "domains": ["socalwatersmart.com", "bewaterwise.com", "mwdh2o.com"],
+    "covers": {
+      "counties": ["Los Angeles", "Orange", "Riverside", "San Bernardino", "San Diego", "Ventura"],
+      "service_area": "Metropolitan member-agency service areas in parts of Los Angeles, Orange, San Diego, Riverside, San Bernardino and Ventura counties; confirm the retail water agency per address (Estimate Your Rebate)"
+    },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/en/residential/rebates/.*"],
+    "announcement_paths": ["/en/residential/.*news.*"],
+    "contractor_paths": ["/.*contractor.*", "/.*apply-online.*", "/.*estimate-your-rebate.*"],
+    "seed_urls": [
+      "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+      "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program",
+      "https://socalwatersmart.com/en/residential/rebates/available-rebates/rain-barrels-cisterns",
+      "https://socalwatersmart.com/en/residential/rebates/available-rebates/irrigation-controllers",
+      "https://socalwatersmart.com/en/residential"
+    ],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [
+      { "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview", "saved_in": "fixtures/water/pages.json" },
+      { "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program", "saved_in": "fixtures/water/pages.json" }
+    ],
+    "role": "Regional base water-saving rebates (turf, toilets, washers, smart controllers, rain barrels) that member agencies add to or restate"
+  },
+  {
+    "id": "irwd",
+    "name": "Irvine Ranch Water District",
+    "layer": "utility_muni",
+    "domain": "irwd.com",
+    "domains": ["irwd.com"],
+    "covers": { "cities": ["Irvine"], "service_area": "Irvine and parts of nearby cities (water); confirm per address" },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/save-water-money/.*", "/get-help/residential-rebates/.*"],
+    "announcement_paths": ["/.*news.*"],
+    "contractor_paths": ["/.*contractor.*", "/.*sprinkler-repair.*"],
+    "seed_urls": ["http://www.irwd.com/save-water-money/residential/rebates"],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [{ "url": "http://www.irwd.com/save-water-money/residential/rebates", "saved_in": "fixtures/water/pages.json" }],
+    "role": "Irvine's water retailer: all-in smart-controller amount and the MWDOC spray-to-drip rebate on top of SoCal Water$mart"
+  },
+  {
+    "id": "western-water",
+    "name": "Western Municipal Water District (Western Water)",
+    "layer": "utility_muni",
+    "domain": "wmwd.com",
+    "domains": ["wmwd.com", "westernwaterca.gov"],
+    "covers": { "service_area": "Western Water retail customers in western Riverside County (not City of Riverside / RPU customers); confirm per address" },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/411/.*", "/.*rebate.*"],
+    "announcement_paths": ["/CivicAlerts.*"],
+    "contractor_paths": ["/.*contractor.*"],
+    "seed_urls": ["http://wmwd.com/411/Rebates"],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [{ "url": "http://wmwd.com/411/Rebates", "saved_in": "fixtures/water/pages.json" }],
+    "role": "Western Water's all-in device amounts and its turf add-on on top of Metropolitan"
+  },
+  {
+    "id": "sfpuc",
+    "name": "San Francisco Public Utilities Commission (water)",
+    "layer": "utility_muni",
+    "domain": "sfpuc.gov",
+    "domains": ["sfpuc.gov", "sfpuc.org", "sfwater.org"],
+    "covers": { "cities": ["San Francisco"] },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/accounts-services/sign-up-for-savings.*", "/learning/conserve-water/.*", "/learning/how-you-can-help/.*"],
+    "announcement_paths": ["/about-us/news/.*"],
+    "contractor_paths": ["/.*contractor.*", "/.*apply.*"],
+    "seed_urls": [
+      "https://www.sfpuc.gov/en//accounts-services/sign-up-for-savings",
+      "https://www.sfpuc.gov/learning/conserve-water/graywater-laundry-landscape-rebate"
+    ],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [
+      { "url": "https://www.sfpuc.gov/en//accounts-services/sign-up-for-savings", "saved_in": "fixtures/water/pages.json" },
+      { "url": "https://www.sfpuc.gov/learning/conserve-water/graywater-laundry-landscape-rebate", "saved_in": "fixtures/water/pages.json" }
+    ],
+    "role": "San Francisco's water retailer: toilet, hot-water recirculation and laundry-to-landscape graywater rebates"
+  },
+  {
+    "id": "city-fresno-water",
+    "name": "City of Fresno Water Division (Water Conservation Program)",
+    "layer": "utility_muni",
+    "domain": "fresno.gov",
+    "domains": ["fresno.gov"],
+    "covers": { "cities": ["Fresno"] },
+    "goals": ["smb_efficiency"],
+    "program_paths": ["/publicutilities/water-conservation-program/.*"],
+    "announcement_paths": ["/news/.*"],
+    "contractor_paths": ["/.*eligibility-checklist.*"],
+    "seed_urls": [
+      "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+      "https://www.fresno.gov/publicutilities/water-conservation-program/lawntogarden"
+    ],
+    "verified": true,
+    "verified_at": "2026-12-12",
+    "verified_evidence": [
+      { "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates", "saved_in": "fixtures/water/pages.json" },
+      { "url": "https://www.fresno.gov/publicutilities/water-conservation-program/lawntogarden", "saved_in": "fixtures/water/pages.json" }
+    ],
+    "role": "Fresno's water retailer: Lawn to Garden ($4/sq ft) and device rebates"
+  }
+]
