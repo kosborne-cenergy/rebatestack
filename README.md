@@ -2,6 +2,18 @@
 
 **Claude Community × Tavily Build Day, 2026-12-12 · California only · proof of concept**
 
+## Team: who's doing what
+| Person | GitHub | Lane | Issue | Status |
+|---|---|---|---|---|
+| Kevin (lead) | @kosborne-cenergy | **A**: API route, modes, budget, merges | [#1](../../issues/1) | scaffold + stream + cached mode on `main` |
+| Ed | @ed-borio | **C**: read pages + Claude facts + index | [#3](../../issues/3) | starting; real pages ready in `fixtures/raw/core-pages-extract.json` |
+| Gwyn | _(add username)_ | **F**: graphics | [#6](../../issues/6) | starting |
+| _open_ | | **B**: sources + Tavily | [#2](../../issues/2) | Claude starter in progress → draft PR |
+| _open_ | | **D**: stacking + answer key + demo script | [#4](../../issues/4) | Claude starter in progress → draft PR |
+| _open_ | | **E**: UI | [#5](../../issues/5) | Claude starter in progress → draft PR |
+
+Teammates not yet on a lane: @jvillama · @lmsieu · @Vanya123191. **To claim one:** comment "taking B" (or D / E) on its issue and tell Kevin. Kevin assigns you and updates this table, and you take over that lane's draft PR (`git fetch && git checkout lane-x/claude-starter`).
+
 ## What we're building (one sentence)
 A California **property owner or business owner** enters a ZIP and an upgrade (heat pump, EV charger, efficiency, solar + battery). In seconds RebateStack shows **how much money they can actually get right now**, why, what's closed or ended, who must do the work, and what to do first. Every number links to the official page it came from.
 

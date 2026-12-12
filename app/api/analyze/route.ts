@@ -1,7 +1,8 @@
 // Lane A. GET /api/analyze?zip=92805&goal=heat_pump&applicant=property_owner&property_type=single_family&tier=standard&mode=cached
 // Today: streams the hybrid-flow trace with the sample report (fixtures/sample-report.json).
 // Integration (1:20): replace the MOCK block with route -> index -> stack -> report(final=false) -> recheck + news -> report(final=true).
-import { sseResponse, sleep } from "@/lib/events";
+import { sseResponse, sleep, type Emit } from "@/lib/events";
+import { recorder, replay } from "@/lib/cache";
 import type { Report, RunInput, TraceStage } from "@/lib/types";
 import sampleAnaheim from "@/fixtures/sample-report.json";
 import sampleIrvine from "@/fixtures/sample-report-92618.json";
@@ -28,12 +29,27 @@ function parseInput(u: URL): RunInput | string {
 export async function GET(req: Request) {
   const url = new URL(req.url);
   const input = parseInput(url);
-  return sseResponse(async (emit) => {
+  const mode = url.searchParams.get("mode") ?? process.env.RUN_MODE ?? "hybrid";
+  return sseResponse(async (rawEmit) => {
     const t = () => Date.now();
     if (typeof input === "string") {
-      emit({ type: "error", message: input, t: t() });
+      rawEmit({ type: "error", message: input, t: t() });
       return;
     }
+    // Cached demo mode: replay a recorded run (fixtures/runs/<zip>.jsonl). Falls through to the normal run if none exists.
+    if (mode === "cached" && (await replay(input.zip, rawEmit))) return;
+    // RECORD_RUNS=1 saves this run so it can be replayed offline.
+    const rec = process.env.RECORD_RUNS === "1" ? recorder(input.zip, rawEmit) : null;
+    const emit = rec ? rec.emit : rawEmit;
+    try {
+      await runMock(input, emit, t);
+    } finally {
+      rec?.save();
+    }
+  });
+}
+
+async function runMock(input: RunInput, emit: Emit, t: () => number) {
     // ---- MOCK (replace at integration) ----
     const report = { ...sampleFor(input.zip), input };
     const step = async (stage: TraceStage, label: string, ms: number, count?: number) => {
@@ -58,5 +74,4 @@ export async function GET(req: Request) {
     if (report.meter) emit({ type: "meter", meter: report.meter, t: t() });
     emit({ type: "report", report, final: true, t: t() });
     // ---- END MOCK ----
-  });
 }
