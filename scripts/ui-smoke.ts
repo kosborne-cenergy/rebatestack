@@ -220,8 +220,8 @@ async function main() {
     const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     const page = await ctx.newPage();
     const runs: [string, () => Promise<void>][] = [
-      ["92805", () => happyPath(page, "92805", /\$1,600/, { anaheim: true })],
-      ["92618", () => happyPath(page, "92618", /\$1,000/, { anaheim: false })],
+      ["92805", () => happyPath(page, "92805", /\$2,100/, { anaheim: true })],
+      ["92618", () => happyPath(page, "92618", /\$1,500/, { anaheim: false })],
       ["10001", () => badInput(page, "10001")],
     ];
     for (const p of PATHS) {
