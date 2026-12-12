@@ -1,0 +1,79 @@
+{
+  "program_id": "apu-heat-pump",
+  "form": "Anaheim Public Utilities Home Incentives application, heat pump measure (field list built from docs/VERIFIED_FACTS.md and the seed index, not from the PDF form itself)",
+  "checked": "2026-12-12",
+  "fields": [
+    {
+      "key": "name",
+      "label": "Account holder name",
+      "kind": "text",
+      "required": false,
+      "filled_by": "customer",
+      "source": "assumed"
+    },
+    {
+      "key": "account_number",
+      "label": "APU account number",
+      "kind": "text",
+      "required": true,
+      "filled_by": "customer",
+      "source": "verified: account in good standing; one application per measure per service address every 5 years, https://www.anaheim.net/1481/Rebate-Guidelines-Application"
+    },
+    {
+      "key": "service_address",
+      "label": "Service address",
+      "kind": "text",
+      "required": true,
+      "filled_by": "customer",
+      "source": "verified: one application per measure per service address every 5 years, https://www.anaheim.net/1481/Rebate-Guidelines-Application"
+    },
+    {
+      "key": "install_date",
+      "label": "Purchase / installation date",
+      "kind": "date",
+      "required": true,
+      "filled_by": "customer",
+      "source": "verified: \"within 1 year of purchase of the product\" https://www.anaheim.net/1481/Rebate-Guidelines-Application"
+    },
+    {
+      "key": "equipment_model",
+      "label": "Equipment model number",
+      "kind": "text",
+      "required": true,
+      "filled_by": "customer",
+      "source": "verified: seed index documents list \"equipment model number\"; min 14.3 SEER2 https://www.anaheim.net/2579/Heating-Cooling-Systems"
+    },
+    {
+      "key": "tons",
+      "label": "System size (tons)",
+      "kind": "number",
+      "required": false,
+      "filled_by": "customer",
+      "source": "assumed (rebate is \"$200 per Ton\", https://www.anaheim.net/2579/Heating-Cooling-Systems, but the form field itself is not confirmed)"
+    },
+    {
+      "key": "serial_number",
+      "label": "Equipment serial number",
+      "kind": "text",
+      "required": false,
+      "filled_by": "customer",
+      "source": "assumed"
+    },
+    {
+      "key": "invoice",
+      "label": "Itemized invoice",
+      "kind": "upload",
+      "required": true,
+      "filled_by": "customer",
+      "source": "verified: seed index documents list \"invoice\""
+    },
+    {
+      "key": "contractor_name",
+      "label": "Installing contractor",
+      "kind": "text",
+      "required": false,
+      "filled_by": "contractor",
+      "source": "assumed"
+    }
+  ]
+}
