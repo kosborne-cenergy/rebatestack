@@ -14,13 +14,13 @@
     "ui-smoke": "tsx scripts/ui-smoke.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "latest",
-    "@tavily/core": "latest",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "server-only": "latest",
-    "zod": "latest"
+    "@anthropic-ai/sdk": "latest",
+    "@tavily/core": "latest",
+    "zod": "latest",
+    "server-only": "latest"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",
@@ -31,7 +31,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
-    "tsx": "latest",
-    "typescript": "^5"
+    "typescript": "^5",
+    "tsx": "latest"
   }
 }
