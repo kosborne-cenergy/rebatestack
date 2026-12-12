@@ -64,7 +64,20 @@ async function main() {
   console.log(`Reading ${pages.length} pages with ${"claude-sonnet-5-5"}…`);
   const indexedAt = new Date().toISOString();
   const raw = await extractFacts(pages, GOALS, { indexedAt, onError: (m) => console.error("  " + m) });
-  const { programs, stats } = quoteCheck(raw, pages);
+  const checked = quoteCheck(raw, pages);
+  const stats = checked.stats;
+  // Registry id per program (the pipeline matches programs to a ZIP's sources by source_id).
+  const reg = JSON.parse(readFileSync(path.join(process.cwd(), "data/ca-sources.json"), "utf8")) as { sources: { id: string; domain: string; layer: string }[] };
+  const sourceFor = (p: Program) => {
+    const host = (() => { try { return new URL(p.evidence[0]?.url ?? "").hostname.replace(/^www\./, ""); } catch { return ""; } })();
+    const hits = reg.sources.filter((x) => host === x.domain || host.endsWith("." + x.domain));
+    if (hits.length > 1) return (hits.find((x) => (p.level === "utility") === x.layer.startsWith("utility")) ?? hits[0]).id;
+    return hits[0]?.id;
+  };
+  // Programs limited to part of an agency's area (e.g. San Fernando Valley ZIPs) are left out until the index can match by area.
+  const areaLimited = checked.programs.filter((p) => (p as Program & { area?: string }).area);
+  for (const p of areaLimited) console.log(`  left out (area-limited: ${(p as Program & { area?: string }).area}): ${p.program_id}`);
+  const programs = checked.programs.filter((p) => !areaLimited.includes(p)).map((p) => ({ ...p, source_id: sourceFor(p) }));
   programs.forEach(show);
   console.log(
     `\n${programs.length} programs · ${stats.verified}/${stats.quotes} quotes verified · ${stats.amounts_nulled} amounts nulled · ${stats.statuses_unknowned} statuses set to unknown · ${((Date.now() - started) / 1000).toFixed(1)} s`,

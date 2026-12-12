@@ -42,6 +42,8 @@ const RawProgram = z.object({
   funding_total: z.number(),
   funding_remaining: z.number(),
   cannot_combine_with: z.array(z.string()),
+  area_limited: z.boolean(),
+  area: z.string(),
   notes: z.string(),
   evidence: z.array(z.object({ field: z.string(), quote: z.string(), url: z.string() })),
 });
@@ -57,6 +59,12 @@ const opt = (s: string) => (s.trim() ? s.trim() : undefined);
 /** Maps the model's flat record onto the shared Program contract (lib/types.ts). */
 export function toProgram(r: Raw, indexedAt?: string): Program {
   const evidence: Evidence[] = r.evidence.map((e) => ({ field: e.field.trim().toLowerCase(), quote: e.quote, url: e.url.trim(), verified: false }));
+  // Ruling RS-4 (Ed, 2026-12-12): "until funding is expended" with no closure notice counts as open, but only on the
+  // agency's OWN page. A page describing another agency's program (e.g. SCE's undated TECH factsheet) stays unknown.
+  let status = r.status;
+  const fundingOnly = (q: string) => /funding (is )?expended|funding lasts|first[- ]come/i.test(q) && !/accepting|now available|portal|apply now|open/i.test(q);
+  const statusQuotes = evidence.filter((e) => e.field === "status");
+  if (status === "open" && r.administered_by.trim() && statusQuotes.length > 0 && statusQuotes.every((e) => fundingOnly(e.quote))) status = "unknown";
   return {
     program_id: r.program_id.trim().toLowerCase(),
     name: r.name.trim(),
@@ -73,7 +81,7 @@ export function toProgram(r: Raw, indexedAt?: string): Program {
       property_type: r.property_types as PropertyType[],
       income_qualified_only: r.income_qualified_only,
     },
-    status: r.status,
+    status,
     status_as_of: isoDate(r.status_as_of),
     deadline: isoDate(r.deadline),
     requires_preapproval: r.requires_preapproval,
@@ -89,6 +97,7 @@ export function toProgram(r: Raw, indexedAt?: string): Program {
     cannot_combine_with: r.cannot_combine_with,
     evidence,
     ...(r.notes.trim() ? { notes: r.notes.trim() } : {}),
+    ...(r.area_limited && !/service (area|territory)|all customers|city-wide|citywide/i.test(r.area) ? { area: r.area.trim() || "part of this agency's area only" } : {}),
     ...(indexedAt ? { indexed_at: indexedAt } : {}),
   } as Program;
 }
