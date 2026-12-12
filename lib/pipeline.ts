@@ -123,7 +123,9 @@ export async function laneCRecheck(programs: Program[], onUrl: (url: string, ok:
     else failed++;
     onUrl(e.url, e.ok);
   });
-  void budget; // TODO(Lane C): route the /extract call through withBudget() so it counts toward the run cap
+  // Lane C's /extract runs outside withBudget, so record its cost here at Tavily's published rate:
+  // advanced extract = 2 credits per 5 successful URLs (failed URLs are free). TODO(Lane C): use withBudget + include_usage.
+  if (read > 0) budget.record("extract(advanced, lane C recheck)", Math.ceil(read / 5) * 2);
   return { programs: out, pages_read: read, pages_failed: failed };
 }
 
