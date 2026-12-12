@@ -8,11 +8,11 @@
 | Kevin (lead) | @kosborne-cenergy | **A**: API route, modes, budget, merges | [#1](../../issues/1) | scaffold + stream + cached mode on `main` |
 | Ed | @ed-borio | **C**: read pages + Claude facts + index | [#3](../../issues/3) | starting; real pages ready in `fixtures/raw/core-pages-extract.json` |
 | Gwyn | _(add username)_ | **F**: graphics | [#6](../../issues/6) | starting |
-| _open_ | | **B**: sources + Tavily | [#2](../../issues/2) | open: claim it |
-| jvillama | @jvillama | **D**: stacking + answer key + demo script | [#4](../../issues/4) | starting |
+| Josh | @jvillama | **B**: sources + Tavily | [#2](../../issues/2) | starting |
+| _open_ | | **D**: stacking + answer key + demo script | [#4](../../issues/4) | open: claim it |
 | lmsieu | @lmsieu | **E**: UI | [#5](../../issues/5) | starting |
 
-Teammates not yet on a lane: @Vanya123191 (Lane B is open). **To claim one:** comment "taking B" on its issue. Kevin assigns you and updates this table. **One person per lane, and nobody else (human or AI) builds in a claimed lane.**
+Teammates not yet on a lane: @Vanya123191 (Lane D is open). **To claim one:** comment "taking D" on its issue. Kevin assigns you and updates this table. **One person per lane, and nobody else (human or AI) builds in a claimed lane.**
 
 ## What we're building (one sentence)
 A California **property owner or business owner** enters a ZIP and an upgrade (heat pump, EV charger, efficiency, solar + battery). In seconds RebateStack shows **how much money they can actually get right now**, why, what's closed or ended, who must do the work, and what to do first. Every number links to the official page it came from.
