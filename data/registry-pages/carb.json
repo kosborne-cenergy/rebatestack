@@ -1,0 +1,171 @@
+{
+  "id": "carb",
+  "domain": "ww2.arb.ca.gov",
+  "root": "https://ww2.arb.ca.gov",
+  "mapped_at": "2026-12-12T19:43:39.681Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://ww2.arb.ca.gov/light-duty-transportation-and-clean-mobility-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/medium-and-heavy-duty-and-road-equipment-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/community-based-funding-and-other-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/news/california-publica-evaluaciones-preliminares-sobre-el-riesgo-de-cancer-para-dos-sustancias",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/applications/public-comments",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/news/after-cutting-cancer-risk-60-carb-adopts-new-plan-tackle-emerging-air-toxics",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/news/california-cuts-climate-emissions-again-2024-economy-keeps-growing",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/news/carb-reaches-193507-settlement-tjx-companies-inc-violating-toxic-formaldehyde-emissions-rule",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/news/carb-passes-new-amendments-phase-out-toxic-hexavalent-chromium",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/applications/truck-and-bus-regulation-check-compliance-status",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/news/california-and-quebec-release-summary-results-48th-joint-cap-and-trade-allowance-auction",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/news/california-and-quebec-release-summary-results-49th-joint-cap-and-invest-allowance-auction",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/topics/incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/california-air-toxics-assessment",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/truckstop-web-resources",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/california-climate-investments",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/clean-mobility-schools",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/mandatory-greenhouse-gas-emissions-reporting",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/stationary-diesel-atcm",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:39.681Z",
+      "last_seen": "2026-12-12T19:43:39.681Z"
+    }
+  ]
+}

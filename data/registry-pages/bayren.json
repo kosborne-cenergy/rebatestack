@@ -1,0 +1,172 @@
+{
+  "id": "bayren",
+  "domain": "bayren.org",
+  "root": "https://bayren.org",
+  "mapped_at": "2026-12-12T19:43:47.458Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://bayren.org/business-contractor",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/programs-rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/interest-form-commercial-contractor",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/public-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/brrr-contractor",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/home-rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/find-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/multifamily-property-owners/available-rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/business-owners/refrigeration-contractor-list",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/news/san-francisco-restaurant-receives-reliable-equipment-brrr",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/how-we-work/our-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/multifamily-property-owners/bambe-rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/news/preparing-rule-9-6-bay-area-staff-convene-clean-air-and-water-heating-transition",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/news/ice-box-comfortable-home-ease-home-upgrades-850-bay-area-homes-and-counting",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/programs-rebates/business-upgrades",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/news/hopes-ease-home-upgrade-project-and-knob-and-tube-rebate-it-inspired",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/news/bayren-preparing-workforce-install-heat-pump-water-heaters",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/news/modernizing-mayflower-pub-brrr",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/homeowners/efficiency-and-sustainable-energy-ease-home-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    },
+    {
+      "url": "https://bayren.org/rebates-financing/multifamily-property-owners",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:47.458Z",
+      "last_seen": "2026-12-12T19:43:47.458Z"
+    }
+  ]
+}

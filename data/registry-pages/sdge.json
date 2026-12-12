@@ -1,0 +1,67 @@
+{
+  "id": "sdge",
+  "domain": "sdge.com",
+  "root": "https://sdge.com",
+  "mapped_at": "2026-12-12T19:44:09.193Z",
+  "credits": 1,
+  "mapped": 9,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://sdge.com/contractor-safety-program-resources",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:09.193Z",
+      "last_seen": "2026-12-12T19:44:09.193Z"
+    },
+    {
+      "url": "https://sdge.com/residential/solar/solar-contractor-support-center",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:09.193Z",
+      "last_seen": "2026-12-12T19:44:09.193Z"
+    },
+    {
+      "url": "https://sdge.com/sites/default/files/CSP-002%20Final%20Contractor%20Pre-Qualification%20Criteria%202022.pdf",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:09.193Z",
+      "last_seen": "2026-12-12T19:44:09.193Z"
+    },
+    {
+      "url": "https://sdge.com/sites/default/files/ISN_COMPLIANT_CONTRACTOR_LIST_01DEC2026.pdf",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:09.193Z",
+      "last_seen": "2026-12-12T19:44:09.193Z"
+    },
+    {
+      "url": "https://sdge.com/sites/default/files/Contractor%20Safety%20Manual%20-%20Class%201%20Contractors%202025%20Final.pdf",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:09.193Z",
+      "last_seen": "2026-12-12T19:44:09.193Z"
+    },
+    {
+      "url": "https://sdge.com/residential/savings-center/renewables/contractor-support-center/documents-forms",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:09.193Z",
+      "last_seen": "2026-12-12T19:44:09.193Z"
+    },
+    {
+      "url": "https://sdge.com/residential/savings-center/renewables/contractor-support-center/process",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:09.193Z",
+      "last_seen": "2026-12-12T19:44:09.193Z"
+    }
+  ]
+}

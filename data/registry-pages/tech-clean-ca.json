@@ -1,0 +1,249 @@
+{
+  "id": "tech-clean-ca",
+  "domain": "techcleanca.com",
+  "root": "https://techcleanca.com",
+  "mapped_at": "2026-12-12T19:45:06.813Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://techcleanca.com/incentives/",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/heehrarebates/",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/heat-pump-data/budget-report/",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/sanfernandovalley/",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/multifamily-information",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/single-family-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/sign-up-for-updates",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/heat-pump-data/contractor-data",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/documents/5674/GGRF_Multifamily_Standard_Incentives_v251030.pdf",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/heehra-rebates-for-single-family-homes-in-northern-california-fully-reserved-as-of-february-24-2026",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/contractor-enrollment-now-open-to-offer-single-family-incentives-in-san-fernando-valley",
+      "kinds": [
+        "program",
+        "announcement",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/sanfernandovalley/qpl",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/documents/5595/HEEHRA_MF_Rebates_and_Incentives_Flyer_v250430_VI-US.pdf",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/maximizing-the-heat-pump-advantage-in-california",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/building-the-heat-pump-workforce-cap-oc-cuts-the-ribbon-on-a-new-training-facility",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/documents/5676/Multifamily_ESP_Incentives_v251024.pdf",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/multifamily-information/multifamily-standard-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/breaking-barriers-to-electrification-lessons-from-the-multifamily-pilot",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/multifamily-central-heat-pump-water-heater-optimization-incentives-now-available",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/heehrarebates/heehrarebates-claim-dashboard",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:53.849Z",
+      "last_seen": "2026-12-12T19:43:53.849Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/tech-clean-california-multifamily-incentives-reservation-deadline-extended",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/documents/5796/San_Fernando_Valley_Incentive_Steps_Flyer_v261012.pdf",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/heehra-rebates-for-single-family-homes-in-central-and-southern-regions-fully-reserved-as-of-january-7-2026",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/multifamily-information/enhanced-support-pathway-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/incentives/sanfernandovalley/san-fernando-valley-residential-customers",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/about/news/tech-clean-california-announces-2026-quick-start-grant-recipients",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/documents/5599/HEEHRA_MF_Rebates_and_Incentives_Flyer_v250430_ES-US.pdf",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    },
+    {
+      "url": "https://techcleanca.com/documents/5594/HEEHRA_MF_Rebates_and_Incentives_Flyer_v250430_ZH-CN.pdf",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:45:06.813Z",
+      "last_seen": "2026-12-12T19:45:06.813Z"
+    }
+  ]
+}

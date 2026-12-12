@@ -1,0 +1,187 @@
+{
+  "refreshed_at": "2026-12-12T19:45:06.818Z",
+  "credits": 6,
+  "limit": 20,
+  "ok": [
+    {
+      "id": "tech-clean-ca",
+      "pages": 29,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "socalgas",
+      "pages": 25,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "ladwp",
+      "pages": 20,
+      "mapped": 20,
+      "credits": 2
+    }
+  ],
+  "failed": [],
+  "changes": [
+    {
+      "id": "tech-clean-ca",
+      "previous_at": "2026-12-12T19:43:53.849Z",
+      "added": [
+        {
+          "url": "https://techcleanca.com/about/news/tech-clean-california-multifamily-incentives-reservation-deadline-extended",
+          "kinds": [
+            "program",
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        },
+        {
+          "url": "https://techcleanca.com/documents/5796/San_Fernando_Valley_Incentive_Steps_Flyer_v261012.pdf",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/heehra-rebates-for-single-family-homes-in-central-and-southern-regions-fully-reserved-as-of-january-7-2026",
+          "kinds": [
+            "program",
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        },
+        {
+          "url": "https://techcleanca.com/incentives/multifamily-information/enhanced-support-pathway-incentives",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        },
+        {
+          "url": "https://techcleanca.com/incentives/sanfernandovalley/san-fernando-valley-residential-customers",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/tech-clean-california-announces-2026-quick-start-grant-recipients",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        },
+        {
+          "url": "https://techcleanca.com/documents/5599/HEEHRA_MF_Rebates_and_Incentives_Flyer_v250430_ES-US.pdf",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        },
+        {
+          "url": "https://techcleanca.com/documents/5594/HEEHRA_MF_Rebates_and_Incentives_Flyer_v250430_ZH-CN.pdf",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:45:06.813Z",
+          "last_seen": "2026-12-12T19:45:06.813Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "socalgas",
+      "previous_at": "2026-12-12T19:44:12.569Z",
+      "added": [
+        {
+          "url": "https://eecp.socalgas.com/m/rebates/3711MA/502038",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:52.473Z",
+          "last_seen": "2026-12-12T19:44:52.473Z"
+        },
+        {
+          "url": "https://eecp.socalgas.com/m/rebates/3702M/2019PH",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:52.473Z",
+          "last_seen": "2026-12-12T19:44:52.473Z"
+        },
+        {
+          "url": "https://eecp.socalgas.com/m/rebates/3702M/540355",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:52.473Z",
+          "last_seen": "2026-12-12T19:44:52.473Z"
+        },
+        {
+          "url": "https://eecp.socalgas.com/m/rebates/3711MA/542139",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:52.473Z",
+          "last_seen": "2026-12-12T19:44:52.473Z"
+        },
+        {
+          "url": "https://eecp.socalgas.com/m/rebates/3711MA/2021CO",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:52.473Z",
+          "last_seen": "2026-12-12T19:44:52.473Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "ladwp",
+      "previous_at": "2026-12-12T19:44:17.166Z",
+      "added": [
+        {
+          "url": "https://ladwp.com/community/educational-programs/ladwp-science-bowl",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:55.794Z",
+          "last_seen": "2026-12-12T19:44:55.794Z"
+        },
+        {
+          "url": "https://ladwp.com/community/educational-programs/facility-tours",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:55.794Z",
+          "last_seen": "2026-12-12T19:44:55.794Z"
+        },
+        {
+          "url": "https://ladwp.com/residential-services/solar-programs/shared-solar",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:55.794Z",
+          "last_seen": "2026-12-12T19:44:55.794Z"
+        },
+        {
+          "url": "https://ladwp.com/residential-services/assistance-programs/bill-payment-options-residential-customers",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T19:44:55.794Z",
+          "last_seen": "2026-12-12T19:44:55.794Z"
+        }
+      ],
+      "removed": []
+    }
+  ]
+}

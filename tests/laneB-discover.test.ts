@@ -115,3 +115,47 @@ test("hybrid run with Lane B deps swapped in: Anaheim $1,600, Irvine $1,000 (sam
   const unknown = await runHybrid({ ...base, zip: "92629" }, () => {}, deps);
   assert.equal(unknown.needs_address_check, true);
 });
+
+// ---- Registry refresh helpers (scripts/refresh-registry.ts) ----
+import { diffSnapshots, mergeSnapshots, normUrl, pageKinds, sourceById, toPages, type PageSnapshot } from "../lib/registry";
+import { discoverLive } from "../lib/discover";
+
+test("pageKinds / toPages: seeds always kept; mapped URLs kept only when a path pattern matches; www + slash deduped", () => {
+  const tech = sourceById("tech-clean-ca")!;
+  assert.deepEqual(pageKinds(tech, "https://techcleanca.com/about/news/some-post"), ["announcement"]);
+  const pages = toPages(tech, ["https://www.techcleanca.com/incentives", "https://techcleanca.com/careers", "https://techcleanca.com/heat-pump-data/contractor-data"]);
+  const urls = pages.map((p) => normUrl(p.url));
+  assert.ok(urls.includes("https://techcleanca.com/incentives"), "seed kept");
+  assert.equal(urls.filter((u) => u === "https://techcleanca.com/incentives").length, 1, "www/slash variant deduped");
+  assert.ok(!urls.some((u) => u.endsWith("/careers")), "no pattern match: dropped");
+  assert.ok(pages.some((p) => p.kinds.includes("contractor")));
+});
+
+test("merge + diff: capped samples accumulate (no fake churn); full listings can remove; locale copies ignored", () => {
+  const src = { ...sourceById("ladwp")!, seed_urls: [] };
+  const snap = (urls: string[], at: string, limit = 3): PageSnapshot => ({
+    id: "ladwp", domain: "ladwp.com", root: "https://ladwp.com", mapped_at: at, credits: 0, mapped: urls.length, limit, pages: toPages(src, urls, at),
+  });
+  const t1 = "2026-12-12T08:00:00Z", t2 = "2026-12-12T16:00:00Z", t3 = "2026-12-12T20:00:00Z";
+  const a = snap(["https://ladwp.com/rebates/a", "https://ladwp.com/rebates/b", "https://ladwp.com/rebates/c"], t1);
+  assert.deepEqual(diffSnapshots(null, a), { id: "ladwp", previous_at: null, added: [], removed: [] });
+  // Capped sample (3 of 3 = limit hit): b and c missing proves nothing; d is new; the /fil/ copy is ignored.
+  const b = mergeSnapshots(a, snap(["https://www.ladwp.com/rebates/a/", "https://ladwp.com/rebates/d", "https://ladwp.com/fil/rebates/a"], t2));
+  const d1 = diffSnapshots(a, b);
+  assert.deepEqual(d1.added.map((p) => p.url), ["https://ladwp.com/rebates/d"]);
+  assert.deepEqual(d1.removed, []);
+  assert.equal(b.pages.find((p) => p.url.endsWith("/rebates/a"))?.first_seen, t1, "first_seen kept");
+  assert.equal(b.pages.find((p) => p.url.endsWith("/rebates/a"))?.last_seen, t2);
+  // Full listing (2 < limit 3): pages it no longer has are removed.
+  const c = mergeSnapshots(b, snap(["https://ladwp.com/rebates/a", "https://ladwp.com/rebates/d"], t3));
+  assert.deepEqual(diffSnapshots(b, c).removed.sort(), ["https://ladwp.com/rebates/b", "https://ladwp.com/rebates/c"]);
+});
+
+test("discoverLive 92805: agencies for every source; candidates include the GO ZERO + APU pages, deduped", async () => {
+  const d = await discoverLive(base);
+  assert.equal(d.agencies.length, sampleAnaheim.sources_checked.length);
+  const urls = d.candidates.map((c) => c.url);
+  assert.ok(urls.includes("https://www.aqmd.gov/go-zero"));
+  assert.ok(urls.some((u) => u.startsWith("https://www.anaheim.net/")));
+  assert.equal(new Set(urls.map(normUrl)).size, urls.length);
+});
