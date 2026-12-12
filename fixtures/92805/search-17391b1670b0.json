@@ -16,7 +16,7 @@
     "max_results": 10,
     "search_depth": "basic"
   },
-  "recorded_at": "2026-12-12T19:33:48.776Z",
+  "recorded_at": "2026-12-12T19:49:27.288Z",
   "response": {
     "query": "heat pump rebate incentive program now open, reopened, new, coming soon, waitlist or fully reserved",
     "follow_up_questions": null,
@@ -24,74 +24,90 @@
     "images": [],
     "results": [
       {
-        "url": "https://cpuc.ca.gov/news-and-updates/all-news/cpuc-provides-additional-incentives-and-framework-for-electric-heat-pump-water-heater-program",
-        "title": "CPUC Provides Additional Incentives and Framework for Electric Heat Pump Water Heater Program",
-        "content": "Title: CPUC Provides Additional Incentives and Framework for Electric Heat Pump Water Heater Program",
-        "score": 0.45950055,
+        "url": "https://www.energy.ca.gov/data-reports/all-publications/energy-research-and-development-reports",
+        "title": "Energy Research and Development Reports",
+        "score": 0.062445287,
+        "content": "# Energy Research and Development Reports\nPublication Number: CEC-500-2026-033  \nPublication Year: 2026  \nUpdated: 11/24/2026  \nProgram: Electric Program Investment Charge - EPIC\n\nDevelopment of an Advanced High-Temperature Heat Pump for the Efficient Recovery of Low-Grade Industrial Waste Heat: Innovative Technology for Industrial Decarbonization\n\nPublication Number: CEC-500-2026-032  \nPublication Year: 2026  \nUpdated: 11/13/2026  \nProgram: Electric Program Investment Charge - EPIC [...] Publication Number: CEC-500-2026-028  \nPublication Year: 2026  \nUpdated: 10/16/2026  \nProgram: Electric Program Investment Charge - EPIC\n\nClimate-Informed Electric Grid Modeling for California and the West\n\nPublication Number: CEC-500-2026-027  \nPublication Year: 2026  \nUpdated: 10/01/2026  \nProgram: Electric Program Investment Charge - EPIC\n- 1\n- 2\n- 3\n- 4\n- 5\n- 6\n- 7\n- 8\n- 9\n- Next› [...] \n## Filter Publications\nHome Energy Rating System Program - HERS\n  \n  Industrial Decarbonization and Improvement of Grid Operations - INDIGO\n  \n  Inflation Reduction Act Residential Energy Rebate Programs\n  \n  Integrated Energy Policy Report - IEPR\n  \n  Kindergarten through Twelfth Grade Energy Efficiency Program — KTEP\n  \n  Lithium Valley Vision\n  \n  Local Government Building Decarbonization Challenge Program\n  \n  Local Government Challenge\n  \n  Long Duration Energy Storage Program",
         "raw_content": null,
-        "id": "da3e3b-00"
+        "id": "af7e17-00"
       },
       {
-        "url": "https://techcleanca.com/about/news/new-electrification-incentives-available-in-san-fernando-valley-residents",
-        "title": "TECH Public Reporting New Electrification Incentives Available in San Fernando Valley Residents",
-        "content": "# New Electrification Incentives Available in San Fernando Valley Residents\n## November 2, 2026\nNovember 2, 2026\n\nAs of November 2, 2026, $20 million in home electrification and upgrade incentives are available for single-family homeowners in San Fernando Valley communities.\n\nEligible households can claim $2,000 to $10,500 in incentives for a new heat pump HVAC system, heat pump water heater system, and panel upsizing. [...] Income-qualified households can claim $1,300 to $31,800 in equity incentives, which are designed to cover the full cost of remediation, weatherization, and home electrification with additional appliances, such as induction ranges and heat pump clothes dryers. Households can receive incentives for multiple appliances through the program, and these funds may be used in combination with other funding sources, if available, to cover up to 100 percent in net participant costs. [...] Contractors serving the San Fernando Valley area are encouraged to enroll in TECH Clean California. Find out more on the on the San Fernando Valley contractor training page.\n\nIn the winter, $10 million in incentives will launch for building owners with properties of two or more units to help modernize their buildings for health, comfort, and increased energy efficiency with new heat pump HVAC systems, heat pump water heater systems, and other electric upgrades.",
-        "score": 0.40115982,
+        "url": "https://www.energy.ca.gov/data-reports/all-publications/latest-publications?page=1",
+        "title": "Latest Publications",
+        "score": 0.032589745,
+        "content": "# Latest Publications\n## California Building Energy Performance Strategy Report: Senate Bill 48 Implementation Report\nPublication Number: CEC-400-2026-007  \nPublication Year: 2026  \nUpdated: 11/16/2026  \nPublication Division: Energy Efficiency (400) [...] \n\n### Development of an Advanced High-Temperature Heat Pump for the Efficient Recovery of Low-Grade Industrial Waste Heat: Innovative Technology for Industrial Decarbonization\n\nPublication Number: CEC-500-2026-032  \nPublication Year: 2026  \nUpdated: 11/13/2026  \nPublication Division: Energy Research and Development (500)  \nProgram: Electric Program Investment Charge - EPIC [...] \n## Filter Publications\nSmall Power Plant Exemption Program\n  \n  Solar Equipment Lists\n  \n  Tribal Program\n  \n  Vehicle-Grid Integration\n  \n  Voluntary Offshore Wind Program\n  \n  Waste Heat and Carbon Emissions Reduction Act\n  \n  Zero Emission School Bus and Infrastructure Program\n  \n  Zero-Emission Vehicle and Related Manufacturing\n\nFilter by Keyword Filter by Keyword\n\n## Contact\n\nCalifornia Energy Commission  \n715 P Street  \nSacramento, CA 95814\n\nContact Us | Directions   \n[Language Services](/contact/langua",
         "raw_content": null,
-        "id": "6fb7d0-01"
+        "id": "e9f560-01"
       },
       {
-        "url": "https://cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/california-solar-initiative/csi-thermal-program-solar-water-heating",
-        "title": "CSI-Thermal Program / Solar Water Heating",
-        "content": "Title: CSI-Thermal Program / Solar Water Heating",
-        "score": 0.13614832,
+        "url": "https://www.energy.ca.gov/funding-opportunities/solicitations",
+        "title": "Solicitations",
+        "score": 0.032283258,
+        "content": "# GFO-26-901 - Fusion Research and Development Innovation Initiative\nSolicitation Number:GFO-26-901Release Date:Division:Energy Research and DevelopmentStatus:ActiveSubmission Method:Energy Commission Agreement Management System (ECAMS)\n\n### Zero-Emission School Bus and Infrastructure (ZESBI) Incentive Project Second Solicitation\n\nBlock Grant (Incentive Project, Rebates)\n\nRelease Date:Division:Fuels and TransportationStatus:ActiveSubmission Method:External website\n\n### IFB-26-201 - Moving Services\n\nInvitations for Bid [...] Solicitation Number:IFB-26-201Release Date:Submission Deadline:Division:Administrative Services DivisionStatus:ActiveSubmission Method:Grant Solicitation System (GSS)\n\n### RFP-26-501 - HOMES Pay for Performance Statewide Implementer\n\nRequest for Proposal\n\nSolicitation Number:RFP-26-501Release Date:Submission Deadline:Division:Reliability, Renewable Energy & Decarbonization Incentives DivisionStatus:ActiveSubmission Method:Energy Commission Agreement Management System (ECAMS) [...] \n# GFO-26-401 - Equitable Building Decarbonization Tribal Direct Install Program: Application for Tribes\nSolicitation Number:GFO-26-401Release Date:Submission Deadline:Division:Reliability, Renewable Energy & Decarbonization Incentives DivisionStatus:ActiveSubmission Method:Energy Commission Agreement Management System (ECAMS)\n\n### GFO-26-301 - Characterizing Non-Driving Electric Vehicle Energy Efficiency\n\nGrant Funding Opportunity\n\nSolicitation Number:GFO-26-301Release Date:Submission Deadline:Division:Energy Research and DevelopmentStatus:Active",
         "raw_content": null,
-        "id": "51a394-02"
+        "id": "4474c7-02"
       },
       {
-        "url": "http://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/energy-efficiency/valid-survey",
-        "title": "Valid Survey",
-        "content": "Title: Valid Survey\nOutreach will be primarily by phone and the survey will be conducted by DNV Energy employees. Recruitment emails and calendar invites may come from users using the @dnv.com domain | NMEC, Net to gross, Interview Request, CA Energy Efficiency Program | October 2026 - January 2027   Emails will originate from users with the @dnv.com domain | To verify the study or its contractors, email Christina Torok at  christina.torok@cpuc.ca.gov |. | Opinion Dynamics/ESource | Email | California Contractor/Installer Survey, Heat Pump Market Study | Active between August - September 2026; Emails come from taylor williams@esource.com | peter.franzese@cpuc.ca.gov |. | Opinion Dynamics/ESource | Email | California Homeowner Survey, Single-Family Homeowner Survey, Heat Pump Market Study, \"Share your opinions in a YouGov Survey\" | Active between August - September 2026; Emails come from \"YouGov\" yougov@yougov.com | peter.franzese@cpuc.ca.gov |. | Guidehouse | Web Survey (Qualtrics) | Residential Efficiency Market, PCE FlexMarket, Pay for Performance Comfortable Home Rebate, Virtual Energy Audit Program, Single-Family Residential NMEC Program | Active between August 2026 - September 2026    Emails originating from the Qualtrics surveys platform, administered by Guidehouse | peng.gong@cpuc.ca.gov |. | Guidehouse | Email and text message (from Qualtrics) | Household Energy Upgrades Survey    Energy Savings Assistance (ESA)    California Alternate Rates for Energy (CARE)    Family Electric Rate Assistance Program (FERA) | April 2026  Emails and text messages originating from the Qualtrics surveys platform, administered by Guidehouse | kapil.kulkarni@cpuc.ca.gov |. Mitchell Analytics and local electricians | Verification and Metering Field Visits (In-Person) | Heat Pump Water  Heater Study  Energy-Efficiency  Starter Kit  Tankless Water Heaters | Active between November 2025 - August 2026  Phone calls made Quantum Analytics, Guidehouse, Jai J. Mitchell Analytics staff  Emails originating from the Qualtrics surveys platform, administered by Guidehouse and CPUCEvaluationStudies@guidehouse.com | melissa.matis@cpuc.ca.gov |. | Verdant Associates, LLC and DNV | Phone or Email to participants and non-participants, including solar contractors and residential tenants. | Verdant Associates | Web Surveys (Qualtrics) | Heat Pump Water Heater Study “Share you experience with your Heat Pump Water Heater” | Active between Dec 2024 – Jan 2026  Emails from verdant@qualtrics-research.com Emails/Phone Calls from Verdant Associates and kW Engineering Staff | garima.chatrath@cpuc.ca.gov |.",
-        "score": 0.10266401,
+        "url": "https://www.energy.ca.gov/data-reports/all-publications/transportation-reports",
+        "title": "Transportation Reports",
+        "score": 0.025516603,
+        "content": "# Transportation Reports\n## Filter Publications\nSmall Power Plant Exemption Program\n  \n  Solar Equipment Li",
         "raw_content": null,
-        "id": "4ad6b7-03"
+        "id": "4a6d53-03"
       },
       {
-        "url": "http://cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/self-generation-incentive-program",
-        "title": "Self-Generation Incentive Program",
-        "content": "Title: Self-Generation Incentive Program",
-        "score": 0.064065434,
+        "url": "https://www.energy.ca.gov/filebrowser/download/10058?fid=10058",
+        "title": "Item_08a_AmpAway_ada",
+        "score": 0.021698097,
+        "content": "# California Energy Commission November 18, 2026 Business Meeting Backup Materials for AmpAway\nThe following backup materials for the above-referenced agenda item are available in this PDF packet as listed below:\n1. Proposed Resolution\n2. Grant Request Form\n3. Scope of Work [...] \n# GRANT REQUEST FORM (GRF)\n## J. Vendors and Sellers for Equipment and Materials/Miscellaneous\n||Vendor/Seller Legal Company Name|||CEC Funds|Match Funds|\n|---|---|---|---|---|---|\n||SK Signet America, Inc. (Charger Hardware) TBD Vendor (s) or Seller (s) for Equipment TBD Vendor (s) or Seller (s) for Materials/Miscellaneous TBD Vendor (s) or Seller (s) for Construction and Installation TBD Vendor (s) or Seller (s) for Engineering Services|||$792,000 $124,000 $91,200 $293,792 $68,422|$198,000 $31,000 $22,301 $74,448 $16,606| [...] \n## Additional Information\n|Selection Process||\n|---|---|\n|Competitive Sol",
         "raw_content": null,
-        "id": "ff6d64-04"
+        "id": "8e49c6-04"
       },
       {
-        "url": "http://cpuc.ca.gov/sgip",
-        "title": "Self-Generation Incentive Program",
-        "content": "Title: Self-Generation Incentive Program",
-        "score": 0.064065434,
+        "url": "https://www.energy.ca.gov/filebrowser/download/10095?fid=10095",
+        "title": "Item_06_Golden_State_Registry_(GSR)_ada",
+        "score": 0.020488555,
+        "content": "# ORDER NO: [YY-MMDD]-xx\nThe program also promotes the proper installation of energy-efficiency measures. ECC-Providers administer the program by training and certifying ECC-Raters, who verify that installed measures meet Energy Code requirements. Golden State Registry (GSR) submitted two applications to the California Energy Commission (CEC) for approval under the 2025 Energy Code: (1) an ECC-Provider Application and (2) a Residential Data Registry Application. [...] \n# I. CEQA\nSection 10-103.3 of the 2025 Energy Code (codified in Title 24, Part 1, of the California Code of Regulations) requires an ECC-Provider to submit an application to the CEC for review. Additionally, it describes the approval process for the technical requirements of a residential data registry. The CEC must then approve the ECC-Provider to administer the program in accordance with the requirements of Section 10-103.3.",
         "raw_content": null,
-        "id": "242acf-05"
+        "id": "3c49bf-05"
       },
       {
-        "url": "https://cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/combined-heat-and-power-program-overview",
-        "title": "Combined Heat and Power (CHP) Program Overview",
-        "content": "Title: Combined Heat and Power (CHP) Program Overview",
-        "score": 0.018511046,
+        "url": "https://www.energy.ca.gov/data-reports/all-publications/latest-publications",
+        "title": "Latest Publications",
+        "score": 0.015906392,
+        "content": "# Latest Publications\n## Status of the Equitable Building Decarbonization Program: Senate Bill 306 (Chapter 387, Statutes of 2023)\nPublication Number: CEC-300-2026-007  \nPublication Year: 2026  \nUpdated: 12/04/2026  \nPublication Division: Renewable Energy (300)  \nProgram: Equitable Building Decarbonization Program [...] \n## Federal Financing Solutions for Inclusive Utility Investments – Senate Bill 1112 Final Report\nPublication Number: CEC-300-2026-002  \nPublication Year: 2026  \nUpdated: 11/20/2026  \nPublication Division: Renewable Energy (300)\n- 1\n- 2\n- Next›\n## Publications\n- Energy Commission Publications\n- Latest Publications\n- Energy Research and Development Reports\n- Transportation Reports\n## Filter Publications\n\nSearch\n\nFilter by Publication Division Filter by Publication Division\n- \\- Any - [...] \nEnergy System Infrastructure Planning\n  \n  Enforcement Case Settlements\n  \n  Equitable Building Decarbonization Program\n  \n  Federal EV Infrastructure Programs\n  \n  Financing and Investment Solutions for Clean Energy Building Upgrades\n  \n  Food Production Investment Program\n  \n  Fusion Research and Development Innovatio",
         "raw_content": null,
-        "id": "ff5d62-06"
+        "id": "89f409-06"
       },
       {
-        "url": "https://cpuc.ca.gov/about-cpuc/transparency-and-reporting/statistics-on-open-proceedings",
-        "title": "Statistics on Open Proceedings",
-        "content": "Title: Statistics on Open Proceedings\nCalifornia Public Utilities Commission  California Public Utilities Commission. # Statistics on Open Proceedings. The Administrative Law Judge (ALJ) Division makes this information available to promote openness and transparency. This information is updated monthly. The linked spreadsheets listed below are a case processing tool that the ALJ Division uses to track work on open proceedings. The information in each spreadsheet is current as of the date listed in each link. If you are seeking information posted after the most recent spreadsheet, please use the Commission’s Web Docket Card. Each spreadsheet has four tabs:. The “Master” tab contains milestones and statistics on all open proceedings. The “Active” tab contains milestones and statistics on all proceedings that have been continuously active. The “ReOpened” tab contains milestones and statistics on all proceedings that were managed to conclusion, but subsequently reopened, usually due to an application for rehearing (a legal appeal) or a petition to modify (usually because of new facts). The “Definitions” tab contains definitions of all columns that appear in the “Master”, “Active”, and “ReOpened” tab. Refer to this tab to better understand the information in the spreadsheet. Please note that a long open period for a proceeding does not necessarily indicate non-compliance with a statutory deadline. There are many reasons why a proceeding continues to be open for more than 18 months. Most commonly, the scope of a proceeding was modified to address additional issues, and this resets the deadline for closure. In other proceedings, the Commission must await the completion of an environmental review before continuing with processing. * Proceedings Status Report August 17, 2026. * Proceedings Status Report June 23, 2026. * Proceedings Status Report May 27, 2026. * Proceedings Status Report April 2, 2026. * Proceedings Status Report January 28, 2026. * Proceedings Status Report December 16, 2025. * Proceedings Status Report October 13, 2025. * Proceedings Status Report February 24, 2025. * Proceedings Status Report March 12, 2024. * Proceeding Status April 29, 2016. * Proceeding Status March 24, 2016. * Proceeding Status, December 31, 2015. * Proceeding Status May 18, 2015. * Proceeding Status Report Feb. 17, 2015.",
-        "score": 0.008124708,
+        "url": "https://www.energy.ca.gov/programs-and-topics/topics/grid-reliability/role-battery-energy-storage-californias-energy-system",
+        "title": "The Role of Battery Energy Storage in California's Energy System",
+        "score": 0.015072629,
+        "content": "CEC staff also requires developers to meet with local fire departments and other agencies to evaluate proposed safety measures. The Opt-In program also requires the developer to enter into at least one community benefits agreement that offers funding support to the local community.",
         "raw_content": null,
-        "id": "07e0c3-07"
+        "id": "794ecb-07"
+      },
+      {
+        "url": "https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/energy-code-support-center-4-1",
+        "title": "2025 Single Family Cool Roofs - FAQs",
+        "score": 0.01461567,
+        "content": "# General Information\n- Keep the building cooler\n- Increase occupant comfort\n- Lower energy costs\n- Last longer than conventional roofs\n- Reduce roof and attic temperatures\n- Reduce the need for air conditioning\n- Contribute to greenhouse gas reduction goals with lower energy demand\n- Comply with building energy codes and green energy programs [...] \nWhen applicable, projects must meet either performance or prescriptive compliance options. The performance approach requires using approved compliance software where energy trade-offs are allowed to bring the whole building into compliance with the Energy Code. The prescriptive approach has predefined efficiency requirements for each building component that must be met to comply. [...] \n## Exception 1: Building-Integrated Solar Systems\nException 3 to Section 150.2(a): Space-conditioning system. When heating or cooling will be extended to an addition from the existing system(s), the existing heating and cooling equipment need not comply with Part 6. The heating system capacity must be adequate to meet the minimum requirements of CRC 303.10.",
+        "raw_content": null,
+        "id": "7d0fdf-08"
+      },
+      {
+        "url": "https://www.energy.ca.gov/filebrowser/download/10052?fid=10052",
+        "title": "Item_03d_Carbon_Free_Technologies_Oy_ada",
+        "score": 0.011331754,
+        "content": "# GRANT REQUEST FORM (GRF)\n## G. California Environmental Quality Act (CEQA) Compliance\n### CCR section number: None\nwill not impact an environmental resource of hazardous or critical concern where designated, precisely mapped, and officially adopted pursuant to law by federal, state, or local agencies; does not involve any cumulative impacts of successive projects of the same type in the same place that might be considered significant; does not involve unusual circumstances that might have a significant effect on the environment; will not result in damage to scenic resources within a highway officially [...] \n## I. Subcontractors\n|Subcontractor Legal Company Name|CEC Funds|Match Funds|\n|---|---|---|\n|The Regents of the University of California, on behalf of its|$ 480,000|$ 0|\n| Riverside campus | [...] \n## L. Budget Information\n|Funding Source|Funding Year of Appropriation|Budget List Number|Amount|\n|---|---|---|---|\n|EPIC|20-21|301.001H|$ 715,280|\n|EPIC|25-26|301.001M|$ 2,503,258|",
+        "raw_content": null,
+        "id": "5627e0-09"
       }
     ],
-    "response_time": 0.92,
+    "response_time": 0.59,
     "usage": {
       "credits": 1
     },
-    "request_id": "fd038b8d-cc02-43ed-b9f4-b326abf3ee16"
+    "request_id": "516fa99d-0d7d-4650-beda-078a31ecd87f"
   }
 }
