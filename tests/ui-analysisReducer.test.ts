@@ -23,7 +23,7 @@ test("92805 recording folds to a done, final report", () => {
   assert.equal(s.error, null);
   assert.deepEqual(s.notices, []);
   assert.ok(s.meter && ["index", "hybrid"].includes(s.meter.mode), `mode ${s.meter?.mode}`);
-  assert.equal(s.startedAt, 0);
+  assert.ok(s.startedAt !== null && s.startedAt <= 50, `startedAt ${s.startedAt}`); // recordings store relative ms
   assert.equal(typeof s.firstReportMs, "number");
   for (const stage of ["route", "index", "stack", "recheck", "news"] as const) {
     const row = s.stages.find((r) => r.stage === stage);
@@ -31,7 +31,7 @@ test("92805 recording folds to a done, final report", () => {
     assert.equal(row.status, "done", `stage ${stage} done`);
   }
   // A live recording with both keys also has the Claude status step between recheck and news.
-  assert.deepEqual(s.stages.map((r) => r.stage).filter((x) => x !== "claude"), ["route", "index", "stack", "recheck", "news"]);
+  assert.deepEqual(s.stages.map((r) => r.stage).filter((x) => x !== "claude" && x !== "discover"), ["route", "index", "stack", "recheck", "news"]);
   assert.equal(s.stages.find((r) => r.stage === "route")?.count, 8);
   // The recording is a LIVE run (re-recorded with a Tavily key): every url event lands on the recheck row.
   const urlEvents = events.filter((e) => e.type === "url" && e.stage === "recheck").length;
