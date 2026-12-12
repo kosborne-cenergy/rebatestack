@@ -1,0 +1,371 @@
+{
+  "built_at": "2026-12-12T21:41:19.986Z",
+  "sources": 3,
+  "programs": [
+    {
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "self_install_ok"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://www.ladwp.com/sites/default/files/2025-12/2025_FORMS_Attic%20Insulation_Application_11-13-25%20%281%29.pdf",
+        "documents": [
+          "paid itemized invoice",
+          "installation contract with licensed contractor (if not self-installed)",
+          "manufacturer's certificate of product rating",
+          "dated color photos of attic before and after",
+          "LADBS permit with finaled status"
+        ],
+        "window": "postmarked within 12 months of the purchase date (self-installed) or installation date (contractor installed)"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:41:19.986Z",
+      "program_id": "ladwp-airp-launch-special",
+      "name": "Roof & attic — LADWP Attic Insulation Rebate: launch-special extra per sq ft",
+      "agency": "LADWP",
+      "amount": {
+        "type": "per_unit",
+        "value": 0.25,
+        "unit": "sq ft"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "All program participants will continue to receive an extra $0.25 per square foot on qualified attic insulation.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Completed applications are accepted on a first-come, first-served basis.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Applicant must be an LADWP residential customer with an active electric account, or verified property owner",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Dwelling or property type must be one of the following: (a) detached single family home, (b) multi residential or attached home such as a duplex, (c)condo/townhome, or (d) apartment unit.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "The insulation materials must be installed by Applicant or a licensed contractor.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Attic Insulation Rebate Program applications must be completed and signed by the LADWP customer of record, or the verified property owner",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "AIRP rebates are limited to one (1) per residence  every fifteen (15) years.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/attic-insulation-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Extra on top of the base Attic Insulation Rebate ($0.50 per sq ft above R-19, $0.30 per sq ft at R-19 or below, per the page). The base rates are NOT in this index yet: lib/quoteCheck reads '$0.50' as not containing 0.5 and would null them (see report, 'Held'). Batt and roll only; projects purchased and installed on or after Sept 1, 2025; LADBS finaled permit required; rebate cannot exceed 80% of qualifying cost. Page bars a second rebate for the same product from another California utility program, including Energy Upgrade California Home Upgrade (no such record in our indexes). Per-sq-ft rate: shown, not a project total.",
+      "source_id": "ladwp"
+    },
+    {
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:41:19.986Z",
+      "program_id": "rpu-weatherization-whole-house-fan",
+      "name": "Roof & attic — RPU Weatherization Rebate: whole house fan",
+      "agency": "Riverside Public Utilities",
+      "amount": {
+        "type": "fixed",
+        "value": 100,
+        "unit": "fan"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| Whole house fan | Installation will not count towards purchase price | $100 (limit 1) |",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        }
+      ],
+      "notes": "Limit 1. Installation cost does not count toward the purchase price. Page sets no housing-type limit; listed for single-family and multifamily on the page's own customer-eligibility line. Status left unknown: the page's line describes who may apply, not whether applications are open (the page says the program is subject to fund availability).",
+      "source_id": "riverside-pu"
+    },
+    {
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:41:19.986Z",
+      "program_id": "rpu-weatherization-solar-attic-fan",
+      "name": "Roof & attic — RPU Weatherization Rebate: solar-powered attic fan",
+      "agency": "Riverside Public Utilities",
+      "amount": {
+        "type": "per_unit",
+        "value": 100,
+        "unit": "fan",
+        "cap": 200
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| Solar-powered attic fan | Installation will not count toward purchase price | $100 (limit 2) |",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        }
+      ],
+      "notes": "$100 per fan, limit 2 (cap $200 = 2 x $100). Installation cost does not count toward the purchase price. Page sets no housing-type limit; listed for single-family and multifamily on the page's own customer-eligibility line. Status left unknown: the page's line describes who may apply, not whether applications are open (the page says the program is subject to fund availability).",
+      "source_id": "riverside-pu"
+    },
+    {
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.gov/utilities/sites/riversideca.gov.utilities/files/RPU_Residential%20Rebates_Form_EnglishSpanish_2026_FIllable%20(1).pdf",
+        "documents": [
+          "signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:41:19.986Z",
+      "program_id": "rpu-weatherization-electric-attic-fan",
+      "name": "Roof & attic — RPU Weatherization Rebate: electric attic vent fan",
+      "agency": "Riverside Public Utilities",
+      "amount": {
+        "type": "per_unit",
+        "value": 50,
+        "unit": "fan",
+        "cap": 100
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| Electric attic vent fan | Installation will not count toward purchase price | $50 (limit 2) |",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The program is open to all RPU residential electric customers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/energy-rebates/weatherization",
+          "verified": true
+        }
+      ],
+      "notes": "$50 per fan, limit 2 (cap $100 = 2 x $50). Installation cost does not count toward the purchase price. Page sets no housing-type limit; listed for single-family and multifamily on the page's own customer-eligibility line. Status left unknown: the page's line describes who may apply, not whether applications are open (the page says the program is subject to fund availability).",
+      "source_id": "riverside-pu"
+    },
+    {
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://fes-prod-residential-offering.azurewebsites.net/account?clientKey=BayREN&program=BREASE&showheader=true",
+        "documents": [
+          "income documentation (verified at site visit)"
+        ]
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:41:19.986Z",
+      "program_id": "bayren-ease-home-weatherization",
+      "name": "Roof & attic — BayREN EASE Home: insulation, air sealing and duct sealing (income-qualified)",
+      "agency": "BayREN",
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "BayREN covers 80% of the cost for essential weatherization upgrades, including insulation and duct sealing.",
+          "url": "https://www.bayren.org/ease-home",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "then complete the application to schedule your complimentary site visit.",
+          "url": "https://www.bayren.org/ease-home",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Live in a single-family home (four or fewer units) built before 2010.",
+          "url": "https://www.bayren.org/ease-home",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Are a PG&E customer.",
+          "url": "https://www.bayren.org/ease-home",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Have a household income under or at 120% AMI.",
+          "url": "https://www.bayren.org/ease-home",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "all participants must use a BayREN partner contractor.",
+          "url": "https://www.bayren.org/ease-home",
+          "verified": true
+        }
+      ],
+      "notes": "Covers about 80% of the job (your co-pay is capped at 20%); the page says typical jobs run $5,000-$7,000, so no single dollar figure is counted in your total. Income-qualified tier only (household income at or under 120% AMI; PG&E customers in the nine BayREN counties). Customer co-pay is capped at 20% of the project cost; the page says average project scopes run $5,000 - $7,000, so the 80% share is roughly $4,000 - $5,600 on a typical job. The app values percent_cost against its assumed project cost, which may overstate this. Homes built before 2010, four or fewer units; condos, ADUs and 2-4 unit buildings must contact BayREN first. Status 'open' rests on the page's live apply instruction (house ruling RS-4 style).",
+      "source_id": "bayren"
+    }
+  ]
+}
