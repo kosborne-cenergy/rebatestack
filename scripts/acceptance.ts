@@ -152,6 +152,13 @@ function timing(test: string, r: RunResult, live: boolean) {
   const first = r.firstReportMs === null ? "none" : `${(r.firstReportMs / 1000).toFixed(1)} s`;
   console.log(`  time  total ${(r.ms / 1000).toFixed(1)} s · first report ${first} · ${r.events.length} events${r.bad.length ? ` · ${r.bad.length} unparseable` : ""}`);
   if (live) check(test, "live run under 25 s", r.ms <= LIVE_SLOW_MS, r.ms <= LIVE_SLOW_MS ? "" : `took ${(r.ms / 1000).toFixed(1)} s (WORKPLAN: cap /extract, parallelize news)`, true);
+  if (live) {
+    // A keyless server steps down to the index and still finishes fast; say so instead of passing "live" silently.
+    const m = [...r.events].reverse().find((e) => e.type === "meter");
+    const meter = m && m.type === "meter" ? m.meter : undefined;
+    const ranLive = !!meter && meter.mode !== "index" && !meter.stepped_down_reason;
+    check(test, "server actually ran live (credit meter)", ranLive, meter ? `meter mode ${meter.mode}${meter.stepped_down_reason ? `, stepped down: ${meter.stepped_down_reason}` : ""}, ${meter.run_credits} credits` : "no meter event", true);
+  }
 }
 
 function streamHealthy(test: string, r: RunResult) {
