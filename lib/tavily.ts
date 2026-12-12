@@ -119,8 +119,13 @@ async function post<T>(endpoint: Endpoint, body: Record<string, unknown>, timeou
     if (!res.ok) return { ok: false, error: `HTTP ${res.status}: ${text.slice(0, 200)}`, ms: ms() };
     const json = JSON.parse(text) as T & { usage?: Usage };
     if (fx === "record" && file) {
-      fs.mkdirSync(path.dirname(file), { recursive: true });
-      fs.writeFileSync(file, JSON.stringify({ endpoint, request: body, recorded_at: new Date().toISOString(), response: json }, null, 2) + "\n", "utf8");
+      // A failed fixture write (read-only filesystem) must not turn a good response into a failure.
+      try {
+        fs.mkdirSync(path.dirname(file), { recursive: true });
+        fs.writeFileSync(file, JSON.stringify({ endpoint, request: body, recorded_at: new Date().toISOString(), response: json }, null, 2) + "\n", "utf8");
+      } catch (err) {
+        console.warn(`[tavily] could not record fixture ${file}: ${String(err)}`);
+      }
     }
     return { ok: true, ...json, ms: ms() };
   } catch (e) {
