@@ -1,0 +1,638 @@
+{
+  "built_at": "2026-12-12T21:47:17.414Z",
+  "sources": 7,
+  "programs": [
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://www.pge.com/assets/pge/docs/save-energy-and-money/energy-savings-programs/esa-contractor-implementer-list.pdf"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "proof of household income (or proof of enrollment in a listed assistance program)"
+        ],
+        "portal_url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "pge-esa-no-cost",
+      "name": "Free upgrades — PG&E Energy Savings Assistance (ESA)",
+      "agency": "PG&E",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "source_id": "pge",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "With ESA, qualified customers can get home improvements for free.",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "quote": "Upgrade or repair heat pump water heaters, furnaces, lighting—even refrigerators. All at no charge.",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Participants must live in a house, mobile home or apartment that is at least five years old. Income must meet the following guidelines.",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Renters and homeowners can improve the comfort, health and safety of their homes with appliance upgrades and home repairs.",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Step 3: Apply online The online application only takes a few minutes to complete.",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "If you would like to speak to a program specialist, please call 1-800-933-9555",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "you’ll also need to provide proof of household income such as check stubs, social security, bank statements or other legal proof of income.",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "No. Work must be done by the subcontractors who are trained to work for the Energy Savings Assistance program.",
+          "url": "https://www.pge.com/en/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: PG&E's ESA page says qualified customers get home improvements for free (heat pump water heaters, furnaces, lighting, refrigerators). Home must be at least five years old; income limits valid through May 31, 2027. Serves renters as well as homeowners (owner listed here; renters out of scope). Furnace/water heater repair or replacement is for homeowners when PG&E finds the gas unit inoperable or unsafe; refrigerators must be 15+ years old. Work is done only by ESA-trained subcontractors. Multifamily buildings are served by the separate statewide ESA Multifamily Whole Building program (not indexed: no no-cost line on this page for it)."
+    },
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [],
+        "portal_url": "https://sce.dsmcentral.com/traksmart4/public/saml/login?sso-redirect-path=/html/pux/product/189755089/measure"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "sce-esa-no-cost",
+      "name": "Free upgrades — SCE Energy Savings Assistance (ESA)",
+      "agency": "Southern California Edison",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "source_id": "sce",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "Save Money and Energy with Appliances and More at No Cost to You",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "quote": "If you qualify, we will cover the cost, including installation by an authorized contractor.",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Reside in a single-family home or mobile home",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Residences with four (4) or fewer units are considered single-family homes. So, duplexes, triplexes, and fourplexes qualify.",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Whether you own or rent, you may be eligible to receive these upgrades for free:",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Apply Online You will need to log into My Account or Register for an account if you don’t have one.",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "You must be logged into your MyAccount to be redirected to the ESA application.",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Installation of appliances and services are conducted by approved contractors.",
+          "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: SCE says it will cover the cost, including installation by an authorized contractor (refrigerator, clothes washer, dishwasher, heat pump water heater, central AC/heat pump replacement, weatherization and more). Caveat on the same page: \"A co-payment may be required for some services.\" Single-family or mobile home; 1–4 unit buildings count as single-family. Serves renters too (renters may need the owner's written permission). Apply through SCE My Account."
+    },
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [],
+        "portal_url": "https://eecp.socalgas.com/OnlineApp/#enrollment/default?programId=333"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "socalgas-esa-no-cost",
+      "name": "Free upgrades — SoCalGas Energy Savings Assistance (ESA)",
+      "agency": "SoCalGas",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "source_id": "socalgas",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "Save money and energy with professional energy-saving home improvements at no cost to you.",
+          "url": "https://www.socalgas.com/save-money-and-energy/assistance-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Whether you are a renter or homeowner, you may be eligible to receive energy-saving home improvements.",
+          "url": "https://www.socalgas.com/save-money-and-energy/assistance-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Complete the online interest form, and a representative will contact you with more information about this program.",
+          "url": "https://www.socalgas.com/save-money-and-energy/assistance-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "To complete the form by phone, call 1-800-331-7593",
+          "url": "https://www.socalgas.com/save-money-and-energy/assistance-programs/energy-savings-assistance-program",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Home improvements are done from an authorized contractor at not cost through the Energy Savings Assistance Program.",
+          "url": "https://www.socalgas.com/save-money-and-energy/assistance-programs/energy-savings-assistance-program",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: SoCalGas says energy-saving home improvements come at no cost through an authorized contractor. Income limit for June 1, 2026 to May 31, 2027 or enrollment in a listed public assistance program. Serves renters as well as homeowners. The page sets no housing-type limit; listed for single-family and multifamily. Gas-appliance repair/replacement is for homeowners when the unit is inoperable or hazardous (page footnote)."
+    },
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "ESA Basic Plus: additional income documentation"
+        ],
+        "portal_url": "https://rhacustomerconnect.com/energy-savings-assistance-program/#CIF"
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "sdge-esa-no-cost",
+      "name": "Free upgrades — SDG&E Energy Savings Assistance (ESA)",
+      "agency": "SDG&E",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "source_id": "sdge",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "Whether you rent or own, the Energy Savings Assistance (ESA) program can provide no-cost energy-efficient home improvements that save you money and make your home more comfortable.",
+          "url": "https://www.sdge.com/esa",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Maximum combined annual income is the total income of all persons living in your single-family home, condo, apartment or mobile home.",
+          "url": "https://www.sdge.com/esa",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Apply for the ESA Program to receive no-cost home energy upgrades.",
+          "url": "https://www.sdge.com/esa",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Call our authorized outreach and assessment contractors, Richard Heath & Associates (RHA), at 1-619-387-4757 or 1-866-597-0597.",
+          "url": "https://www.sdge.com/esa",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: SDG&E's ESA provides no-cost energy-efficient home improvements to renters and owners. Two service tiers: ESA Basic (self-certify) and ESA Basic Plus (extra income documentation). Caveat on the same page: \"a co-pay may be required for landlords who own appliances and pay tenant utility bills.\" Existing appliances must meet age requirements. Housing types from the page's income footnote: single-family home, condo, apartment or mobile home."
+    },
+    {
+      "amount": {
+        "type": "up_to",
+        "value": 25000,
+        "unit": "home"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "property owner authorization form (renters)"
+        ]
+      },
+      "cannot_combine_with": [
+        "sdge-esa-no-cost"
+      ],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "sdge-esa-whole-home",
+      "name": "Free upgrades — SDG&E ESA Whole Home pilot",
+      "agency": "SDG&E",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "source_id": "sdge",
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Qualified homeowners and renters may receive energy-saving upgrades valued at up to $25,000 at zero cost.",
+          "url": "https://www.sdge.com/residential/pay-bill/get-payment-bill-assistance/assistance-programs/energy-savings-assistance-whole-home-program",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "quote": "You may receive these upgrades at no cost if you meet eligibility requirements. The program covers all equipment and installation costs.",
+          "url": "https://www.sdge.com/residential/pay-bill/get-payment-bill-assistance/assistance-programs/energy-savings-assistance-whole-home-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be a homeowner or renter living in a mobile or single-family home",
+          "url": "https://www.sdge.com/residential/pay-bill/get-payment-bill-assistance/assistance-programs/energy-savings-assistance-whole-home-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Call MAROMA Energy at 619-848-7324",
+          "url": "https://www.sdge.com/residential/pay-bill/get-payment-bill-assistance/assistance-programs/energy-savings-assistance-whole-home-program",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: upgrades valued at up to $25,000 at zero cost; the program covers all equipment and installation. Pilot limited to 250 customers by income, energy savings and ZIP code. Status left unknown: the page carries no open/closed line, and SCE's page reports that D.26-07-007 sunsets the (SCE/SoCalGas) ESA Whole Home pilot at the end of 2026 — confirm with SDG&E before counting. Alternative to standard SDG&E ESA (the page refers customers who do not qualify to standard ESA), so the two are not stacked. The $25,000 is a value of upgrades, not cash to the household."
+    },
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "csd-liwp-farmworker-housing",
+      "name": "Free upgrades — CSD Low-Income Weatherization Program (LIWP) Farmworker Housing",
+      "agency": "California Department of Community Services and Development",
+      "level": "state",
+      "goal": "smb_efficiency",
+      "source_id": "csd",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "The LIWP Farmworker Housing Component provides no-cost rooftop solar PV systems and energy efficiency upgrades to low-income farmworker households to reduce greenhouse gas emissions and lower energy costs for participants.",
+          "url": "https://www.csd.ca.gov/Pages/Low-Income-Weatherization-Program.aspx",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "quote": "provides low-income households with solar photovoltaic (PV) systems and energy efficiency upgrades at no cost to residents.",
+          "url": "https://www.csd.ca.gov/Pages/Low-Income-Weatherization-Program.aspx",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "generating clean renewable energy for low-income single-family households and multi-family affordable housing.",
+          "url": "https://www.csd.ca.gov/Pages/Low-Income-Weatherization-Program.aspx",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: LIWP provides rooftop solar PV and energy efficiency upgrades at no cost to low-income farmworker households. Farmworker households only. Statewide (CSD), delivered by regional administrators; the page names no application step or phone number, so none is given. Owner vs renter is not stated on the page; single-family from LIWP's own single-family/multifamily line. Status unknown: no open/closed line on the page."
+    },
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "csd-liwp-multifamily",
+      "name": "Free upgrades — CSD LIWP Multi-Family Energy Efficiency and Renewables",
+      "agency": "California Department of Community Services and Development",
+      "level": "state",
+      "goal": "smb_efficiency",
+      "source_id": "csd",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "funding energy efficiency upgrades and rooftop solar photovoltaic (PV) systems at no cost to low-income households, with a focus on farmworker housing and multi-family affordable housing.",
+          "url": "https://www.csd.ca.gov/programs",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "provides technical assistance and incentives for the installation of energy efficiency measures and solar photovoltaic systems in low-income multi-family dwellings serving priority populations.",
+          "url": "https://www.csd.ca.gov/Pages/Multi-Family-Energy-Efficiency-and-Renewables.aspx",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "with assistance and incentive payments available to property owners for agreed-upon scopes of work.",
+          "url": "https://www.csd.ca.gov/Pages/Multi-Family-Energy-Efficiency-and-Renewables.aspx",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: CSD funds efficiency upgrades and rooftop solar at no cost to low-income households in multi-family affordable housing. For the building OWNER this is technical assistance plus incentive payments for an agreed scope of work, run statewide by the Association for Energy Affordability (AEA); the page gives no per-unit dollar figure. Status unknown: no open/closed line on the page."
+    },
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "consent form (renters: landlord-completed)"
+        ]
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "smud-energy-saver-bundle",
+      "name": "Free upgrades — SMUD Energy Saver Bundle (income-eligible)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "source_id": "smud",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "a SMUD Energy Specialist will walk you through personalized tips to conserve energy and determine if you qualify for free measures to make your home more energy efficient.",
+          "url": "https://smud.org/EnergySaverBundles",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "quote": "eligible customers qualify for SMUD's Energy Saver Bundle, which is a no-cost in-person energy evaluation of your home.",
+          "url": "https://www.smud.org/lowincome",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "If you're enrolled in or qualify for SMUD’s Energy Assistance Program Rate (EAPR), you already qualify.",
+          "url": "https://smud.org/EnergySaverBundles",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Schedule an appointment with a SMUD Energy Specialist.",
+          "url": "https://smud.org/EnergySaverBundles",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Call: 1-916-732-5659",
+          "url": "https://smud.org/EnergySaverBundles",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Once a need is determined, our contractors will contact you to schedule an in-house appointment",
+          "url": "https://smud.org/EnergySaverBundles",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: a no-cost home energy assessment, then free efficiency measures where a need is found (EAPR-eligible SMUD customers). The page also says all customers are eligible for an ENERGY STAR refrigerator exchange when the current refrigerator is 10+ years old. Homeowners and renters (renters need the landlord's consent form). The page sets no housing-type limit; listed for single-family and multifamily."
+    },
+    {
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "indexed_at": "2026-12-12T21:47:17.414Z",
+      "program_id": "somah-multifamily-solar",
+      "name": "Free upgrades — SOMAH (Solar on Multifamily Affordable Housing)",
+      "agency": "SOMAH Program (CPUC)",
+      "level": "program_administrator",
+      "goal": "solar_battery",
+      "source_id": "somah",
+      "evidence": [
+        {
+          "field": "benefit",
+          "quote": "SOMAH provides you with no-cost, whole-building technical assistance (TA) and support services focused on solar PV design, financial assistance and energy efficiency and coordination with other energy-related programs.",
+          "url": "https://calsomah.org/program-overview-requirements",
+          "verified": true
+        },
+        {
+          "field": "benefit",
+          "quote": "California's SOMAH Program provides financial incentives to all qualified affordable multifamily apartment homes to aid in solar installation costs.",
+          "url": "https://calsomah.org/program-overview-requirements",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be deed-restricted low-income residential rental housing, including but not limited to manufactured and mobile home properties",
+          "url": "https://calsomah.org/program-overview-requirements",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Have at least five units",
+          "url": "https://calsomah.org/program-overview-requirements",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "the program has paused new integrated storage incentive reservations in PG&E and SDG&E service territories until further notice.",
+          "url": "https://calsomah.org",
+          "verified": true
+        }
+      ],
+      "notes": "No cost to eligible households: SOMAH's whole-building technical assistance is no-cost to the property owner; the solar install itself gets a SOMAH financial incentive toward its cost (not a free system), and tenants get bill credits. Incentive per-watt amount not read in this pass, so no dollar figure. Owners of deed-restricted low-income rentals with 5+ separately metered units in PG&E, SCE, SDG&E, Pacific Power or Liberty territory. Storage incentives are waitlisted in PG&E and SDG&E territory; solar status not stated, so status unknown."
+    }
+  ]
+}
