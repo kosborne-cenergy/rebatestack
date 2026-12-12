@@ -2,8 +2,8 @@
   "id": "3c-ren",
   "domain": "3c-ren.org",
   "root": "https://3c-ren.org",
-  "mapped_at": "2026-12-12T19:43:52.949Z",
-  "credits": 0,
+  "mapped_at": "2026-12-12T20:16:58.016Z",
+  "credits": 1,
   "mapped": 3,
   "limit": 20,
   "pages": [
@@ -13,7 +13,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:52.949Z",
-      "last_seen": "2026-12-12T19:43:52.949Z"
+      "last_seen": "2026-12-12T20:16:58.016Z"
     },
     {
       "url": "https://www.3c-ren.org/contractor-overview",
@@ -21,7 +21,7 @@
         "contractor"
       ],
       "first_seen": "2026-12-12T19:43:52.949Z",
-      "last_seen": "2026-12-12T19:43:52.949Z"
+      "last_seen": "2026-12-12T20:16:58.016Z"
     },
     {
       "url": "https://www.3c-ren.org/contractor-participation",
@@ -29,7 +29,7 @@
         "contractor"
       ],
       "first_seen": "2026-12-12T19:43:52.949Z",
-      "last_seen": "2026-12-12T19:43:52.949Z"
+      "last_seen": "2026-12-12T20:16:58.016Z"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "usda-reap",
   "domain": "rd.usda.gov",
   "root": "https://rd.usda.gov",
-  "mapped_at": "2026-12-12T19:43:41.561Z",
+  "mapped_at": "2026-12-12T20:16:45.621Z",
   "credits": 2,
   "mapped": 20,
   "limit": 20,
@@ -13,7 +13,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/success-stories",
@@ -21,7 +21,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/federal-funding-opportunities",
@@ -29,7 +29,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/news-releases",
@@ -37,7 +37,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/programs-services/energy-programs/biorefinery-renewable-chemical-and-biobased-product-manufacturing-program",
@@ -61,7 +61,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/success-stories/re-building-wastewater-treatment-facility-rural-montana",
@@ -77,7 +77,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/news-release/usda-rural-development-invests-new-wheeler-county-facility-foster-education-community-work-oregon",
@@ -85,7 +85,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/news-release/oregon-fertilizer-plant-gets-boost-usda",
@@ -93,7 +93,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/success-stories/cheesemaking-distilling-spirits-usda-loan-helps-minnesota-creamery-venture-new-industry",
@@ -125,7 +125,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/success-stories/ohio-feed-mill-modernizes-usda-lending-partnership",
@@ -141,7 +141,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/success-stories/transforming-lives-quality-healthcare-services-rural-alabama",
@@ -149,7 +149,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/newsroom/news-release/usda-rural-development-tennessee-announces-nearly-450000-invested-local-meat-processer",
@@ -157,7 +157,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
     },
     {
       "url": "https://rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans",
@@ -165,7 +165,63 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:43:41.561Z",
-      "last_seen": "2026-12-12T19:43:41.561Z"
+      "last_seen": "2026-12-12T20:16:45.621Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/northwest-illinois-cooperative-drives-stronger-connections-stronger-communities",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:16:45.621Z",
+      "last_seen": "2026-12-12T20:16:45.621Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/helping-business-grow-start",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:16:45.621Z",
+      "last_seen": "2026-12-12T20:16:45.621Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/news-release/usda-invests-748322-expand-educational-opportunities-san-isidro-texas",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:16:45.621Z",
+      "last_seen": "2026-12-12T20:16:45.621Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/usda-partners-rural-electric-cooperative-support-nebraska-potato-company-expansion",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:16:45.621Z",
+      "last_seen": "2026-12-12T20:16:45.621Z"
+    },
+    {
+      "url": "https://rd.usda.gov/programs-services/energy-programs/advanced-biofuel-payment-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:45.621Z",
+      "last_seen": "2026-12-12T20:16:45.621Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/home-family-finds-their-forever-home-calais-maine",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:16:45.621Z",
+      "last_seen": "2026-12-12T20:16:45.621Z"
+    },
+    {
+      "url": "https://rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-energy-audit-renewable-energy-development-assistance-grants",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:45.621Z",
+      "last_seen": "2026-12-12T20:16:45.621Z"
     }
   ]
 }

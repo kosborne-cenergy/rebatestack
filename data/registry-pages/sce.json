@@ -2,9 +2,9 @@
   "id": "sce",
   "domain": "sce.com",
   "root": "https://www.sce.com",
-  "mapped_at": "2026-12-12T19:44:19.784Z",
-  "credits": 0,
-  "mapped": 0,
+  "mapped_at": "2026-12-12T20:17:28.682Z",
+  "credits": 2,
+  "mapped": 20,
   "limit": 20,
   "pages": [
     {
@@ -13,7 +13,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:19.784Z",
-      "last_seen": "2026-12-12T19:44:19.784Z"
+      "last_seen": "2026-12-12T20:17:28.682Z"
     },
     {
       "url": "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program",
@@ -21,7 +21,146 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:19.784Z",
-      "last_seen": "2026-12-12T19:44:19.784Z"
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/terms-conditions/energy-savings-assistance-program-terms-conditions",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/save-money/savings-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/save-money/rebates-financial-assistance",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/save-money/savings-programs/enroll-in-savings-programs",
+      "kinds": [
+        "program",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/save-money/rebates-financial-assistance/bill-assistance-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/save-money/rebates-financial-assistance/rebates-sce-marketplace",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/business/savings-incentives/summer-discount-plan",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/save-money/savings-programs/ways-to-save-at-home",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/business/save-costs-energy/enroll-in-cost-savings-programs",
+      "kinds": [
+        "program",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/business/save-costs-energy/savings-strategies",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/clean-energy-efficiency/solar-generating-your-own-power/billing-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/business/save-costs-energy/savings-by-business-type",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/business/savings-incentives/third-party-energy-efficiency-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/business/save-costs-energy/enroll-in-cost-savings-programs/summer-discount-plan",
+      "kinds": [
+        "program",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/clean-energy-efficiency/solar-generating-your-own-power/billing-incentives/self-generation-incentive",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
+    },
+    {
+      "url": "https://www.sce.com/save-money/savings-programs/ways-to-save-at-home/home-business-area-network",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:28.682Z",
+      "last_seen": "2026-12-12T20:17:28.682Z"
     }
   ]
 }

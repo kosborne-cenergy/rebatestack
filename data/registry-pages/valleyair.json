@@ -2,7 +2,7 @@
   "id": "valleyair",
   "domain": "valleyair.org",
   "root": "https://valleyair.org",
-  "mapped_at": "2026-12-12T19:44:29.085Z",
+  "mapped_at": "2026-12-12T20:17:35.078Z",
   "credits": 2,
   "mapped": 20,
   "limit": 20,
@@ -13,7 +13,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants",
@@ -21,7 +21,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/locomotive-program",
@@ -53,7 +53,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/clean-green-yard-machines-commercial",
@@ -69,7 +69,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/fireplace-and-woodstove-change-out",
@@ -77,7 +77,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/low-dust-nut-harvester-replacement-program",
@@ -101,7 +101,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/clean-green-yard-machines-residential",
@@ -109,7 +109,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/alternative-fuel-vehicle-mechanic-training",
@@ -125,7 +125,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/drive-clean-in-the-san-joaquin",
@@ -133,7 +133,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
-      "last_seen": "2026-12-12T19:44:29.085Z"
+      "last_seen": "2026-12-12T20:17:35.078Z"
     },
     {
       "url": "https://valleyair.org/grants/plug-in-electric-vehicle-resources-center",
@@ -166,6 +166,94 @@
       ],
       "first_seen": "2026-12-12T19:44:29.085Z",
       "last_seen": "2026-12-12T19:44:29.085Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/public-benefit-grant-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/zero-emission-ag-utility-terrain-vehicle-utv",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/e-mobility-commerce",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/charge-up",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/bike-paths",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/clean-vehicle-fueling-infrastructure-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/zero-emission-landscaping-equipment-voucher-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/zero-emission-school-bus-replacement-incentive-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/public-transportation-subsidy-and-park-ride-lots",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/grants/off-road-replacement",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
+    },
+    {
+      "url": "https://valleyair.org/news-outreach-and-education/youth-resources",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:17:35.078Z",
+      "last_seen": "2026-12-12T20:17:35.078Z"
     }
   ]
 }

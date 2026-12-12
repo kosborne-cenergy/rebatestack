@@ -2,7 +2,7 @@
   "id": "la-county",
   "domain": "lacounty.gov",
   "root": "https://lacounty.gov",
-  "mapped_at": "2026-12-12T19:44:02.242Z",
+  "mapped_at": "2026-12-12T20:17:09.047Z",
   "credits": 2,
   "mapped": 20,
   "limit": 20,
@@ -13,7 +13,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/text-to-subscribe",
@@ -21,7 +21,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/factcheck",
@@ -29,7 +29,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/latest-news",
@@ -37,7 +37,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information",
@@ -45,7 +45,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/featured-content",
@@ -53,7 +53,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information/social-media",
@@ -61,7 +61,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/featured-content/la-county-close-up",
@@ -69,7 +69,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information/los-angeles-county-claims-board",
@@ -85,7 +85,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/featured-content/featured-videos",
@@ -93,7 +93,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information/public-information-officers",
@@ -101,7 +101,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information/public-information-and-records",
@@ -109,7 +109,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/featured-content/meet-the-fleet",
@@ -117,7 +117,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/featured-content/el-condado-contigo",
@@ -125,7 +125,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information/la-county-cities",
@@ -133,7 +133,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information/guide-to-county-services",
@@ -141,7 +141,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/public-information/public-records-request-contacts",
@@ -149,7 +149,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/latest-news/news-releases",
@@ -157,7 +157,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
     },
     {
       "url": "https://lacounty.gov/newsroom/featured-content/art-zone",
@@ -165,7 +165,15 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:02.242Z",
-      "last_seen": "2026-12-12T19:44:02.242Z"
+      "last_seen": "2026-12-12T20:17:09.047Z"
+    },
+    {
+      "url": "https://lacounty.gov/newsroom/public-information/county-social-media-directory",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:17:09.047Z",
+      "last_seen": "2026-12-12T20:17:09.047Z"
     }
   ]
 }

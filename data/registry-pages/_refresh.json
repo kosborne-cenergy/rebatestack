@@ -1,17 +1,149 @@
 {
-  "refreshed_at": "2026-12-12T19:45:06.818Z",
-  "credits": 6,
+  "refreshed_at": "2026-12-12T20:17:43.801Z",
+  "credits": 34,
   "limit": 20,
   "ok": [
     {
-      "id": "tech-clean-ca",
-      "pages": 29,
+      "id": "irs-energy-credits",
+      "pages": 2,
+      "mapped": 1,
+      "credits": 0
+    },
+    {
+      "id": "doe-home-rebates",
+      "pages": 0,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "usda-reap",
+      "pages": 27,
       "mapped": 20,
       "credits": 2
     },
     {
-      "id": "socalgas",
+      "id": "cpuc",
+      "pages": 0,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "cec",
+      "pages": 26,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "tech-clean-ca",
+      "pages": 39,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "carb",
+      "pages": 27,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "energy-upgrade-ca",
+      "pages": 0,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "golden-state-rebates",
+      "pages": 0,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "socalren",
+      "pages": 20,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "bayren",
       "pages": 25,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "3c-ren",
+      "pages": 3,
+      "mapped": 3,
+      "credits": 1
+    },
+    {
+      "id": "la-county",
+      "pages": 21,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "orange-county",
+      "pages": 16,
+      "mapped": 16,
+      "credits": 2
+    },
+    {
+      "id": "sacramento-county",
+      "pages": 0,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "city-los-angeles",
+      "pages": 21,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "city-irvine",
+      "pages": 25,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "city-anaheim",
+      "pages": 0,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "city-sacramento",
+      "pages": 21,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "sf-environment",
+      "pages": 3,
+      "mapped": 4,
+      "credits": 1
+    },
+    {
+      "id": "pge",
+      "pages": 0,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "sce",
+      "pages": 21,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "sdge",
+      "pages": 7,
+      "mapped": 9,
+      "credits": 1
+    },
+    {
+      "id": "socalgas",
+      "pages": 29,
       "mapped": 20,
       "credits": 2
     },
@@ -20,165 +152,816 @@
       "pages": 20,
       "mapped": 20,
       "credits": 2
+    },
+    {
+      "id": "smud",
+      "pages": 25,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "anaheim-pu",
+      "pages": 3,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "scaqmd",
+      "pages": 6,
+      "mapped": 0,
+      "credits": 0
+    },
+    {
+      "id": "baaqmd",
+      "pages": 2,
+      "mapped": 2,
+      "credits": 1
+    },
+    {
+      "id": "valleyair",
+      "pages": 31,
+      "mapped": 20,
+      "credits": 2
+    },
+    {
+      "id": "sacmetro-aqmd",
+      "pages": 1,
+      "mapped": 0,
+      "credits": 0
     }
   ],
   "failed": [],
   "changes": [
     {
-      "id": "tech-clean-ca",
-      "previous_at": "2026-12-12T19:43:53.849Z",
+      "id": "usda-reap",
+      "previous_at": "2026-12-12T19:43:41.561Z",
       "added": [
         {
-          "url": "https://techcleanca.com/about/news/tech-clean-california-multifamily-incentives-reservation-deadline-extended",
+          "url": "https://rd.usda.gov/newsroom/success-stories/northwest-illinois-cooperative-drives-stronger-connections-stronger-communities",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:45.621Z",
+          "last_seen": "2026-12-12T20:16:45.621Z"
+        },
+        {
+          "url": "https://rd.usda.gov/newsroom/success-stories/helping-business-grow-start",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:45.621Z",
+          "last_seen": "2026-12-12T20:16:45.621Z"
+        },
+        {
+          "url": "https://rd.usda.gov/newsroom/news-release/usda-invests-748322-expand-educational-opportunities-san-isidro-texas",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:45.621Z",
+          "last_seen": "2026-12-12T20:16:45.621Z"
+        },
+        {
+          "url": "https://rd.usda.gov/newsroom/success-stories/usda-partners-rural-electric-cooperative-support-nebraska-potato-company-expansion",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:45.621Z",
+          "last_seen": "2026-12-12T20:16:45.621Z"
+        },
+        {
+          "url": "https://rd.usda.gov/programs-services/energy-programs/advanced-biofuel-payment-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:45.621Z",
+          "last_seen": "2026-12-12T20:16:45.621Z"
+        },
+        {
+          "url": "https://rd.usda.gov/newsroom/success-stories/home-family-finds-their-forever-home-calais-maine",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:45.621Z",
+          "last_seen": "2026-12-12T20:16:45.621Z"
+        },
+        {
+          "url": "https://rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-energy-audit-renewable-energy-development-assistance-grants",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:45.621Z",
+          "last_seen": "2026-12-12T20:16:45.621Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "cec",
+      "previous_at": "2026-12-12T19:43:41.306Z",
+      "added": [
+        {
+          "url": "https://www.energy.ca.gov/publications/2023/distributed-electricity-backup-assets-deba-program-guidelines-first-edition",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:46.580Z",
+          "last_seen": "2026-12-12T20:16:46.580Z"
+        },
+        {
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/renewable-energy-agriculture-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:46.580Z",
+          "last_seen": "2026-12-12T20:16:46.580Z"
+        },
+        {
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/enforcement-case-settlements",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:46.580Z",
+          "last_seen": "2026-12-12T20:16:46.580Z"
+        },
+        {
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/community-energy-reliability-and-resilience-investment-cerri-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:46.580Z",
+          "last_seen": "2026-12-12T20:16:46.580Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "tech-clean-ca",
+      "previous_at": "2026-12-12T19:45:06.813Z",
+      "added": [
+        {
+          "url": "https://techcleanca.com/about/news/tech-clean-california-releases-annual-report-covering-third-year-market-transformation-results",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/documents/5812/ContractorProjectData_2026-11-10.xlsx",
+          "kinds": [
+            "contractor"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/2023-news-archive",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/claim-submission-timeline-for-heehra-single-family-rebate-reservations-approved-on-or-after-november-25-2025",
           "kinds": [
             "program",
             "announcement"
           ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
         },
         {
-          "url": "https://techcleanca.com/documents/5796/San_Fernando_Valley_Incentive_Steps_Flyer_v261012.pdf",
+          "url": "https://techcleanca.com/about/news/heat-pump-ready-training-californias-clean-energy-workforce",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/2022-news-archive",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/electrifying-mobile-homes-a-model-for-equity-at-scale",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/tech-clean-california-holds-san-fernando-valley-community-based-organization-training-kickoff",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/electric-panel-education-for-electrification-upgrades-now-available",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        },
+        {
+          "url": "https://techcleanca.com/about/news/get-your-students-heat-pump-ready-registration-opens-february-2",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:56.948Z",
+          "last_seen": "2026-12-12T20:16:56.948Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "carb",
+      "previous_at": "2026-12-12T19:43:39.681Z",
+      "added": [
+        {
+          "url": "https://ww2.arb.ca.gov/our-work/programs/emergency-backup-generators",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
+          "first_seen": "2026-12-12T20:16:44.414Z",
+          "last_seen": "2026-12-12T20:16:44.414Z"
         },
         {
-          "url": "https://techcleanca.com/about/news/heehra-rebates-for-single-family-homes-in-central-and-southern-regions-fully-reserved-as-of-january-7-2026",
+          "url": "https://ww2.arb.ca.gov/our-work/programs/advanced-clean-trucks",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:44.414Z",
+          "last_seen": "2026-12-12T20:16:44.414Z"
+        },
+        {
+          "url": "https://ww2.arb.ca.gov/our-work/programs/carl-moyer-program-state-reserve",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:44.414Z",
+          "last_seen": "2026-12-12T20:16:44.414Z"
+        },
+        {
+          "url": "https://ww2.arb.ca.gov/resources/documents/annual-performance-goals-enhanced-fleet-modernization-program-and-clean-cars-4",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:44.414Z",
+          "last_seen": "2026-12-12T20:16:44.414Z"
+        },
+        {
+          "url": "https://ww2.arb.ca.gov/our-work/programs/truck-loan-assistance-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:44.414Z",
+          "last_seen": "2026-12-12T20:16:44.414Z"
+        },
+        {
+          "url": "https://ww2.arb.ca.gov/our-work/programs/portable-equipment-registration-program-perp",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:44.414Z",
+          "last_seen": "2026-12-12T20:16:44.414Z"
+        },
+        {
+          "url": "https://ww2.arb.ca.gov/our-work/programs/use-road-diesel-fueled-fleets-regulation",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:44.414Z",
+          "last_seen": "2026-12-12T20:16:44.414Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "bayren",
+      "previous_at": "2026-12-12T19:43:47.458Z",
+      "added": [
+        {
+          "url": "https://bayren.org/news/bayren-launches-second-cohort-help-local-governments-decarbonize-public-buildings-building",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:16:52.893Z",
+          "last_seen": "2026-12-12T20:16:52.893Z"
+        },
+        {
+          "url": "https://bayren.org/programs-rebates/bambe-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:52.893Z",
+          "last_seen": "2026-12-12T20:16:52.893Z"
+        },
+        {
+          "url": "https://bayren.org/homeowners/income-qualified-programs",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:52.893Z",
+          "last_seen": "2026-12-12T20:16:52.893Z"
+        },
+        {
+          "url": "https://bayren.org/energy-roadmapping/energy-roadmapping-technical-assistance-application-form",
+          "kinds": [
+            "contractor"
+          ],
+          "first_seen": "2026-12-12T20:16:52.893Z",
+          "last_seen": "2026-12-12T20:16:52.893Z"
+        },
+        {
+          "url": "https://bayren.org/homeowners/your-home-energy-score-hes-rebate",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:16:52.893Z",
+          "last_seen": "2026-12-12T20:16:52.893Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "la-county",
+      "previous_at": "2026-12-12T19:44:02.242Z",
+      "added": [
+        {
+          "url": "https://lacounty.gov/newsroom/public-information/county-social-media-directory",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:17:09.047Z",
+          "last_seen": "2026-12-12T20:17:09.047Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "city-los-angeles",
+      "previous_at": "2026-12-12T19:43:58.403Z",
+      "added": [
+        {
+          "url": "https://lacity.gov/news/first-look-inside-lucas-museum-narrative-art",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:17:01.401Z",
+          "last_seen": "2026-12-12T20:17:01.401Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "city-irvine",
+      "previous_at": "2026-12-12T19:44:13.506Z",
+      "added": [
+        {
+          "url": "https://cityofirvine.org/sustainability-division/zero-waste-restaurants-and-food-services",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:16.075Z",
+          "last_seen": "2026-12-12T20:17:16.075Z"
+        },
+        {
+          "url": "https://cityofirvine.org/sustainability-division/city-programs-and-resources",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:16.075Z",
+          "last_seen": "2026-12-12T20:17:16.075Z"
+        },
+        {
+          "url": "https://cityofirvine.org/sustainability/contact-sustainability",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:16.075Z",
+          "last_seen": "2026-12-12T20:17:16.075Z"
+        },
+        {
+          "url": "https://cityofirvine.org/sustainability-division/foodware-calculator",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:16.075Z",
+          "last_seen": "2026-12-12T20:17:16.075Z"
+        },
+        {
+          "url": "https://cityofirvine.org/environmental-programs/zero-waste-contractors-and-developers",
+          "kinds": [
+            "contractor"
+          ],
+          "first_seen": "2026-12-12T20:17:16.075Z",
+          "last_seen": "2026-12-12T20:17:16.075Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "city-sacramento",
+      "previous_at": "2026-12-12T19:44:33.071Z",
+      "added": [
+        {
+          "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:32.148Z",
+          "last_seen": "2026-12-12T20:17:32.148Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "sce",
+      "previous_at": "2026-12-12T19:44:19.784Z",
+      "added": [
+        {
+          "url": "https://www.sce.com/terms-conditions/energy-savings-assistance-program-terms-conditions",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/save-money/savings-programs",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/save-money/rebates-financial-assistance",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/hmn/save-money/savings-programs",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/save-money/savings-programs/enroll-in-savings-programs",
           "kinds": [
             "program",
-            "announcement"
+            "contractor"
           ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
         },
         {
-          "url": "https://techcleanca.com/incentives/multifamily-information/enhanced-support-pathway-incentives",
+          "url": "https://www.sce.com/clean-energy-efficiency/electric-vehicles/rebates-rates",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
         },
         {
-          "url": "https://techcleanca.com/incentives/sanfernandovalley/san-fernando-valley-residential-customers",
+          "url": "https://www.sce.com/save-money/rebates-financial-assistance/bill-assistance-programs",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
         },
         {
-          "url": "https://techcleanca.com/about/news/tech-clean-california-announces-2026-quick-start-grant-recipients",
-          "kinds": [
-            "announcement"
-          ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
-        },
-        {
-          "url": "https://techcleanca.com/documents/5599/HEEHRA_MF_Rebates_and_Incentives_Flyer_v250430_ES-US.pdf",
+          "url": "https://www.sce.com/save-money/rebates-financial-assistance/rebates-sce-marketplace",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
         },
         {
-          "url": "https://techcleanca.com/documents/5594/HEEHRA_MF_Rebates_and_Incentives_Flyer_v250430_ZH-CN.pdf",
+          "url": "https://www.sce.com/business/savings-incentives/summer-discount-plan",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:45:06.813Z",
-          "last_seen": "2026-12-12T19:45:06.813Z"
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/save-money/savings-programs/ways-to-save-at-home",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/business/save-costs-energy/enroll-in-cost-savings-programs",
+          "kinds": [
+            "program",
+            "contractor"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/business/save-costs-energy/savings-strategies",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/clean-energy-efficiency/solar-generating-your-own-power/billing-incentives",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/business/save-costs-energy/savings-by-business-type",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/business/savings-incentives/third-party-energy-efficiency-programs",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/business/save-costs-energy/enroll-in-cost-savings-programs/summer-discount-plan",
+          "kinds": [
+            "program",
+            "contractor"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/clean-energy-efficiency/solar-generating-your-own-power/billing-incentives/self-generation-incentive",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/save-money/savings-programs/ways-to-save-at-home/home-business-area-network",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
+        },
+        {
+          "url": "https://www.sce.com/hmn/save-money/income-qualified-programs/energy-savings-assistance-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:28.682Z",
+          "last_seen": "2026-12-12T20:17:28.682Z"
         }
       ],
       "removed": []
     },
     {
       "id": "socalgas",
-      "previous_at": "2026-12-12T19:44:12.569Z",
+      "previous_at": "2026-12-12T19:44:52.473Z",
       "added": [
         {
-          "url": "https://eecp.socalgas.com/m/rebates/3711MA/502038",
+          "url": "https://eecp.socalgas.com/m/rebates/3711MA/2021RO",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:52.473Z",
-          "last_seen": "2026-12-12T19:44:52.473Z"
+          "first_seen": "2026-12-12T20:17:23.166Z",
+          "last_seen": "2026-12-12T20:17:23.166Z"
         },
         {
-          "url": "https://eecp.socalgas.com/m/rebates/3702M/2019PH",
+          "url": "https://eecp.socalgas.com/m/rebates/3711MA/502029",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:52.473Z",
-          "last_seen": "2026-12-12T19:44:52.473Z"
+          "first_seen": "2026-12-12T20:17:23.166Z",
+          "last_seen": "2026-12-12T20:17:23.166Z"
         },
         {
-          "url": "https://eecp.socalgas.com/m/rebates/3702M/540355",
+          "url": "https://eecp.socalgas.com/m/rebates/3711MA/540021",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:52.473Z",
-          "last_seen": "2026-12-12T19:44:52.473Z"
+          "first_seen": "2026-12-12T20:17:23.166Z",
+          "last_seen": "2026-12-12T20:17:23.166Z"
         },
         {
-          "url": "https://eecp.socalgas.com/m/rebates/3711MA/542139",
+          "url": "https://eecp.socalgas.com/m/rebates/3702M/2019SWH",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:52.473Z",
-          "last_seen": "2026-12-12T19:44:52.473Z"
-        },
-        {
-          "url": "https://eecp.socalgas.com/m/rebates/3711MA/2021CO",
-          "kinds": [
-            "program"
-          ],
-          "first_seen": "2026-12-12T19:44:52.473Z",
-          "last_seen": "2026-12-12T19:44:52.473Z"
+          "first_seen": "2026-12-12T20:17:23.166Z",
+          "last_seen": "2026-12-12T20:17:23.166Z"
         }
       ],
       "removed": []
     },
     {
-      "id": "ladwp",
-      "previous_at": "2026-12-12T19:44:17.166Z",
+      "id": "smud",
+      "previous_at": "2026-12-12T19:44:47.347Z",
       "added": [
         {
-          "url": "https://ladwp.com/community/educational-programs/ladwp-science-bowl",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:55.794Z",
-          "last_seen": "2026-12-12T19:44:55.794Z"
+          "first_seen": "2026-12-12T20:17:34.885Z",
+          "last_seen": "2026-12-12T20:17:34.885Z"
         },
         {
-          "url": "https://ladwp.com/community/educational-programs/facility-tours",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Go-Electric/Residential-Go-Electric",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:55.794Z",
-          "last_seen": "2026-12-12T19:44:55.794Z"
+          "first_seen": "2026-12-12T20:17:34.885Z",
+          "last_seen": "2026-12-12T20:17:34.885Z"
         },
         {
-          "url": "https://ladwp.com/residential-services/solar-programs/shared-solar",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:55.794Z",
-          "last_seen": "2026-12-12T19:44:55.794Z"
+          "first_seen": "2026-12-12T20:17:34.885Z",
+          "last_seen": "2026-12-12T20:17:34.885Z"
         },
         {
-          "url": "https://ladwp.com/residential-services/assistance-programs/bill-payment-options-residential-customers",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
           "kinds": [
             "program"
           ],
-          "first_seen": "2026-12-12T19:44:55.794Z",
-          "last_seen": "2026-12-12T19:44:55.794Z"
+          "first_seen": "2026-12-12T20:17:34.885Z",
+          "last_seen": "2026-12-12T20:17:34.885Z"
+        },
+        {
+          "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps",
+          "kinds": [
+            "program",
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:17:34.885Z",
+          "last_seen": "2026-12-12T20:17:34.885Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "baaqmd",
+      "previous_at": "2026-12-12T19:44:31.209Z",
+      "added": [
+        {
+          "url": "https://www.baaqmd.gov/funding-and-incentives/apply-for-funding?event=e03831ee-d15f-4df5-96fb-5d54180640df",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:43.794Z",
+          "last_seen": "2026-12-12T20:17:43.794Z"
+        },
+        {
+          "url": "https://www.baaqmd.gov/~/media/files/strategic-incentives/workshop-materials/2026/120926-clean-heet-webinar/clean-heet-overview-webinar_dec-2026-pdf.pdf?rev=307a127f96f64767a472593d91d57819&sc_lang=en",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:43.794Z",
+          "last_seen": "2026-12-12T20:17:43.794Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "valleyair",
+      "previous_at": "2026-12-12T19:44:29.085Z",
+      "added": [
+        {
+          "url": "https://valleyair.org/grants/public-benefit-grant-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/zero-emission-ag-utility-terrain-vehicle-utv",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/e-mobility-commerce",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/charge-up",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/bike-paths",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/clean-vehicle-fueling-infrastructure-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/zero-emission-landscaping-equipment-voucher-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/zero-emission-school-bus-replacement-incentive-program",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/public-transportation-subsidy-and-park-ride-lots",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/grants/off-road-replacement",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        },
+        {
+          "url": "https://valleyair.org/news-outreach-and-education/youth-resources",
+          "kinds": [
+            "announcement"
+          ],
+          "first_seen": "2026-12-12T20:17:35.078Z",
+          "last_seen": "2026-12-12T20:17:35.078Z"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "id": "sacmetro-aqmd",
+      "previous_at": "2026-12-12T19:44:45.417Z",
+      "added": [
+        {
+          "url": "https://www.airquality.org/residents/incentive-programs",
+          "kinds": [
+            "program"
+          ],
+          "first_seen": "2026-12-12T20:17:39.760Z",
+          "last_seen": "2026-12-12T20:17:39.760Z"
         }
       ],
       "removed": []

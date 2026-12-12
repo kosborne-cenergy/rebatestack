@@ -1,0 +1,139 @@
+{
+  "id": "orange-county",
+  "domain": "ocgov.com",
+  "root": "https://ocgov.com",
+  "mapped_at": "2026-12-12T19:43:55.546Z",
+  "credits": 1,
+  "mapped": 16,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://ocgov.com/news",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/county-releases-fy-2023-24-recommended-budget",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/oc-parks-presents-2023-summer-concert-series-and-sunset-cinema-film-series",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/cold-temperaturefrost-advisory-issued-inland-and-coastal-orange-county-cities-revised",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/over-1000-residents-served-during-community-resources-health-fair",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/orange-county-clerk-recorder-earns-national-achievement-award-costs-reducing-and-efficient",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/clerk-recorder-host-first-special-saturday-opening-2023",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/local-health-officer-order-and-recommendations-updated-response-covid-19-state-emergency",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/social-services-agency-and-supervisor-vicente-sarmiento-host-community-resources-health-fair",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/page/latest-news",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/news/john-wayne-airport-posts-january-2023-statistics",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/about-county/info-oc/newsroom",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/about-county/info-oc/newsroom/public-information",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/about-county/info-oc/newsroom/public-information-officers",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/about-county/info-oc/news-room/publications",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    },
+    {
+      "url": "https://ocgov.com/about-county/info-oc/newsroom/public-information/request-public-records",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:55.546Z",
+      "last_seen": "2026-12-12T19:43:55.546Z"
+    }
+  ]
+}

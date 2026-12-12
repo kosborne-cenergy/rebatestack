@@ -1,0 +1,155 @@
+{
+  "id": "smud",
+  "domain": "smud.org",
+  "root": "https://www.smud.org",
+  "mapped_at": "2026-12-12T19:44:47.347Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://www.smud.org/Business-Solutions-and-Rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Business-Solutions-and-Rebates/Design-and-Construction-Services",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Business-Solutions-and-Rebates/Business-Rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Business-Solutions-and-Rebates/Locate-my-advisor",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Energy-Savings-Tips",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Business-Solutions-and-Rebates/Manage-My-Energy",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/Do-Business-with-SMUD/Small-Business-Incentive-Program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2025",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2024",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2022",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2023",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2021",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2020",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/-/media/Homepage/2-business-solutions-abstr.ashx?mw=800&hash=D292CAC7CFA6C698CAD894D433FB05B5",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:47.347Z",
+      "last_seen": "2026-12-12T19:44:47.347Z"
+    }
+  ]
+}

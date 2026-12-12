@@ -1,10 +1,27 @@
 {
   "id": "baaqmd",
   "domain": "baaqmd.gov",
-  "root": "https://baaqmd.gov",
-  "mapped_at": "2026-12-12T19:44:31.209Z",
-  "credits": 0,
-  "mapped": 0,
+  "root": "https://www.baaqmd.gov",
+  "mapped_at": "2026-12-12T20:17:43.794Z",
+  "credits": 1,
+  "mapped": 2,
   "limit": 20,
-  "pages": []
+  "pages": [
+    {
+      "url": "https://www.baaqmd.gov/funding-and-incentives/apply-for-funding?event=e03831ee-d15f-4df5-96fb-5d54180640df",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:43.794Z",
+      "last_seen": "2026-12-12T20:17:43.794Z"
+    },
+    {
+      "url": "https://www.baaqmd.gov/~/media/files/strategic-incentives/workshop-materials/2026/120926-clean-heet-webinar/clean-heet-overview-webinar_dec-2026-pdf.pdf?rev=307a127f96f64767a472593d91d57819&sc_lang=en",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:43.794Z",
+      "last_seen": "2026-12-12T20:17:43.794Z"
+    }
+  ]
 }

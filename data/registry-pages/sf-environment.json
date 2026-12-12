@@ -2,9 +2,9 @@
   "id": "sf-environment",
   "domain": "sfenvironment.org",
   "root": "https://sfenvironment.org",
-  "mapped_at": "2026-12-12T19:44:03.675Z",
-  "credits": 0,
-  "mapped": 5,
+  "mapped_at": "2026-12-12T20:17:24.284Z",
+  "credits": 1,
+  "mapped": 4,
   "limit": 20,
   "pages": [
     {
@@ -13,7 +13,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:03.675Z",
-      "last_seen": "2026-12-12T19:44:03.675Z"
+      "last_seen": "2026-12-12T20:17:24.284Z"
     },
     {
       "url": "https://sfenvironment.org/view-all/latest_news",
@@ -21,7 +21,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:44:03.675Z",
-      "last_seen": "2026-12-12T19:44:03.675Z"
+      "last_seen": "2026-12-12T20:17:24.284Z"
     },
     {
       "url": "https://sfenvironment.org/press/bay-area-leaders-announce-85-million-annually-incentives-and-resources-make-electric-upgrades",
@@ -29,7 +29,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:03.675Z",
-      "last_seen": "2026-12-12T19:44:03.675Z"
+      "last_seen": "2026-12-12T20:17:24.284Z"
     }
   ]
 }

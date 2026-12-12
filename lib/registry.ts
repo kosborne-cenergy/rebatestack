@@ -246,7 +246,7 @@ export function normUrl(url: string): string {
 }
 
 // Translated copies of the same page (ladwp.com/fil/..., /zh-hant/...): same program, so never "new".
-const LOCALE_PREFIX = /^\/(es|fil|tl|zh|zh-hant|zh-hans|zh-tw|zh-cn|ko|vi|ru|hy|ar|fa|ja|km|pa|th|hi)(\/|$)/i;
+const LOCALE_PREFIX = /^\/(es|fil|tl|zh|zh-hant|zh-hans|zh-tw|zh-cn|ko|vi|ru|hy|ar|fa|ja|km|pa|th|hi|hm|hmn|ir)(\/|$)/i;
 export const isLocaleCopy = (url: string): boolean => LOCALE_PREFIX.test(pathOf(url));
 
 /** Files rather than web pages: PDFs / Office docs, plus download handlers that hide the extension
@@ -277,7 +277,10 @@ export function toPages(s: Source, mapped: string[], now = new Date().toISOStrin
 export function mergeSnapshots(prev: PageSnapshot | null, next: PageSnapshot): PageSnapshot {
   if (!prev) return next;
   const pages = new Map<string, MappedPage>();
-  for (const p of prev.pages) pages.set(normUrl(p.url), { ...p, first_seen: p.first_seen ?? prev.mapped_at, last_seen: p.last_seen ?? prev.mapped_at });
+  for (const p of prev.pages) {
+    if (isLocaleCopy(p.url)) continue; // stored before a language prefix was added to the list
+    pages.set(normUrl(p.url), { ...p, first_seen: p.first_seen ?? prev.mapped_at, last_seen: p.last_seen ?? prev.mapped_at });
+  }
   for (const p of next.pages) {
     const key = normUrl(p.url);
     const old = pages.get(key);

@@ -69,7 +69,7 @@ function rootOf(s: Source): string {
 }
 
 type Outcome =
-  | { id: string; ok: true; pages: number; mapped: number; credits: number; ms: number; diff: PageDiff }
+  | { id: string; ok: true; pages: number; mapped: number; seeds: number; credits: number; ms: number; diff: PageDiff }
   | { id: string; ok: false; error: string; ms: number };
 
 async function refreshOne(s: Source, budget: Budget): Promise<Outcome> {
@@ -116,7 +116,7 @@ async function refreshOne(s: Source, budget: Budget): Promise<Outcome> {
   fs.mkdirSync(dir, { recursive: true });
   if (prev) fs.writeFileSync(path.join(dir, `${s.id}.prev.json`), JSON.stringify(prev, null, 2) + "\n", "utf8");
   fs.writeFileSync(path.join(dir, `${s.id}.json`), JSON.stringify(snap, null, 2) + "\n", "utf8");
-  return { id: s.id, ok: true, pages: snap.pages.length, mapped: snap.mapped, credits: snap.credits, ms, diff };
+  return { id: s.id, ok: true, pages: snap.pages.length, mapped: snap.mapped, seeds: s.seed_urls.length, credits: snap.credits, ms, diff };
 }
 
 async function pool<T, R>(items: T[], n: number, fn: (t: T) => Promise<R>): Promise<R[]> {
@@ -153,7 +153,7 @@ async function main() {
     console.log(
       o.ok
         ? `  ✓ ${o.id.padEnd(22)} ${String(o.pages).padStart(3)} pages  ${o.credits} cr  ${o.ms} ms` +
-            (o.mapped === 0 ? "  (map returned 0: seeds only)" : "") +
+            (o.mapped === 0 ? (o.pages > o.seeds ? "  (map returned 0 this run: kept earlier pages)" : "  (map returned 0: seeds only)") : "") +
             (o.diff.previous_at ? `  +${o.diff.added.length} −${o.diff.removed.length}` : "  (first snapshot)")
         : `  ✗ ${o.id.padEnd(22)} ${o.error}  (kept last snapshot)`,
     );

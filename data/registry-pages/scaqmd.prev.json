@@ -1,0 +1,60 @@
+{
+  "id": "scaqmd",
+  "domain": "aqmd.gov",
+  "root": "https://www.aqmd.gov",
+  "mapped_at": "2026-12-12T19:44:21.357Z",
+  "credits": 0,
+  "mapped": 0,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://www.aqmd.gov/go-zero",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:21.357Z",
+      "last_seen": "2026-12-12T19:44:21.357Z"
+    },
+    {
+      "url": "https://www.aqmd.gov/home/go-zero-faqs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:21.357Z",
+      "last_seen": "2026-12-12T19:44:21.357Z"
+    },
+    {
+      "url": "https://www.aqmd.gov/go-zero/go-zero-background-materials",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:21.357Z",
+      "last_seen": "2026-12-12T19:44:21.357Z"
+    },
+    {
+      "url": "https://www.aqmd.gov/go-zero/go-zero-other-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:21.357Z",
+      "last_seen": "2026-12-12T19:44:21.357Z"
+    },
+    {
+      "url": "https://www.aqmd.gov/go-zero/go-zero-training",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:21.357Z",
+      "last_seen": "2026-12-12T19:44:21.357Z"
+    },
+    {
+      "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:21.357Z",
+      "last_seen": "2026-12-12T19:44:21.357Z"
+    }
+  ]
+}

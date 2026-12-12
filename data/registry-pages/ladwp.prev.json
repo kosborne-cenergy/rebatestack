@@ -2,7 +2,7 @@
   "id": "ladwp",
   "domain": "ladwp.com",
   "root": "https://ladwp.com",
-  "mapped_at": "2026-12-12T19:44:17.166Z",
+  "mapped_at": "2026-12-12T19:44:55.794Z",
   "credits": 2,
   "mapped": 20,
   "limit": 20,
@@ -13,7 +13,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/who-we-are/all-programs-and-rebates",
@@ -21,7 +21,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/residential-services/programs-and-rebates-residential",
@@ -29,7 +29,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/residential-services/my-water-insights-program",
@@ -37,7 +37,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/community/educational-programs",
@@ -45,7 +45,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/residential-services/solar-programs",
@@ -53,7 +53,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/residential-services/assistance-programs",
@@ -61,7 +61,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/community/educational-programs/career-education",
@@ -69,7 +69,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/residential-services/assistance-programs/efficient-product-marketplace-epm",
@@ -85,7 +85,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/residential-services/assistance-programs/cool-la",
@@ -109,7 +109,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
     },
     {
       "url": "https://ladwp.com/residential-services/assistance-programs/ladwp-cares",
@@ -133,7 +133,39 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:44:17.166Z",
-      "last_seen": "2026-12-12T19:44:17.166Z"
+      "last_seen": "2026-12-12T19:44:55.794Z"
+    },
+    {
+      "url": "https://ladwp.com/community/educational-programs/ladwp-science-bowl",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:55.794Z",
+      "last_seen": "2026-12-12T19:44:55.794Z"
+    },
+    {
+      "url": "https://ladwp.com/community/educational-programs/facility-tours",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:55.794Z",
+      "last_seen": "2026-12-12T19:44:55.794Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/solar-programs/shared-solar",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:55.794Z",
+      "last_seen": "2026-12-12T19:44:55.794Z"
+    },
+    {
+      "url": "https://ladwp.com/residential-services/assistance-programs/bill-payment-options-residential-customers",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:55.794Z",
+      "last_seen": "2026-12-12T19:44:55.794Z"
     }
   ]
 }

@@ -227,6 +227,7 @@ test("showInTrace: drops translated copies and documents, keeps normal pages", (
   for (const u of [
     "https://www.pge.com/es/save-energy-and-money/energy-saving-programs/energy-savings-assistance-program.html",
     "https://ladwp.com/zh-hant/residential-services/assistance-programs",
+    "https://www.smud.org/hm/Corporate/About-us/News-and-Media",
     "https://www.cityofsacramento.gov/content/dam/portal/clerk/contract-10-day-posting/2026-01710.pdf",
     "https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf",
     "https://techcleanca.com/documents/5812/ContractorProjectData_2026-11-10.xlsx",
