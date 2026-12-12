@@ -58,7 +58,7 @@ export function heroLine(report: Report, reportFinal = false): HeroLine {
     // Say "live" only when a stacked program was actually re-checked in this run (recheck stamped by the pipeline).
     sub: !reportFinal
       ? "From the index · re-checking live…"
-      : report.stack.some((x) => x.program.recheck && x.program.recheck.result !== "failed")
+      : report.stack.some((x) => x.program.recheck && x.program.recheck.result !== "failed" && !foundLive(x.program))
         ? `${n} official source${n === 1 ? "" : "s"} checked · re-checked live`
         : `${n} official source${n === 1 ? "" : "s"} checked · from the index (no live re-check this run)`,
   };
@@ -160,6 +160,7 @@ export interface ProgramCard {
   filing: { who: string; portalUrl: string | null };
   funds: string;
   recheck: string | null;
+  foundLive: boolean; // added by the live finder after the first answer (badge "Found live this run")
   citations: Citation[];
 }
 
@@ -226,9 +227,14 @@ export function fundsText(p: Program): string {
   return `${money(f.remaining)}${of} left${scope}${asOf}`;
 }
 
+/** Note the pipeline stamps on programs the live finder (stage "livefind") added after the first answer. */
+export const FOUND_LIVE_NOTE = "Found live this run";
+export const foundLive = (p: Program): boolean => p.recheck?.note === FOUND_LIVE_NOTE;
+
 export function recheckText(p: Program): string | null {
   const r = p.recheck;
   if (!r) return null;
+  if (foundLive(p)) return null; // not a re-check of an indexed program: the card shows the "Found live this run" badge instead
   if (r.result === "confirmed") return `Re-checked live ✓ ${timeLabel(r.at)}`;
   if (r.result === "changed") return `Changed since index: ${r.note ?? "see the official page"}`;
   return null; // "failed": the card keeps its index facts; no badge
@@ -270,6 +276,7 @@ export function programCard(
     filing: { who: WHO_FILES[app.who_submits], portalUrl: app.portal_url ?? null },
     funds: fundsText(program),
     recheck: recheckText(program),
+    foundLive: foundLive(program),
     citations: citations(program),
   };
 }
