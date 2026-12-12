@@ -9,3 +9,6 @@ node_modules/
 test-results/
 data/credit-ledger.jsonl
 *.log
+# Not needed at runtime; docs/concepts has PHP files that made buildpacks pick PHP
+docs/
+rebate-finder/
