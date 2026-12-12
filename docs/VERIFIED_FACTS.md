@@ -9,7 +9,7 @@ Read on official pages on 2026-12-12 by research agents. Amounts are subject to 
 | Phase 1 single-family closed Sep 4, 2026 (funding depleted) | verified | "applications for single-family properties closed on September 4, 2026" | same |
 | Single-family $500–$1,000; $1,000–$2,000 in overburdened communities | verified | FAQ: $500 under 3 tons / $1,000 at 3+ tons, doubled in overburdened communities; water heater $500 / $1,000 ("subject to change") | https://www.aqmd.gov/home/go-zero-faqs |
 | Multifamily $500–$1,000/unit, $300K cap per property (cumulative) | verified | | same FAQ |
-| Installs on or after Sep 4, 2026 qualify; 180-day rolling window from Mar 2, 2027 | verified | "installed on or after September 4, 2026 will be eligible" | https://www.aqmd.gov/go-zero |
+| Installs on or after Sep 4, 2026 qualify; 180-day rolling window from Mar 2, 2027 | verified | Newsletter: "Qualified units installed on or after September 4, 2026 will be eligible for Phase 2 rebate funding." Program page wording differs: "Installations on and after September 4, 2026, may be eligible." | newsletter URL above · https://www.aqmd.gov/go-zero |
 | Finalized permit + old/new unit photos, model + serial numbers | verified | "Rebates will not be approved without finalized permits." | https://www.aqmd.gov/go-zero |
 | Single-family portal open | likely | portal live at gozeroprogram.com; "reopened Nov 6" is from a snippet only | https://gozeroprogram.com/ |
 | Multifamily opens Dec 4, 2026 | verified (date) | portal not loaded | https://gozeromultifamily.com/ |
