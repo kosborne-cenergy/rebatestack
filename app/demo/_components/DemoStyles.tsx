@@ -31,6 +31,7 @@ background:var(--bg);color:var(--ink);font:19px/1.5 Nunito,"Trebuchet MS",system
 .rs button.pri,.rs a.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .rs button:disabled{opacity:.55;cursor:not-allowed}
 .rs .go{min-height:52px;padding:0 26px;font-size:19px}
+.rs .zipmsg{margin:0;background:var(--badbg);color:var(--bad);border-radius:12px;padding:10px 14px;font-size:17px;font-weight:700}
 .rs .samples{display:flex;flex-wrap:wrap;gap:8px;font-size:16px;color:var(--soft);align-items:center}
 .rs .samples button{font-size:16px;min-height:38px;padding:4px 14px;border:1px solid var(--line);background:var(--panel);border-radius:99px;font-weight:600}
 .rs .seg{display:inline-grid;grid-auto-flow:column;gap:0;border:2px solid var(--ink);border-radius:12px;overflow:hidden}

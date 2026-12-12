@@ -60,6 +60,10 @@ export default function DemoPage() {
   };
   const report = state.report;
   const running = state.status === "running";
+  // Input problems the API rejects (bad ZIP, outside California, not residential) are not connection failures:
+  // show them under the ZIP field, and keep the "Try Cached mode" card for real live/connection errors only.
+  const inputError =
+    state.status === "error" && !report && /^(Enter a 5-digit ZIP|California only|Residential only)/.test(state.error ?? "") ? state.error : null;
   const neighbor = report ? NEIGHBOR[report.input.zip] : undefined;
 
   return (
@@ -106,7 +110,7 @@ export default function DemoPage() {
               California cities, counties, utilities, air districts and the state each pay part of the cost of a cleaner upgrade. Tell us where and
               what, and we&apos;ll show what stacks, what doesn&apos;t, and the official page behind every dollar.
             </p>
-            <Intake input={input} mode={mode} running={running} onChange={setInput} onMode={setMode} onRun={(next) => go(next ?? input)} />
+            <Intake input={input} mode={mode} running={running} onChange={setInput} onMode={setMode} onRun={(next) => go(next ?? input)} inputError={inputError} />
           </div>
         </div>
       </header>
@@ -130,7 +134,7 @@ export default function DemoPage() {
         <div className="wrap layout">
           <TraceRail state={state} />
           <div className="stack">
-            {state.status === "error" && !report && (
+            {state.status === "error" && !report && !inputError && (
               <section className="errcard" role="alert">
                 <h2>We couldn&apos;t finish the live check</h2>
                 <p>{state.error ?? "Something interrupted the run."} The recorded run still has every source and quote.</p>

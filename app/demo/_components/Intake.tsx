@@ -28,8 +28,10 @@ export function Intake(props: {
   onChange: (next: RunInput) => void;
   onMode: (m: AnalysisMode) => void;
   onRun: (input?: RunInput) => void;
+  /** An input problem the API rejected (not a connection failure); shown under the ZIP field. */
+  inputError?: string | null;
 }) {
-  const { input, running, onChange, onRun } = props;
+  const { input, running, onChange, onRun, inputError } = props;
   const zipOk = /^\d{5}$/.test(input.zip);
   return (
     <form
@@ -48,7 +50,8 @@ export function Intake(props: {
             inputMode="numeric"
             maxLength={5}
             value={input.zip}
-            aria-invalid={!zipOk}
+            aria-invalid={!zipOk || !!inputError}
+            aria-describedby={inputError ? "rs-zip-msg" : undefined}
             onChange={(e) => onChange({ ...input, zip: e.target.value.replace(/\D/g, "").slice(0, 5) })}
           />
         </div>
@@ -84,6 +87,11 @@ export function Intake(props: {
           {running ? "Checking…" : "Show my rebates"}
         </button>
       </div>
+      {inputError && (
+        <p id="rs-zip-msg" className="zipmsg" role="alert">
+          {inputError} Try a California ZIP, such as 92805 (Anaheim) or 92618 (Irvine).
+        </p>
+      )}
       <div className="samples">
         <span>Try:</span>
         {SAMPLES.map((s) => (
