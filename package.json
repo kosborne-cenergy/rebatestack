@@ -12,7 +12,8 @@
     "acceptance": "tsx scripts/acceptance.ts",
     "check-links": "tsx scripts/check-links.ts",
     "ui-smoke": "tsx scripts/ui-smoke.ts",
-    "coverage": "tsx scripts/coverage-matrix.ts"
+    "coverage": "tsx scripts/coverage-matrix.ts",
+    "invariants": "tsx scripts/invariants-live.ts"
   },
   "dependencies": {
     "next": "16.5.1",
