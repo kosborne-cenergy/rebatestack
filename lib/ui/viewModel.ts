@@ -1,7 +1,7 @@
 // Lane E support: pure view-model helpers. Report in, display strings out.
 // No React, no network, no clock reads: every string the page shows comes from the Report it is given.
 import type { AgencyLevel, ChangeItem, Evidence, Excluded, Program, Report } from "../types";
-import { DEFAULT_TONS, perUnitQty } from "../stack";
+import { DEFAULT_TONS, NO_DOLLAR_BENEFIT, perUnitQty } from "../stack";
 
 // ---------- formatting ----------
 
@@ -290,9 +290,9 @@ export function programCards(report: Report): ProgramCard[] {
 
 // ---------- traps we caught ----------
 
-export type TrapLabel = "Closed / ended" | "Conflict" | "Not eligible" | "Status unknown" | "Amount not verified";
+export type TrapLabel = "No cost / financing" | "Closed / ended" | "Conflict" | "Not eligible" | "Status unknown" | "Amount not verified";
 
-export const TRAP_ORDER: TrapLabel[] = ["Closed / ended", "Conflict", "Not eligible", "Status unknown", "Amount not verified"];
+export const TRAP_ORDER: TrapLabel[] = ["No cost / financing", "Closed / ended", "Conflict", "Not eligible", "Status unknown", "Amount not verified"];
 
 const REASON_LABEL: Record<Excluded["reason"], TrapLabel> = {
   closed: "Closed / ended",
@@ -320,7 +320,8 @@ export interface TrapGroup {
 export function trapCards(report: Report): TrapGroup[] {
   const groups = new Map<TrapLabel, TrapCard[]>(TRAP_ORDER.map((l) => [l, []]));
   for (const e of report.excluded) {
-    const label = REASON_LABEL[e.reason];
+    const noDollar = e.reason === "no_verified_amount" && NO_DOLLAR_BENEFIT.test(String((e.program as { notes?: string }).notes ?? ""));
+    const label: TrapLabel = noDollar ? "No cost / financing" : REASON_LABEL[e.reason];
     groups.get(label)!.push({
       id: e.program.program_id,
       title: e.program.name,
