@@ -34,6 +34,26 @@ Next.js App Router + TypeScript, one repo, deploy to Vercel (or localhost for th
 - Push small and often: every working step gets a PR, so `main` never drifts more than an hour from what's on your laptop.
 - The last 45 minutes belong to the demo recording. No feature work.
 
+## Clock (Pacific time, today)
+| Time | Gate |
+|---|---|
+| 11:25 | Keys work on Lane A's machine; every lane building in its own files |
+| 11:50 | 2-minute check-in: anyone blocked more than 5 minutes tells Kevin |
+| **12:15** | **Merge gate:** PRs merged one at a time, B → C → D → E → F, typecheck after each |
+| 12:50 | Acceptance tests below, as a team |
+| **1:25** | **Code freeze.** No logic commits after this |
+| 1:55 | Video recorded and submitted |
+
+## Acceptance tests (all six must pass by 1:25)
+1. **Anaheim 92805**, property owner, single-family, heat pump replacing gas furnace + AC: real Tavily calls in the trace; APU + GO ZERO stacked with quotes; GO ZERO Phase 2 in New for you; HEEHRA and federal §25C shown as closed / ended.
+2. **Irvine 92618**, same inputs: GO ZERO only; SCE's stale "$1,000 TECH" line flagged; the contrast with Anaheim is obvious.
+3. **A ZIP we didn't script** (e.g. 95814 or 92101): no crash, real citations, the address notice when the ZIP may include unincorporated land, and "unknown" where a fact isn't found.
+4. **Business owner, commercial, heat pump water heater:** GO ZERO small business ($4,000, replacing gas / propane only) and the landlord sign-off note when the space is leased.
+5. **Bad input** (10001, abcde): instant "California only" / "5-digit ZIP" message, zero API calls.
+6. **Links + Wi-Fi:** 3 citation links and 1 contractor button open real pages; flipping to Cached replays instantly.
+
+**If a live run takes over 25 s:** cap `/extract` to the top 4–5 URLs, timeout 15 s, run the news `/search` and `/extract` in parallel. **If a .gov page blocks extraction:** show it in the trace as failed and use the saved fixture text for that URL. **If the Anthropic key hits a rate limit:** everyone except Lane A tests in cached mode.
+
 ## Lanes
 
 | Lane | Owner | Builds | Owns these files | PRD steps |
