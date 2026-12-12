@@ -234,3 +234,40 @@ test("search and extract run at basic depth", async () => {
   });
   assert.deepEqual(seen, ["search:basic", "extract:basic"]);
 });
+
+test("focusPage: long page -> <= 5,000 chars around the rebate/amount lines", async () => {
+  const { focusPage, PAGE_CHARS } = await import("../lib/liveFinder");
+  const filler = "Navigation menu item about the city council and parks.\n".repeat(400);
+  const page = `${filler}# Heat Pump Rebate\nGet a rebate of $1,000 per heat pump. Incentive amount up to $3,000. Apply online.\n${filler}`;
+  const out = focusPage(page);
+  assert.ok(out.length <= PAGE_CHARS);
+  assert.ok(out.includes("Get a rebate of $1,000 per heat pump"));
+  assert.equal(focusPage("short page $5"), "short page $5");
+});
+
+test("CivicPlus slugs of one page id are read once", () => {
+  const hits = [
+    { url: "https://www.anaheim.net/593/Personal-EV-Charger-Rebate" },
+    { url: "https://anaheim.net/593/Private-EV-Charger-Rebate" },
+    { url: "https://www.anaheim.net/594/Other" },
+  ];
+  assert.deepEqual(filterCandidates(hits, ["anaheim.net"]).map((c) => c.url), ["https://www.anaheim.net/593/Personal-EV-Charger-Rebate", "https://www.anaheim.net/594/Other"]);
+});
+
+test("salvagePrograms: max_tokens cut -> keeps only the records that closed, schema-checked", async () => {
+  const { salvagePrograms } = await import("../lib/liveFinder");
+  const rec = (id: string) => ({
+    program_id: id, name: "N", agency: "A", level: "utility", administered_by: "", goal: "ev", amount_type: "fixed", amount_value: 500,
+    amount_unit: "", amount_cap: 0, applicants: ["property_owner"], property_types: ["single_family"], income_qualified_only: false,
+    status: "open", status_as_of: "", deadline: "", requires_preapproval: false, contractor_required: "unknown", contractor_training_required: false,
+    contractor_finder_url: "", who_submits: "unknown", portal_url: "", documents: [], window: "", funding_published: false, funding_total: 0,
+    funding_remaining: 0, cannot_combine_with: [], area_limited: false, area: "", notes: "a } brace \" in a string",
+    evidence: [{ field: "amount", quote: "q", url: "https://x.gov" }],
+  });
+  const whole = JSON.stringify({ programs: [rec("a"), rec("b")] });
+  assert.deepEqual(salvagePrograms(whole).map((r) => r.program_id), ["a", "b"]);
+  const cut = whole.slice(0, whole.length - 40);
+  assert.deepEqual(salvagePrograms(cut).map((r) => r.program_id), ["a"]);
+  assert.deepEqual(salvagePrograms(JSON.stringify({ programs: [{ program_id: "bad" }] })), []);
+  assert.deepEqual(salvagePrograms("not json"), []);
+});

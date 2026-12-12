@@ -14,10 +14,36 @@ import * as tavily from "./tavily";
 import type { AgencyLevel, ExtractedPage, Goal, Program, RunInput } from "./types";
 
 export const LIVE_MODEL = "claude-haiku-5-5";
-const DEFAULT_TIMEOUT_MS = 10_000; // hard overall cap (Kevin guardrail 3)
-const EXTRACT_TIMEOUT_MS = 8_000;
+const DEFAULT_TIMEOUT_MS = 18_000; // hard overall cap for the whole finder; it runs AFTER the first answer, so it never delays it
+export const CALL_TIMEOUT_MS = 14_000; // per external call (Tavily search, Tavily extract, Claude)
+const CLAUDE_MIN_MS = 6_000; // time kept for Claude after the extract step
 const MAX_EXTRACT = 3;
-const PAGE_CHARS = 6_000; // per page sent to the model: keeps Haiku inside the budget (4 x 8k chars still timed out live)
+export const PAGE_CHARS = 5_000; // per page sent to the model, cut around the rebate/amount lines (quotes are still checked on the FULL page)
+const MAX_TOKENS = 1_200;
+
+const FOCUS_RE = /\$\s?\d|rebate|incentive|amount|up to|per (?:ton|unit|charger|system|kwh)|eligib|apply|application/gi;
+
+/** The <= maxChars slice of a page with the most rebate/amount keywords, cut at line starts. Short pages come back whole. */
+export function focusPage(markdown: string, maxChars = PAGE_CHARS): string {
+  if (markdown.length <= maxChars) return markdown;
+  const hits: number[] = [];
+  for (const m of markdown.matchAll(FOCUS_RE)) hits.push(m.index ?? 0);
+  if (hits.length === 0) return markdown.slice(0, maxChars);
+  let best = 0;
+  let bestCount = -1;
+  let j = 0;
+  for (let i = 0; i < hits.length; i++) {
+    const start = Math.max(0, hits[i] - 400);
+    while (j < hits.length && hits[j] < start + maxChars) j++;
+    const count = j - i;
+    if (count > bestCount) {
+      bestCount = count;
+      best = start;
+    }
+  }
+  const lineStart = best === 0 ? 0 : markdown.lastIndexOf("\n", best) + 1;
+  return markdown.slice(lineStart, lineStart + maxChars);
+}
 
 export type LiveProgram = Program & { source_id: string };
 export interface LiveCandidate {
@@ -102,10 +128,11 @@ const anthropic = () => (client ??= new Anthropic({ maxRetries: 0 }));
 /** Default Claude step: Ed's facts prompt + schema, on Haiku for speed, no thinking. */
 async function haikuFacts(pages: ExtractedPage[], goal: Goal, signal: AbortSignal): Promise<Program[]> {
   const today = new Date().toISOString().slice(0, 10);
-  const res = await anthropic().messages.parse(
+  const res = await anthropic().messages.create(
     {
       model: LIVE_MODEL,
-      max_tokens: 3_000,
+      max_tokens: MAX_TOKENS,
+      thinking: { type: "disabled" }, // Haiku 5.5 thinks by default; live it spent all 1,200 tokens thinking and returned nothing
       system: [{ type: "text", text: FACTS_SYSTEM, cache_control: { type: "ephemeral" } }],
       messages: [
         {
@@ -113,15 +140,60 @@ async function haikuFacts(pages: ExtractedPage[], goal: Goal, signal: AbortSigna
           content:
             factsUserMessage(pages, [goal], today) +
             "\n\nRecord residential programs only (homeowners: single-family or multifamily). Skip business-only programs." +
+            "\nBe brief: at most 2 programs, the ones with the clearest dollar amount; notes \"\"; documents at most 3 short items; evidence only for amount, status and eligibility, each quote 8-25 words." +
             "\nTIERS: when a page lists a standard amount and an income-qualified amount (low-income, CARE/FERA, income-eligible) side by side, output TWO records: the standard one with income_qualified_only=false quoting the standard figure, and the income-qualified one with income_qualified_only=true (program_id suffix -income-qualified) quoting the income-qualified figure. Never put an income-qualified figure on a standard record.",
         },
       ],
       output_config: { format: zodOutputFormat(Out) },
     },
-    { signal },
+    { signal: AbortSignal.any([signal, AbortSignal.timeout(CALL_TIMEOUT_MS)]) },
   );
-  if (!res.parsed_output) return [];
-  return res.parsed_output.programs.map((r) => toProgram(r));
+  const text = res.content.map((b) => (b.type === "text" ? b.text : "")).join("");
+  return salvagePrograms(text).map((r) => toProgram(r));
+}
+
+/** Parses {"programs":[...]}; when max_tokens cut the JSON off, keeps every program object that closed before the cut.
+ *  Each record is schema-checked; nothing partial is ever returned. */
+export function salvagePrograms(text: string): z.infer<typeof RawProgram>[] {
+  try {
+    const full = Out.safeParse(JSON.parse(text));
+    if (full.success) return full.data.programs;
+  } catch {
+    /* truncated: fall through */
+  }
+  const start = text.indexOf("[");
+  if (start < 0) return [];
+  const out: z.infer<typeof RawProgram>[] = [];
+  let depth = 0;
+  let inStr = false;
+  let esc = false;
+  let objStart = -1;
+  for (let i = start + 1; i < text.length; i++) {
+    const c = text[i];
+    if (inStr) {
+      if (esc) esc = false;
+      else if (c === "\\") esc = true;
+      else if (c === '"') inStr = false;
+      continue;
+    }
+    if (c === '"') inStr = true;
+    else if (c === "{") {
+      if (depth === 0) objStart = i;
+      depth++;
+    } else if (c === "}") {
+      depth--;
+      if (depth === 0 && objStart >= 0) {
+        try {
+          const r = RawProgram.safeParse(JSON.parse(text.slice(objStart, i + 1)));
+          if (r.success) out.push(r.data);
+        } catch {
+          /* skip a malformed record */
+        }
+        objStart = -1;
+      }
+    } else if (c === "]" && depth === 0) break;
+  }
+  return out;
 }
 
 export const defaultLiveDeps: LiveDeps = { search: tavily.search, extract: tavily.extract, facts: haikuFacts };
@@ -155,7 +227,9 @@ export function filterCandidates(hits: { title?: string; url: string; content?: 
   const out: LiveCandidate[] = [];
   for (const h of hits) {
     if (!h?.url || !/^https:\/\//i.test(h.url) || isPdf(h.url) || !isOfficial(h.url, registryDomains)) continue;
-    const key = canon(h.url);
+    // CivicPlus city sites serve one page at several slugs (/593/Personal-EV-Charger-Rebate, /593/Private-EV-...): one read per page id.
+    const civic = canon(h.url).match(/^([^/]+)\/(\d+)(?:\/|$)/);
+    const key = civic ? `${civic[1]}/${civic[2]}` : canon(h.url);
     if (seen.has(key)) continue;
     seen.add(key);
     out.push({ title: h.title ?? "", url: h.url, snippet: (h.content ?? "").slice(0, 300), domain: hostOf(h.url) });
@@ -246,7 +320,7 @@ export async function findLivePrograms(
     const include = [...new Set([...registryDomains, "ca.gov", "ca.us"])].slice(0, 300);
     const sp: tavily.SearchParams = { query, search_depth: "basic", max_results: 8, include_domains: include };
     const s = await race(
-      withBudget(budget, "search", tavily.estimate.search(sp), () => deps.search(sp, Math.max(1, Math.min(left(), 10_000)))),
+      withBudget(budget, "search", tavily.estimate.search(sp), () => deps.search(sp, Math.max(1, Math.min(left(), CALL_TIMEOUT_MS)))),
       ac.signal,
     );
     if (!s || !s.ok || !s.value.ok) return result;
@@ -260,7 +334,7 @@ export async function findLivePrograms(
     const urls = result.candidates.filter((c) => !knownUrls.has(canon(c.url))).slice(0, MAX_EXTRACT).map((c) => c.url);
     if (urls.length === 0) return result;
     stage(`Reading ${urls.length} official page${urls.length === 1 ? "" : "s"}`);
-    const extractMs = Math.min(EXTRACT_TIMEOUT_MS, left() - 2_500); // leave Claude time inside the overall cap
+    const extractMs = Math.min(CALL_TIMEOUT_MS, left() - Math.min(CLAUDE_MIN_MS, Math.floor(timeoutMs / 3))); // leave Claude time inside the overall cap
     if (extractMs < 1_000) return result;
     const ep: tavily.ExtractParams = { urls, extract_depth: "basic", format: "markdown" };
     const e = await race(
@@ -281,8 +355,15 @@ export async function findLivePrograms(
 
     // 3. Claude reads + quotes
     stage("Reading the program terms");
-    const pagesForModel: ExtractedPage[] = result.pages.map((p) => ({ url: p.url, markdown: p.markdown.slice(0, PAGE_CHARS) }));
-    const raw = await race(deps.facts(pagesForModel, input.goal, ac.signal), ac.signal);
+    const pagesForModel: ExtractedPage[] = result.pages.map((p) => ({ url: p.url, markdown: focusPage(p.markdown) }));
+    const callAc = new AbortController();
+    const callTimer = setTimeout(() => callAc.abort(), Math.min(CALL_TIMEOUT_MS, Math.max(1, left())));
+    const onOuter = () => callAc.abort();
+    ac.signal.addEventListener("abort", onOuter, { once: true });
+    const raw = await race(deps.facts(pagesForModel, input.goal, callAc.signal), callAc.signal).finally(() => {
+      clearTimeout(callTimer);
+      ac.signal.removeEventListener("abort", onOuter);
+    });
     if (!raw || raw.length === 0) return result;
 
     // 4. Quote check against the FULL page text; keep only verified amounts

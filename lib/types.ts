@@ -181,12 +181,12 @@ export interface CreditMeter {
 
 // ---- Lane A: SSE events the UI (Lane E) renders ----
 // hybrid flow: route -> index -> stack -> (report) -> recheck + news -> (updated report)
-export type TraceStage = "route" | "index" | "discover" | "map" | "rank" | "extract" | "facts" | "recheck" | "news" | "gapfill" | "stack" | "claude";
+export type TraceStage = "route" | "index" | "discover" | "map" | "rank" | "extract" | "facts" | "recheck" | "news" | "gapfill" | "stack" | "claude" | "livefind";
 
 export type RunEvent =
   | { type: "stage_start"; stage: TraceStage; label: string; t: number }
   | { type: "stage_done"; stage: TraceStage; label: string; count?: number; failed?: number; ms: number; t: number }
   | { type: "url"; stage: TraceStage; url: string; ok: boolean; t: number }
-  | { type: "report"; report: Report; final: boolean; t: number } // first from the index (final=false), then after the live re-check (final=true)
+  | { type: "report"; report: Report; final: boolean; t: number } // first from the index (final=false), then after the live re-check (final=true); a SECOND final=true may follow when the live finder adds verified programs
   | { type: "meter"; meter: CreditMeter; t: number }
   | { type: "error"; message: string; t: number }; // non-fatal; the run keeps going where it can

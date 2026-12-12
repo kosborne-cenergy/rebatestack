@@ -97,6 +97,11 @@ function MoneyCard({ c, tracked, onTrack }: { c: ProgramCard; tracked: boolean; 
         <span className="tag open">✓ Open</span>
         <span className="tag">{c.levelLabel}</span>
         {c.recheck && <span className={`tag ${c.recheck.startsWith("Changed") ? "check" : "open"}`}>{c.recheck}</span>}
+        {c.foundLive && (
+          <span className="tag info" title="Read live from the official page in this run (Tavily + Claude); the amount quote was checked against the page">
+            Found live this run
+          </span>
+        )}
       </div>
       <div className="amt">+ {money(c.value)}</div>
       <div className="math">{c.amountText}</div>
