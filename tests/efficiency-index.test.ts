@@ -6,6 +6,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { normalize, quoteOnPage, quoteCheck, canonUrl } from "../lib/quoteCheck";
+import { buildReport } from "../lib/stack";
 import type { Program, ProgramIndex } from "../lib/types";
 
 type P = Program & { source_id?: string };
@@ -67,4 +68,47 @@ test("income-qualified tiers are flagged on their own records", () => {
   const smud = index.programs.find((p) => p.program_id === "smud-induction-gas-to-induction");
   assert.ok(smud);
   assert.equal(smud.eligibility.income_qualified_only, false);
+});
+
+// Alternatives: a home gets one option per group, so every member must exclude every other member.
+const GROUPS: string[][] = [
+  ["smud-induction-electric-to-induction", "smud-induction-gas-to-induction"],
+  ["smud-hpwh-gas-to-electric-50gal", "smud-hpwh-gas-to-electric-65gal", "smud-hpwh-gas-to-electric-80gal", "smud-hpwh-electric-to-electric"],
+  ["smud-go-electric-smart-panel", "smud-go-electric-smart-panel-meter-replacement", "smud-go-electric-meter-panel-replacement"],
+  ["3cren-mhes-heat-pump-water-heater-in-unit", "3cren-mhes-heat-pump-water-heater-central"],
+  ["socalgas-heer-tankless-water-heater", "socalgas-heer-storage-water-heater"],
+];
+const byId = new Map<string, P>(index.programs.map((p) => [p.program_id, p]));
+
+test("every member of an alternatives group lists all the others in cannot_combine_with", () => {
+  for (const g of GROUPS)
+    for (const id of g) {
+      const p = byId.get(id);
+      assert.ok(p, `${id} missing`);
+      for (const other of g) if (other !== id) assert.ok(p.cannot_combine_with.includes(other), `${id} does not exclude ${other}`);
+    }
+});
+
+test("SMUD Go Electric circuits are one program capped at the page's $2,000 combined total", () => {
+  for (const id of ["smud-go-electric-subpanel", "smud-go-electric-range-circuit", "smud-go-electric-cooktop-circuit", "smud-go-electric-dryer-circuit"])
+    assert.ok(!byId.has(id), `${id} should be merged into smud-go-electric-circuits`);
+  const c = byId.get("smud-go-electric-circuits");
+  assert.ok(c);
+  assert.deepEqual([c.amount?.type, c.amount?.value], ["up_to", 2000]);
+  assert.ok(c.evidence.some((e) => e.field === "amount" && e.verified && /up to a total of \$2,000/.test(e.quote)));
+});
+
+test("Sacramento 95814 owner/single-family/standard: SMUD efficiency stacks one option per group", () => {
+  const smud = (index.programs as P[]).filter((p) => p.source_id === "smud");
+  const r = buildReport({ zip: "95814", goal: "smb_efficiency", applicant: "property_owner", property_type: "single_family", tier: "standard" }, smud);
+  const stacked = new Set(r.stack.map((s) => s.program.program_id));
+  for (const g of GROUPS) assert.ok(g.filter((id) => stacked.has(id)).length <= 1, `more than one of ${g.join(", ")} stacked`);
+  // Ceiling: each group's best member plus every ungrouped program.
+  const grouped = new Set(GROUPS.flat());
+  const value = (id: string) => r.stack.find((s) => s.program.program_id === id)?.value ?? byId.get(id)?.amount?.value ?? 0;
+  const ceiling =
+    GROUPS.filter((g) => g.some((id) => byId.get(id)?.source_id === "smud")).reduce((t, g) => t + Math.max(...g.map(value)), 0) +
+    smud.filter((p) => !grouped.has(p.program_id)).reduce((t, p) => t + (p.amount?.value ?? 0), 0);
+  assert.ok(r.total <= ceiling, `total ${r.total} > ceiling ${ceiling}`);
+  assert.equal(r.total, 12250); // 750 induction + 4,000 HPWH + 2,500 panel + 2,000 circuits + 3,000 seal & insulate
 });

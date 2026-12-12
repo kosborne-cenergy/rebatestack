@@ -39,7 +39,9 @@
         "documents": [],
         "window": "within 180 days of purchase"
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-induction-gas-to-induction"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -66,7 +68,7 @@
           "verified": true
         }
       ],
-      "notes": "Cooktop or range must measure 24 inches or larger; portable units do not qualify. Gas-to-induction replacements get $750. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "notes": "Cooktop or range must measure 24 inches or larger; portable units do not qualify. Gas-to-induction replacements get $750. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one induction cooktop/range replacement: electric-to-induction ($100) or gas-to-induction ($750). Not combinable with smud-induction-gas-to-induction.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -110,7 +112,9 @@
         ],
         "window": "within 180 days of purchase"
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-induction-electric-to-induction"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -137,7 +141,7 @@
           "verified": true
         }
       ],
-      "notes": "Requires before and after photos. Cooktop or range must measure 24 inches or larger. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "notes": "Requires before and after photos. Cooktop or range must measure 24 inches or larger. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one induction cooktop/range replacement: electric-to-induction ($100) or gas-to-induction ($750). Not combinable with smud-induction-electric-to-induction.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -177,7 +181,11 @@
         "who_submits": "contractor",
         "documents": []
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-65gal",
+        "smud-hpwh-gas-to-electric-80gal",
+        "smud-hpwh-electric-to-electric"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -210,7 +218,7 @@
           "verified": true
         }
       ],
-      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives.",
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-65gal, smud-hpwh-gas-to-electric-80gal, smud-hpwh-electric-to-electric.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -250,7 +258,11 @@
         "who_submits": "contractor",
         "documents": []
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-50gal",
+        "smud-hpwh-gas-to-electric-80gal",
+        "smud-hpwh-electric-to-electric"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -283,7 +295,7 @@
           "verified": true
         }
       ],
-      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives.",
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-50gal, smud-hpwh-gas-to-electric-80gal, smud-hpwh-electric-to-electric.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -323,7 +335,11 @@
         "who_submits": "contractor",
         "documents": []
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-50gal",
+        "smud-hpwh-gas-to-electric-65gal",
+        "smud-hpwh-electric-to-electric"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -356,7 +372,7 @@
           "verified": true
         }
       ],
-      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives.",
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-50gal, smud-hpwh-gas-to-electric-65gal, smud-hpwh-electric-to-electric.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -396,7 +412,11 @@
         "who_submits": "contractor",
         "documents": []
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-hpwh-gas-to-electric-50gal",
+        "smud-hpwh-gas-to-electric-65gal",
+        "smud-hpwh-gas-to-electric-80gal"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -429,7 +449,7 @@
           "verified": true
         }
       ],
-      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives.",
+      "notes": "Unit must meet NEEA Tier III or IV and include a thermostatic mixing valve. Can be stacked with statewide and federal incentives. Alternatives, one per home: one heat pump water heater: the rebate is set by tank size and the fuel it replaces. Not combinable with smud-hpwh-gas-to-electric-50gal, smud-hpwh-gas-to-electric-65gal, smud-hpwh-gas-to-electric-80gal.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -468,7 +488,10 @@
         "who_submits": "contractor",
         "documents": []
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-go-electric-smart-panel-meter-replacement",
+        "smud-go-electric-meter-panel-replacement"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -507,7 +530,7 @@
           "verified": true
         }
       ],
-      "notes": "For projects that do not increase panel size; limited to service amperage of 200 amps or less and listed qualified smart panel models. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "notes": "For projects that do not increase panel size; limited to service amperage of 200 amps or less and listed qualified smart panel models. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one panel project: smart panel ($2,000), smart panel with like-for-like meter panel replacement ($2,500), or like-for-like meter panel replacement ($1,500). Not combinable with smud-go-electric-smart-panel-meter-replacement, smud-go-electric-meter-panel-replacement.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -546,7 +569,10 @@
         "who_submits": "contractor",
         "documents": []
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-go-electric-smart-panel",
+        "smud-go-electric-meter-panel-replacement"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -585,7 +611,7 @@
           "verified": true
         }
       ],
-      "notes": "Like-for-like replacement must keep the same amperage and must replace an unsafe panel. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "notes": "Like-for-like replacement must keep the same amperage and must replace an unsafe panel. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one panel project: smart panel ($2,000), smart panel with like-for-like meter panel replacement ($2,500), or like-for-like meter panel replacement ($1,500). Not combinable with smud-go-electric-smart-panel, smud-go-electric-meter-panel-replacement.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -624,7 +650,10 @@
         "who_submits": "contractor",
         "documents": []
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "smud-go-electric-smart-panel",
+        "smud-go-electric-smart-panel-meter-replacement"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -663,20 +692,20 @@
           "verified": true
         }
       ],
-      "notes": "Requires completing a heat pump conversion replacing a gas furnace or gas water heater; panel amperage must stay the same and the old panel must be unsafe. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "notes": "Requires completing a heat pump conversion replacing a gas furnace or gas water heater; panel amperage must stay the same and the old panel must be unsafe. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Alternatives, one per home: one panel project: smart panel ($2,000), smart panel with like-for-like meter panel replacement ($2,500), or like-for-like meter panel replacement ($1,500). Not combinable with smud-go-electric-smart-panel, smud-go-electric-smart-panel-meter-replacement.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
     {
-      "program_id": "smud-go-electric-subpanel",
-      "name": "SMUD Go Electric Sub-panel Installation Rebate",
+      "program_id": "smud-go-electric-circuits",
+      "name": "SMUD Go Electric sub-panel and new circuits (range, cooktop, dryer)",
       "agency": "SMUD",
       "level": "utility",
       "goal": "smb_efficiency",
       "amount": {
-        "type": "fixed",
-        "value": 500,
-        "unit": "subpanel",
+        "type": "up_to",
+        "value": 2000,
+        "unit": "sub-panels and circuits combined",
         "cap": 2000
       },
       "eligibility": {
@@ -740,50 +769,7 @@
           "quote": "Our Go Electric rebates help you make your house electric ready.",
           "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
           "verified": true
-        }
-      ],
-      "notes": "Requires a heat pump conversion; the $2,000 cap is the combined total for subpanels and circuits. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
-      "indexed_at": "2026-12-12T21:17:16.948Z",
-      "source_id": "smud"
-    },
-    {
-      "program_id": "smud-go-electric-range-circuit",
-      "name": "SMUD Go Electric New Range Circuit Rebate",
-      "agency": "SMUD",
-      "level": "utility",
-      "goal": "smb_efficiency",
-      "amount": {
-        "type": "fixed",
-        "value": 500,
-        "unit": "circuit",
-        "cap": 2000
-      },
-      "eligibility": {
-        "applicant": [
-          "property_owner"
-        ],
-        "property_type": [
-          "single_family",
-          "multifamily"
-        ],
-        "income_qualified_only": false
-      },
-      "status": "open",
-      "status_as_of": null,
-      "deadline": null,
-      "requires_preapproval": false,
-      "contractor": {
-        "required": "approved_list"
-      },
-      "funding": {
-        "published": false
-      },
-      "application": {
-        "who_submits": "contractor",
-        "documents": []
-      },
-      "cannot_combine_with": [],
-      "evidence": [
+        },
         {
           "field": "amount",
           "quote": "Add new range circuit: $500 rebate",
@@ -792,194 +778,18 @@
         },
         {
           "field": "amount",
-          "quote": "$500 paid for each eligible subpanel or circuit, up to a total of $2,000.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "status",
-          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
-          "verified": true
-        },
-        {
-          "field": "contractor",
-          "quote": "Must use a participating contractor in the SMUD Contractor Network to submit rebates.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "application",
-          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "eligibility",
-          "quote": "Our Go Electric rebates help you make your house electric ready.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        }
-      ],
-      "notes": "Requires a heat pump conversion; circuit must be wired to the source with wire and breaker. The $2,000 cap is combined for subpanels and circuits. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
-      "indexed_at": "2026-12-12T21:17:16.948Z",
-      "source_id": "smud"
-    },
-    {
-      "program_id": "smud-go-electric-cooktop-circuit",
-      "name": "SMUD Go Electric New Cooktop Circuit Rebate",
-      "agency": "SMUD",
-      "level": "utility",
-      "goal": "smb_efficiency",
-      "amount": {
-        "type": "fixed",
-        "value": 500,
-        "unit": "circuit",
-        "cap": 2000
-      },
-      "eligibility": {
-        "applicant": [
-          "property_owner"
-        ],
-        "property_type": [
-          "single_family",
-          "multifamily"
-        ],
-        "income_qualified_only": false
-      },
-      "status": "open",
-      "status_as_of": null,
-      "deadline": null,
-      "requires_preapproval": false,
-      "contractor": {
-        "required": "approved_list"
-      },
-      "funding": {
-        "published": false
-      },
-      "application": {
-        "who_submits": "contractor",
-        "documents": []
-      },
-      "cannot_combine_with": [],
-      "evidence": [
-        {
-          "field": "amount",
           "quote": "Add new cooktop circuit: $500 rebate",
           "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
           "verified": true
         },
         {
           "field": "amount",
-          "quote": "$500 paid for each eligible subpanel or circuit, up to a total of $2,000.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "status",
-          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
-          "verified": true
-        },
-        {
-          "field": "contractor",
-          "quote": "Must use a participating contractor in the SMUD Contractor Network to submit rebates.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "application",
-          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "eligibility",
-          "quote": "Our Go Electric rebates help you make your house electric ready.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        }
-      ],
-      "notes": "Requires a heat pump conversion; circuit must be wired to the source with wire and breaker. The $2,000 cap is combined for subpanels and circuits. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
-      "indexed_at": "2026-12-12T21:17:16.948Z",
-      "source_id": "smud"
-    },
-    {
-      "program_id": "smud-go-electric-dryer-circuit",
-      "name": "SMUD Go Electric New Dryer Circuit Rebate",
-      "agency": "SMUD",
-      "level": "utility",
-      "goal": "smb_efficiency",
-      "amount": {
-        "type": "fixed",
-        "value": 500,
-        "unit": "circuit",
-        "cap": 2000
-      },
-      "eligibility": {
-        "applicant": [
-          "property_owner"
-        ],
-        "property_type": [
-          "single_family",
-          "multifamily"
-        ],
-        "income_qualified_only": false
-      },
-      "status": "open",
-      "status_as_of": null,
-      "deadline": null,
-      "requires_preapproval": false,
-      "contractor": {
-        "required": "approved_list"
-      },
-      "funding": {
-        "published": false
-      },
-      "application": {
-        "who_submits": "contractor",
-        "documents": []
-      },
-      "cannot_combine_with": [],
-      "evidence": [
-        {
-          "field": "amount",
           "quote": "Add new dryer circuit: $500 rebate",
           "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
           "verified": true
-        },
-        {
-          "field": "amount",
-          "quote": "$500 paid for each eligible subpanel or circuit, up to a total of $2,000.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "status",
-          "quote": "Applications will be processed on a first-come, first-served basis and are subject to efficiency requirements and program terms and conditions.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
-          "verified": true
-        },
-        {
-          "field": "contractor",
-          "quote": "Must use a participating contractor in the SMUD Contractor Network to submit rebates.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "application",
-          "quote": "Contractors are responsible for knowing the current program rules, advising customers appropriately and submitting rebates on behalf of the customer.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
-        },
-        {
-          "field": "eligibility",
-          "quote": "Our Go Electric rebates help you make your house electric ready.",
-          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-rebates",
-          "verified": true
         }
       ],
-      "notes": "Requires a heat pump conversion; circuit must be wired to the source with wire and breaker. The $2,000 cap is combined for subpanels and circuits. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "notes": "$500 per sub-panel or new range, cooktop or dryer circuit, up to $2,000 combined. Listed under 'If also completing a heat pump conversion': these rebates require replacing a gas furnace or gas water heater with a qualifying heat pump. Circuits must be wired to the source (wire and breaker).",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "smud"
     },
@@ -1154,7 +964,7 @@
       "amount": {
         "type": "per_unit",
         "value": 2,
-        "unit": "square foot"
+        "unit": "sq ft"
       },
       "eligibility": {
         "applicant": [
@@ -1211,7 +1021,7 @@
         }
       ],
       "indexed_at": "2026-12-12T21:17:16.948Z",
-      "notes": "Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line.",
+      "notes": "Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own customer-eligibility line. Paid per square foot of qualifying product; the page states no cap. A stacked total counts this rate times the engine's default unit multiplier, not your window area, unless you enter the area.",
       "source_id": "ladwp"
     },
     {
@@ -1459,7 +1269,9 @@
           "in-house labor hours and rates"
         ]
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "3cren-mhes-heat-pump-water-heater-central"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -1480,7 +1292,7 @@
           "verified": true
         }
       ],
-      "notes": "Rebate cannot exceed project cost; applies to existing multifamily properties with 5+ units in San Luis Obispo, Santa Barbara or Ventura Counties.",
+      "notes": "Rebate cannot exceed project cost; applies to existing multifamily properties with 5+ units in San Luis Obispo, Santa Barbara or Ventura Counties. Alternatives, one per home: one water-heating system per apartment: in-unit ($1,500 per item) or central ($1,250 per apartment served). Not combinable with 3cren-mhes-heat-pump-water-heater-central.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "3c-ren"
     },
@@ -1523,7 +1335,9 @@
           "in-house labor hours and rates"
         ]
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "3cren-mhes-heat-pump-water-heater-in-unit"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -1544,7 +1358,7 @@
           "verified": true
         }
       ],
-      "notes": "Rebate cannot exceed project cost; applies to existing multifamily properties with 5+ units in San Luis Obispo, Santa Barbara or Ventura Counties.",
+      "notes": "Rebate cannot exceed project cost; applies to existing multifamily properties with 5+ units in San Luis Obispo, Santa Barbara or Ventura Counties. Alternatives, one per home: one water-heating system per apartment: in-unit ($1,500 per item) or central ($1,250 per apartment served). Not combinable with 3cren-mhes-heat-pump-water-heater-in-unit.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "3c-ren"
     },
@@ -1780,7 +1594,9 @@
         ],
         "window": "purchased and installed within the calendar year"
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "socalgas-heer-storage-water-heater"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -1813,7 +1629,7 @@
           "verified": true
         }
       ],
-      "notes": "Rebate ranges from $80 to $1,500; the unit must replace a tank-type water heater in a single-family detached home.",
+      "notes": "Rebate ranges from $80 to $1,500; the unit must replace a tank-type water heater in a single-family detached home. Alternatives, one per home: one water heater replacement: tankless or storage. Not combinable with socalgas-heer-storage-water-heater.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "socalgas"
     },
@@ -1858,7 +1674,9 @@
         ],
         "window": "purchased and installed within the calendar year"
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "socalgas-heer-tankless-water-heater"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -1897,7 +1715,7 @@
           "verified": true
         }
       ],
-      "notes": "Rebate ranges from $300 to $575; unit must have UEF 0.64 or higher, be 55 gallons or less, and not be bought from a statewide participating retailer.",
+      "notes": "Rebate ranges from $300 to $575; unit must have UEF 0.64 or higher, be 55 gallons or less, and not be bought from a statewide participating retailer. Alternatives, one per home: one water heater replacement: tankless or storage. Not combinable with socalgas-heer-tankless-water-heater.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "socalgas"
     },
@@ -2193,7 +2011,7 @@
           "verified": true
         }
       ],
-      "notes": "Windows and glass doors must be Energy Star-rated. Status left unknown: the page's line describes who may apply, not whether applications are open.",
+      "notes": "Windows and glass doors must be Energy Star-rated. Status left unknown: the page's line describes who may apply, not whether applications are open. Paid per square foot of qualifying product; the page states no cap. A stacked total counts this rate times the engine's default unit multiplier, not your window area, unless you enter the area.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "riverside-pu"
     },
@@ -2264,7 +2082,7 @@
           "verified": true
         }
       ],
-      "notes": "Window film must be NFRC certified. Status left unknown: the page's line describes who may apply, not whether applications are open.",
+      "notes": "Window film must be NFRC certified. Status left unknown: the page's line describes who may apply, not whether applications are open. Paid per square foot of qualifying product; the page states no cap. A stacked total counts this rate times the engine's default unit multiplier, not your window area, unless you enter the area.",
       "indexed_at": "2026-12-12T21:17:16.948Z",
       "source_id": "riverside-pu"
     },
