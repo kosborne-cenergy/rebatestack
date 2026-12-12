@@ -1,0 +1,342 @@
+{
+  "built_at": "2026-12-12T18:00:00Z",
+  "sources": 5,
+  "programs": [
+    {
+      "program_id": "apu-heat-pump",
+      "name": "Anaheim Public Utilities Heat Pump Rebate",
+      "agency": "Anaheim Public Utilities",
+      "level": "utility",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "per_unit",
+        "value": 200,
+        "unit": "ton"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://apu.conservationrebates.com/",
+        "documents": [
+          "invoice",
+          "equipment model number"
+        ],
+        "window": "within 1 year of purchase"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$200 per Ton",
+          "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Must be a replacement heating/cooling system",
+          "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
+          "verified": true
+        },
+        {
+          "field": "window",
+          "quote": "Applicant must submit application within 1 year of purchase of the product.",
+          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+          "verified": true
+        },
+        {
+          "field": "stacking",
+          "quote": "South Coast AQMD offers an additional Heat Pump HVAC rebate that is separate from APU's rebate.",
+          "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
+          "verified": true
+        }
+      ],
+      "indexed_at": "2026-12-12T18:00:00Z",
+      "recheck": {
+        "at": "2026-12-12T18:00:00Z",
+        "result": "confirmed"
+      },
+      "source_id": "anaheim-pu"
+    },
+    {
+      "program_id": "aqmd-go-zero-sf",
+      "name": "GO ZERO Phase 2 (single-family)",
+      "agency": "South Coast AQMD",
+      "level": "air_district",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "fixed",
+        "value": 1000,
+        "unit": "system (3+ tons; $500 under 3 tons)"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "licensed_any",
+        "finder_url": "https://www.aqmd.gov/go-zero/go-zero-training"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://gozeroprogram.com/",
+        "documents": [
+          "finalized permit",
+          "photos of old and new units",
+          "model and serial numbers"
+        ],
+        "window": "installed on or after September 4, 2026"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates will range from $500 to $1,000 for most single-family households",
+          "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding",
+          "verified": true
+        },
+        {
+          "field": "window",
+          "quote": "installed on or after September 4, 2026 will be eligible",
+          "url": "https://www.aqmd.gov/go-zero",
+          "verified": true
+        },
+        {
+          "field": "documents",
+          "quote": "Rebates will not be approved without finalized permits.",
+          "url": "https://www.aqmd.gov/go-zero",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Rebates are not provided for heat pumps only replacing an AC without also replacing a gas or propane furnace.",
+          "url": "https://www.aqmd.gov/home/go-zero-faqs",
+          "verified": true
+        }
+      ],
+      "indexed_at": "2026-12-12T18:00:00Z",
+      "recheck": {
+        "at": "2026-12-12T18:00:00Z",
+        "result": "confirmed"
+      },
+      "source_id": "scaqmd"
+    },
+    {
+      "program_id": "aqmd-go-zero-smb",
+      "name": "GO ZERO small business (heat pump water heater)",
+      "agency": "South Coast AQMD",
+      "level": "air_district",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "fixed",
+        "value": 4000,
+        "unit": "system (one per business)"
+      },
+      "eligibility": {
+        "applicant": [
+          "business_owner"
+        ],
+        "property_type": [
+          "commercial"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://gozerosmallbusiness.com/",
+        "documents": [
+          "finalized permit",
+          "photos of old and new units",
+          "model and serial numbers"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Small businesses can still apply for rebates of $4,000 per qualifying heat pump system.",
+          "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "For small business rebates, the program incentivizes heat pump water heaters replacing a gas or propane water heater.",
+          "url": "https://www.aqmd.gov/home/go-zero-faqs",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The small business pilot rebate program remains open and is accepting applications.",
+          "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding",
+          "verified": true
+        }
+      ],
+      "source_id": "scaqmd"
+    },
+    {
+      "program_id": "heehra-sf",
+      "name": "HEEHRA home electrification rebate (single-family)",
+      "agency": "TECH Clean California",
+      "level": "federal",
+      "administered_by": "California Energy Commission / TECH Clean California",
+      "goal": "heat_pump",
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "closed",
+      "status_as_of": "2026-02-24",
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "status",
+          "quote": "As of February 24, 2026, HEEHRA single-family rebates are fully reserved for projects statewide.",
+          "url": "https://techcleanca.com/incentives/heehrarebates/",
+          "verified": true
+        }
+      ],
+      "source_id": "tech-clean-ca",
+      "status_note": "Single-family HEEHRA funds are fully reserved statewide since Feb 24, 2026."
+    },
+    {
+      "program_id": "irs-25c",
+      "name": "Federal Energy Efficient Home Improvement Credit (§25C)",
+      "agency": "IRS",
+      "level": "federal",
+      "goal": "heat_pump",
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "status_as_of": "2025-12-31",
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "status",
+          "quote": "will not be allowed for any property placed in service after December 31, 2025.",
+          "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+          "verified": true
+        }
+      ],
+      "source_id": "irs-energy-credits",
+      "status_note": "The federal heat pump tax credit ended for equipment placed in service after Dec 31, 2025."
+    },
+    {
+      "program_id": "tech-sce-hvac",
+      "name": "TECH Clean California heat pump incentive (advertised on SCE factsheet)",
+      "agency": "TECH Clean California",
+      "level": "state",
+      "goal": "heat_pump",
+      "amount": null,
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "closed",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Single-family incentives of $1,000 are available for new heat pump HVAC",
+          "url": "https://www.sce.com/factsheet/ConsolidatedHeatPumpPrograms",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "$20 million dollars of single-family incentives are now available to residents in the San Fernando Valley impacted by the Aliso Canyon gas storage facility",
+          "url": "https://techcleanca.com/incentives/sanfernandovalley/",
+          "verified": true
+        }
+      ],
+      "source_id": "sce",
+      "status_note": "SCE's undated factsheet still advertises $1,000, but TECH's own pages show the only open single-family offering is for San Fernando Valley ZIPs. Irvine 92618 is not eligible. Not counted."
+    }
+  ]
+}
