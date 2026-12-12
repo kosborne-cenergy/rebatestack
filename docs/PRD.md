@@ -1,6 +1,89 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.8 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v0.9 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+
+## 0. System overview and requirements (read this first)
+
+RebateStack answers one question for one person: **"What money can I actually get for this upgrade, here, right now, and what do I do to get it?"** Everything below serves that answer.
+
+### 0.1 Top down: who uses it and what they need
+
+| Actor | What they need | How they reach it (Build Day) | Later |
+|---|---|---|---|
+| **Customer** (homeowner, renter, small business in California) | Their total, what's excluded and why, what's new for them, approved contractors, how to apply | The **website**: ZIP + goal + 2 toggles → report | Shareable report link; "watch this for me" alerts; an API/MCP endpoint so other AI agents can ask on a customer's behalf |
+| **Judge / visitor** | Proof it's real: live Tavily + Claude work, a citation that clicks through | The same website, with the trace rail visible | n/a |
+| **Our team (operator)** | Sources kept current, index fresh, credits under control | Scripts + ledger + a "last refreshed" line | Scheduled runs, an admin page |
+
+### 0.2 Bottom up: how we get the data
+
+```mermaid
+flowchart LR
+  R[Registry<br/>data/ca-sources.json<br/>31 CA sources, 9 layers] --> M[Map<br/>Tavily /map<br/>program, announcement,<br/>contractor pages]
+  M --> X[Read<br/>Tavily /extract]
+  X --> F[Facts<br/>Claude Sonnet<br/>Program records + quotes]
+  F --> Q[Quote check<br/>code]
+  Q --> I[(Program index<br/>data/program-index.json)]
+  I --> D[Diff vs last build]
+  D --> C[(Change feed<br/>data/changes.json)]
+  I --> S[Serve a query]
+  C --> S
+  S --> L[Live re-check<br/>Tavily /extract + restricted /search]
+  L --> U[Customer report]
+```
+
+**Data layers, in order of trust:** the official source page (truth) → the extracted quote (verified against that page) → the program record (fields backed by quotes) → the index (all programs) → the report (filtered + stacked for one person). Nothing reaches the report without a quote that traces back down this chain.
+
+### 0.3 Agents: two teams of agents, clearly separated
+
+An **agent** here is a job with a goal, a fixed set of tools (specific Tavily endpoints + Claude), a credit budget and a pass/fail gate. Project agents run in the background and never see a customer. Customer agents run inside one request, for one person, and store nothing about them.
+
+**Project agents (work for RebateStack and keep the data true)**
+
+| Agent | Goal | Tools | Trigger | Output | Gate |
+|---|---|---|---|---|---|
+| A1 **Source Scout** | Find and maintain official sources and their program / announcement / contractor pages | /map, restricted /search, Claude Haiku | Start of day, before demo, or a new source added | `data/ca-sources.json`, `data/registry-pages/` | Official domain only; `verified` flag set by a person |
+| A2 **Index Builder** | Turn every program page into program records | /extract, Claude Sonnet (structured output) | After A1 | `data/program-index.json` | Quote check; build credit cap |
+| A3 **Change Watcher** | Find new, reopened, changed and closed programs plus announcements | diff vs last index, restricted news /search | After A2 | `data/changes.json` | Each change carries a quote + date |
+| A4 **Auditor** | Compare the index against the hand-checked answer key | code + Claude | After A2, before demo | pass/fail per demo ZIP | Demo ZIPs must pass |
+
+**Customer agents (work for one person, inside one request)**
+
+| Agent | Goal | Tools | Output | Gate |
+|---|---|---|---|---|
+| C1 **Matcher** | Which sources govern this ZIP, and which indexed programs fit this goal + profile | registry + index (no web calls) | candidate programs | profile filters applied in code |
+| C2 **Stacker** | Best legal total; exclusions with reasons | code only | stack, excluded, by-level totals | open-only total; conflict rules |
+| C3 **Re-checker** | Confirm the matched programs are still open at the same amount, and find what's new for this person | /extract (≤8 pages), restricted /search | `recheck` per program, `new_for_you` | run credit cap; steps down to index mode |
+| C4 **Application Guide** | Contractor requirement, finder link, who files, documents, order of steps | from program records | checklist | fields only from quoted evidence |
+
+### 0.4 Requirements
+
+**Data (D)**
+- **D1** Sources are official only: government, regulator, utility, CCA, air district, CPUC-authorized administrator. Each lives in the registry with its layer and coverage.
+- **D2** Every ZIP is covered at all levels: federal, state, regulator, program administrator, county, city, utility (+ CCA) and air district. A level with nothing open is shown as checked.
+- **D3** Every program field that reaches a customer (amount, status, eligibility, conflicts, contractor, application) has a verbatim quote, verified on its page. Otherwise it is `unknown`.
+- **D4** Every program record carries `indexed_at`, and every re-check carries its own time. Staleness is always visible.
+- **D5** Changes between index builds are recorded with a date and a quote.
+
+**Customer experience (X)**
+- **X1** California ZIP + 4 goal presets + 2 toggles; anything outside California is politely declined.
+- **X2** The first answer comes from the index in ≤2 s; live re-check results land within ≤20 s.
+- **X3** The report shows: total split by level; stackable programs; excluded with reason + clause; closed / waitlisted / unknown; New for you; contractor + who-files per program; ordered checklist; sources checked; times.
+- **X4** Every number opens its source page and shows its quote.
+- **X5** No account, no personal data stored. Only ZIP, goal and two toggles are used, and income is a tier, never an amount.
+- **X6** The app shows "estimates, confirm with the program" everywhere. It gives no tax or legal advice.
+
+**Agents and operations (A)**
+- **A1** Project agents run only when started by the team (Build Day). Scheduling is later.
+- **A2** Every Tavily call goes through the budget wrapper and ledger. Run, daily and build caps step the app down instead of failing.
+- **A3** Every agent emits trace events. The customer-facing trace shows C1–C4; the operator log shows A1–A4.
+- **A4** Contractors are linked from the program's own finder. We never copy, rank or recommend them.
+
+**Non-goals for Build Day:** alerts and emails, accounts, saved reports, an outside API/MCP, states other than California, filing applications for people.
+
+### 0.5 Decisions the team must make in the first 30 minutes
+1. The three demo ZIPs (§4a).
+2. Who runs A1–A3 on Build Day: Lane B runs A1 + A3, Lane C runs A2, and Lane D runs A4.
+3. One demo Tavily key and one demo Anthropic key, and who holds them.
 
 ## 1. One-line pitch
 
