@@ -1,0 +1,11 @@
+# Files never uploaded to Google Cloud Build / Cloud Run.
+.gcloudignore
+.git
+.gitignore
+.env*
+!.env.example
+node_modules/
+.next/
+test-results/
+data/credit-ledger.jsonl
+*.log
