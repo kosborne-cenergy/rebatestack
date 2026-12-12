@@ -12,6 +12,7 @@ import { buildReport, type StackContext } from "./stack";
 import { Budget } from "./budget";
 import { discover } from "./discover";
 import { news } from "./watch";
+import { recheckPrograms } from "./recheck";
 import seedIndex from "../fixtures/program-index.seed.json";
 import sampleAnaheim from "../fixtures/sample-report.json";
 import sampleIrvine from "../fixtures/sample-report-92618.json";
@@ -101,6 +102,22 @@ export async function noRecheck(programs: Program[]): Promise<RecheckResult> {
   return { programs, pages_read: 0, pages_failed: 0 };
 }
 
+/** Lane C live re-check (lib/recheck.ts), adapted to the pipeline's recheck dep.
+ *  Only with a real TAVILY_API_KEY: without one, Lane C reads saved fixture pages, and the trace must not call that "live". */
+export async function laneCRecheck(programs: Program[], onUrl: (url: string, ok: boolean) => void, budget: Budget): Promise<RecheckResult> {
+  if (!process.env.TAVILY_API_KEY) return noRecheck(programs);
+  let read = 0;
+  let failed = 0;
+  const out = await recheckPrograms(programs, (e) => {
+    if (e.type !== "url") return;
+    if (e.ok) read++;
+    else failed++;
+    onUrl(e.url, e.ok);
+  });
+  void budget; // TODO(Lane C): route the /extract call through withBudget() so it counts toward the run cap
+  return { programs: out, pages_read: read, pages_failed: failed };
+}
+
 const SEED_NEWS: ChangeItem[] = [...sampleAnaheim.new_for_you, ...sampleIrvine.new_for_you].filter(
   (n, i, a) => a.findIndex((m) => m.url === n.url) === i,
 ) as ChangeItem[];
@@ -115,7 +132,7 @@ export const defaultDeps: PipelineDeps = {
   discover, // Lane B (lib/discover.ts): ZIP -> place -> registry sources
   matchIndex: seedMatch,
   stack: buildReport,
-  recheck: noRecheck,
+  recheck: laneCRecheck, // Lane C (lib/recheck.ts): live /extract + quote check; skipped without a key
   news, // Lane B (lib/watch.ts): stored changes + live restricted /search when TAVILY_API_KEY is set
 };
 
