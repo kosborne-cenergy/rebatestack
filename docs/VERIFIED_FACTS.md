@@ -83,3 +83,14 @@ The real story is **not** "Irvine $0 vs Anaheim lots". It's: *same county, same 
 - Anaheim: APU $200/ton (you apply, within 1 year) + GO ZERO.
 - Irvine: GO ZERO only. SCE's "$1,000 TECH" line is a stale-page trap (see Update 2).
 - Both: HEEHRA single-family fully reserved, and the federal §25C credit ended.
+
+
+## Update 4: Sacramento (checked 2026-12-12, SMUD pages recorded in fixtures/95814/pages.json)
+| Fact | Status | Quote | URL |
+|---|---|---|---|
+| **SMUD heat pump HVAC rebate: up to $3,000** (gas-to-electric). "Up to $3,000" is the press release's wording; the program page lists tiers: variable-stage $3,000, two-stage $2,000, electric-to-electric $1,000 | verified (quote in recorded page) | "Up to $3,000 for gas-to-electric heat pump HVAC system conversions." | https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps |
+| Tier rows on the program page | verified | "\| Variable-stage heat pump system  - gas to electric \| $3,000 \|" | https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates |
+| Eligibility: single-family and multi-family (up to 4 units); SMUD customer with active account. No income tier stated | verified | "Eligibility for single-family and multi-family dwellings (up to 4 units)." | https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates |
+| Contractor + who files: SMUD Contractor Network contractor submits; funding-limited | verified | "Rebates are subject to availability of funding and must be submitted by a qualified participating contractor through the [SMUD Contractor Network](https://smudcontractornetwork.org/)." | https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates |
+| Status "open" rests on an UNDATED press release; no remaining-funds figure published | likely | "SMUD announced new, increased rebate levels for residential heat pump installations beginning this month." | https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps |
+| Stacks with state/federal programs; does not conflict with other indexed programs | verified | "SMUD heat pump HVAC rebates can be stacked with various statewide and federal incentive programs available." | https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates |
