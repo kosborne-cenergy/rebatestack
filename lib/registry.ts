@@ -32,7 +32,33 @@ export interface Source {
   role?: string;
 }
 
-export const SOURCES: Source[] = (registryJson as unknown as { sources: Source[] }).sources;
+/** Extra sources proposed by data lanes (data/sources.<lane>.json): water agencies, seismic, wildfire, financing...
+ *  Read at load; a file that fails to parse, or an id already in ca-sources.json, is skipped (the curated registry wins). */
+function extraSources(base: Source[]): Source[] {
+  const dir = path.join(process.cwd(), "data");
+  const seen = new Set(base.map((s) => s.id));
+  const out: Source[] = [];
+  let files: string[] = [];
+  try {
+    files = fs.readdirSync(dir).filter((f) => /^sources\.[\w-]+\.json$/.test(f)).sort();
+  } catch {
+    return out;
+  }
+  for (const f of files) {
+    try {
+      const raw = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+      const list: Source[] = Array.isArray(raw) ? raw : (raw?.sources ?? []);
+      for (const s of list) if (s && typeof s.id === "string" && s.covers && !seen.has(s.id)) { seen.add(s.id); out.push(s); }
+    } catch {
+      /* skip unreadable file */
+    }
+  }
+  return out;
+}
+
+const CURATED: Source[] = (registryJson as unknown as { sources: Source[] }).sources;
+export const EXTRA_SOURCES: Source[] = extraSources(CURATED);
+export const SOURCES: Source[] = [...CURATED, ...EXTRA_SOURCES];
 const BY_ID = new Map(SOURCES.map((s) => [s.id, s]));
 export const sourceById = (id: string): Source | undefined => BY_ID.get(id);
 
@@ -152,6 +178,8 @@ export function sourcesFor(place: Place, input?: Pick<RunInput, "goal" | "applic
   for (const s of SOURCES) if (s.layer === "cca" && covers(s)) add(s.id);
   for (const s of SOURCES) if (s.layer === "program_administrator" && s.covers.counties && covers(s)) add(s.id);
   for (const s of SOURCES) if (s.layer === "air_district" && covers(s)) add(s.id);
+  // Lane-proposed sources (water agencies, seismic, wildfire, financing): any layer, by statewide flag or county/city cover.
+  for (const s of EXTRA_SOURCES) if (s.covers.statewide || s.covers.counties?.includes("*") || covers(s)) add(s.id);
   return out;
 }
 
