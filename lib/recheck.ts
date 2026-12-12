@@ -1,0 +1,76 @@
+// Lane C. Live re-check at query time (PRD §7b Path 2): re-read the matched programs' pages in ONE /extract batch
+// and re-verify each amount and status quote. Sets Program.recheck; Lane D decides what a "changed" or "failed" program does to the total.
+import type { Emit } from "./events";
+import type { Program } from "./types";
+import { extractPages } from "./extract";
+import { canonUrl, quoteCheck } from "./quoteCheck";
+
+const MAX_PAGES = Number(process.env.RECHECK_MAX_PAGES ?? 8);
+
+/** The pages that back a program's amount and status, then any other evidence page. */
+function keyUrls(p: Program): string[] {
+  const first = p.evidence.filter((e) => e.field === "amount" || e.field === "status").map((e) => e.url);
+  return [...new Set([...first, ...p.evidence.map((e) => e.url)])];
+}
+
+export async function recheckPrograms(programs: Program[], emit: Emit): Promise<Program[]> {
+  const t = () => Date.now();
+  const t0 = t();
+  // Pick up to MAX_PAGES URLs, taking each program's most important page first.
+  const urls: string[] = [];
+  for (let round = 0; urls.length < MAX_PAGES; round++) {
+    let added = false;
+    for (const p of programs) {
+      const u = keyUrls(p)[round];
+      if (u && !urls.some((x) => canonUrl(x) === canonUrl(u)) && urls.length < MAX_PAGES) {
+        urls.push(u);
+        added = true;
+      }
+    }
+    if (!added) break;
+  }
+
+  emit({ type: "stage_start", stage: "recheck", label: `Re-checking ${programs.length} matched programs live on ${urls.length} official pages`, t: t0 });
+  const { pages, failed, fromFixture } = await extractPages(urls);
+  const failedSet = new Set(failed.map((f) => canonUrl(f.url)));
+  const livePages = fromFixture ? pages : pages.filter((p) => !failedSet.has(canonUrl(p.url)));
+  for (const u of urls) emit({ type: "url", stage: "recheck", url: u, ok: !failedSet.has(canonUrl(u)), t: t() });
+
+  const at = new Date().toISOString();
+  const readable = new Set(livePages.map((p) => canonUrl(p.url)));
+  const out = programs.map((p) => {
+    const mine = keyUrls(p).filter((u) => readable.has(canonUrl(u)));
+    if (mine.length === 0) {
+      return { ...p, recheck: { at, result: "failed" as const, note: "Official page could not be re-read just now; showing the indexed facts." } };
+    }
+    // Re-verify only the evidence whose page we re-read; keep the rest as indexed.
+    const reread = { ...p, evidence: p.evidence.filter((e) => readable.has(canonUrl(e.url))) };
+    const { programs: [checked] } = quoteCheck([reread], livePages);
+    const amountLost = !!p.amount && !checked.amount && reread.evidence.some((e) => e.field === "amount");
+    const statusLost = p.status !== "unknown" && checked.status === "unknown" && reread.evidence.some((e) => e.field === "status");
+    const evidence = p.evidence.map((e) => checked.evidence.find((c) => c.field === e.field && c.url === e.url && c.quote === e.quote) ?? e);
+    if (amountLost || statusLost) {
+      const what = [amountLost && `amount quote ("${p.evidence.find((e) => e.field === "amount")?.quote ?? ""}")`, statusLost && "status quote"].filter(Boolean).join(" and ");
+      return {
+        ...p,
+        evidence,
+        amount: amountLost ? null : p.amount,
+        status: statusLost ? ("unknown" as const) : p.status,
+        recheck: { at, result: "changed" as const, note: `The ${what} is no longer on the official page.` },
+      };
+    }
+    return { ...p, evidence, recheck: { at, result: "confirmed" as const } };
+  });
+
+  const confirmed = out.filter((p) => p.recheck?.result === "confirmed").length;
+  emit({
+    type: "stage_done",
+    stage: "recheck",
+    label: `${confirmed}/${out.length} confirmed live${fromFixture ? " (saved pages)" : ""}`,
+    count: confirmed,
+    failed: failed.length,
+    ms: t() - t0,
+    t: t(),
+  });
+  return out;
+}
