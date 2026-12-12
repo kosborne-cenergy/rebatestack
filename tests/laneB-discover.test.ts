@@ -105,13 +105,13 @@ test("news replays the recorded 92805 search from fixtures at 0 credits", async 
   }
 });
 
-test("hybrid run with Lane B deps swapped in: Anaheim $1,600, Irvine $1,000 (same as main)", async () => {
+test("hybrid run with Lane B deps swapped in: Anaheim $2,100, Irvine $1,500 (seed + wide index)", async () => {
   const deps = { ...defaultDeps, discover, news };
   const a = await runHybrid(base, () => {}, deps);
-  assert.equal(a.total, 1600);
+  assert.equal(a.total, 2100);
   assert.ok(a.new_for_you.some((n) => n.source_id === "scaqmd"));
   const i = await runHybrid({ ...base, zip: "92618" }, () => {}, deps);
-  assert.equal(i.total, 1000);
+  assert.equal(i.total, 1500);
   const unknown = await runHybrid({ ...base, zip: "92629" }, () => {}, deps);
   assert.equal(unknown.needs_address_check, true);
 });

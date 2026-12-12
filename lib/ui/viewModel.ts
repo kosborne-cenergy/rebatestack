@@ -1,7 +1,7 @@
 // Lane E support: pure view-model helpers. Report in, display strings out.
 // No React, no network, no clock reads: every string the page shows comes from the Report it is given.
 import type { AgencyLevel, ChangeItem, Evidence, Excluded, Program, Report } from "../types";
-import { DEFAULT_TONS } from "../stack";
+import { DEFAULT_TONS, perUnitQty } from "../stack";
 
 // ---------- formatting ----------
 
@@ -179,7 +179,8 @@ export function amountText(program: Program, value: number, opts: { tons?: numbe
       return `Up to ${money(a.value)}${a.unit ? ` per ${a.unit}` : ""}${capNote}`;
     case "per_unit": {
       const unit = a.unit ?? "unit";
-      const qty = opts.tons ?? DEFAULT_TONS;
+      const qty = perUnitQty(a.unit, opts.tons ?? DEFAULT_TONS);
+      if (qty === 1 && a.unit) return `${money(a.value)} per ${unit} × 1 = ${money(value)}${capNote}`;
       return `${money(a.value)} per ${unit} × ${qty} ${plural(unit, qty)} = ${money(value)}${capNote}`;
     }
     case "percent_cost": {

@@ -16,19 +16,25 @@ import { discover } from "./discover";
 import { news, type NewsTrace } from "./watch";
 import { recheckProgramsWithPages } from "./recheck";
 import { applyVerdicts, claudeVerify, type ClaudeVerdict, type VerifyPage } from "./claudeVerify";
-import seedIndex from "../fixtures/program-index.seed.json";
+import { programIndex, type IndexedProgram } from "./programIndex";
 import registry from "../data/ca-sources.json";
 
 // Which registry sources the index actually holds programs from, and which report level each source belongs to.
 // A level (or source) counts as "checked" only if we really have indexed programs from it — never just because it governs the ZIP.
 // Keyed by goal: a source that only holds heat-pump programs has not been "checked" for EV (no fake "$0 (checked)").
-const INDEXED_BY_GOAL = new Map<Goal, Set<string>>();
-for (const p of (seedIndex as unknown as { programs: { source_id?: string; goal: Goal }[] }).programs) {
-  if (!p.source_id) continue;
-  if (!INDEXED_BY_GOAL.has(p.goal)) INDEXED_BY_GOAL.set(p.goal, new Set());
-  INDEXED_BY_GOAL.get(p.goal)!.add(p.source_id);
+// Built from the merged index (seed + every data/program-index*.json, deduped: lib/programIndex.ts).
+let INDEXED_BY_GOAL: Map<Goal, Set<string>> | null = null;
+function indexedByGoal(): Map<Goal, Set<string>> {
+  if (INDEXED_BY_GOAL) return INDEXED_BY_GOAL;
+  const m = new Map<Goal, Set<string>>();
+  for (const p of programIndex().programs) {
+    if (!p.source_id) continue;
+    if (!m.has(p.goal)) m.set(p.goal, new Set());
+    m.get(p.goal)!.add(p.source_id);
+  }
+  return (INDEXED_BY_GOAL = m);
 }
-export const indexedSourcesFor = (goal: Goal): Set<string> => INDEXED_BY_GOAL.get(goal) ?? new Set();
+export const indexedSourcesFor = (goal: Goal): Set<string> => indexedByGoal().get(goal) ?? new Set();
 const LAYER_BUCKET = (layer: string): "federal" | "state" | "county" | "city" | "utility_air" =>
   layer === "federal" ? "federal" : layer === "state" || layer === "regulator" ? "state" : layer === "county" ? "county" : layer === "city" ? "city" : "utility_air";
 const SOURCE_LAYER = new Map((registry as unknown as { sources: { id: string; layer: string }[] }).sources.map((x) => [x.id, x.layer]));
@@ -46,7 +52,7 @@ export interface RouteResult {
 }
 
 /** Program as stored in the index: carries the registry id it came from. */
-export type IndexedProgram = Program & { source_id?: string };
+export type { IndexedProgram };
 
 export interface RecheckResult {
   programs: Program[]; // same programs, with `recheck` (and any changed facts) set
@@ -193,8 +199,10 @@ export function filterIndex(index: ProgramIndex, input: RunInput, sources: strin
   );
 }
 
+/** Match against the merged index: seed + every data/program-index*.json, deduped (lib/programIndex.ts). */
 export async function seedMatch(input: RunInput, sources: string[]) {
-  const index = seedIndex as unknown as ProgramIndex;
+  const merged = programIndex();
+  const index: ProgramIndex = { built_at: merged.built_at, sources: 0, programs: merged.programs };
   // Index entries never carry a live re-check stamp: only this run's re-check may set `recheck`.
   return { programs: filterIndex(index, input, sources).map(({ recheck: _r, ...p }) => p as IndexedProgram), built_at: index.built_at };
 }

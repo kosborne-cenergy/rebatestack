@@ -70,6 +70,11 @@ export function hasVerifiedAmount(p: Program): boolean {
   return p.amount !== null && p.evidence.some((e) => e.field === "amount" && e.verified);
 }
 
+/** Quantity a per_unit rate is multiplied by: the tons assumption for a per-ton rate (or no unit), else 1. */
+export function perUnitQty(unit: string | undefined, tons: number = DEFAULT_TONS): number {
+  return !unit || /\bton/i.test(unit) ? tons : 1;
+}
+
 /** Dollar value of one program under the run's assumptions. 0 when the amount is null. */
 export function programValue(p: Program, opts: { tons?: number; assumed_project_cost?: number } = {}): number {
   const a = p.amount;
@@ -83,7 +88,8 @@ export function programValue(p: Program, opts: { tons?: number; assumed_project_
       v = a.value;
       break;
     case "per_unit":
-      v = a.value * tons;
+      // Tons multiply only a per-ton rate; "$500 per unit/heat pump/apartment" is one unit for one home.
+      v = a.value * perUnitQty(a.unit, tons);
       break;
     case "percent_cost":
       // value is a percent (30 = 30%); a value <= 1 is read as a fraction (0.3 = 30%).

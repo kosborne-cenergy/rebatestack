@@ -32,9 +32,9 @@ test("honesty by goal: 92805 EV has no indexed sources, so no level is 'checked'
   assert.deepEqual(report.sources_checked, []);
 });
 
-test("honesty by goal: 92805 heat pump unchanged (federal, state, utility_air checked; total 1600)", async () => {
+test("honesty by goal: 92805 heat pump unchanged (federal, state, utility_air checked; total 2100)", async () => {
   const { report } = await run({});
-  assert.equal(report.total, 1600);
+  assert.equal(report.total, 2100);
   assert.equal(report.by_level.federal.checked, true);
   assert.equal(report.by_level.state.checked, true);
   assert.equal(report.by_level.utility_air.checked, true);
@@ -131,5 +131,5 @@ test("discover search failure: run continues, empty discovered", async () => {
   };
   const { report } = await run({}, deps);
   assert.deepEqual(report.discovered, []);
-  assert.equal(report.total, 1600);
+  assert.equal(report.total, 2100);
 });

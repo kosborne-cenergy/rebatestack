@@ -133,10 +133,10 @@ test("pipeline: no ANTHROPIC_API_KEY -> no claude stage, stack unchanged", async
   const report = await runHybrid(input, (e) => events.push(e), deps(async () => ((called = true), [])));
   assert.equal(called, false);
   assert.ok(!events.some((e) => (e.type === "stage_start" || e.type === "stage_done") && e.stage === "claude"));
-  assert.equal(report.total, 1600);
+  assert.equal(report.total, 2100); // APU 600 + GO ZERO HVAC 1000 + GO ZERO water heater 500
 });
 
 test("pipeline: verify throws -> run continues, stack unchanged", async () => {
   const report = await runHybrid(input, () => {}, deps(async () => { throw new Error("boom"); }));
-  assert.equal(report.total, 1600);
+  assert.equal(report.total, 2100); // APU 600 + GO ZERO HVAC 1000 + GO ZERO water heater 500
 });
