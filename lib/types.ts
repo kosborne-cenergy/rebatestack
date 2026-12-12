@@ -73,6 +73,15 @@ export interface Program {
   requires_preapproval: boolean;
   cannot_combine_with: string[]; // program_ids
   evidence: Evidence[];
+  indexed_at?: string; // ISO; set by scripts/build-index.ts (Path 1)
+  recheck?: { at: string; result: "confirmed" | "changed" | "failed"; note?: string }; // live re-check at query time (Path 2)
+}
+
+// data/program-index.json (Path 1 output, Lane C)
+export interface ProgramIndex {
+  built_at: string;
+  sources: number;
+  programs: Program[];
 }
 
 export interface ExtractionResult {

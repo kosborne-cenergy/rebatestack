@@ -1,6 +1,6 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.4 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v0.5 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 1. One-line pitch
 
@@ -110,6 +110,23 @@ Because the scope is California, we **already know where incentive money lives**
 - **Coverage gap:** a program on a site outside the registry is missed. A **"not in registry"** note in the UI names what we checked, and adding a source is one JSON entry plus a refresh.
 
 **Why it's better for judges:** faster (no discovery hop), cheaper (a run drops to ~10 credits, mostly `/extract`), more reliable (only official domains, so no SEO spam or third-party blogs), and an easy story to tell: "we don't search the web, we watch the 15–20 places California's money actually lives."
+
+## 7b. Two pathways, one engine: pre-indexed answers + live re-check
+
+**Path 1: Index ahead (the main path).** A build job runs before anyone visits:
+1. `scripts/refresh-registry.ts`: map every registry source's program and announcement pages.
+2. `scripts/build-index.ts`: `/extract` every program page (batches of 20), Sonnet pulls `Program[]` with quotes, `quoteCheck`, then saves to **`data/program-index.json`** (every California program, all four government levels, with source, quotes, status, `status_as_of`, `indexed_at`).
+3. Compare with the previous index: new, changed, reopened and closed programs become `ChangeItem[]` → `data/changes.json` (the "what's new" feed).
+
+Rough cost: ~26 sources × ~10 program pages ≈ 260 extracts ≈ 100–120 Tavily credits per full build, plus the Claude extraction calls. Run it at the start of Build Day and again before the demo.
+
+**Path 2: Visitor query (instant).** ZIP + goal + toggles → registry tells us which sources govern the ZIP → **filter the index** to matching programs (no web calls, ~1 s) → stack them → show the report.
+
+**Live re-check (keeps it honest and shows Tavily working).** In the same request, re-`/extract` just the 3–8 matched program pages (one batch), re-verify each amount quote and status, and update the cards in place: "re-checked live 12 s ago ✓" or "changed since index: amount now $X". A program that fails the re-check drops out of the total with its reason. Optional: one restricted news `/search` for this ZIP's sources since `indexed_at`.
+
+**Fallback:** if the index has nothing for a ZIP's source, fall back to the live pipeline (§7 steps 3–6) for that source only.
+
+**What the judge sees:** an instant answer, then the trace rail showing the live re-check landing: "Index: 214 programs from 26 sources, built 11:40 · Re-checking 6 programs live… 6/6 confirmed".
 
 ## 8. Program record schema
 
