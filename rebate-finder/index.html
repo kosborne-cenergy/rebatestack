@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>California rebate finder</title>
-<meta name="claude:search" content="A California home rebate finder with application tracking. Homeowners, renters and landlords enter an address, pick an upgrade and see which utility, retailer and state rebates apply, who runs them and whether money remains; they then track each application through review and see when more information is requested, with a status legend and a step-by-step path to approval for any application with a problem. A contractor portal for program-certified installers lists every job by stage on phone, tablet or desktop. Warm sunset-orange header, cream and peach cards, rounded friendly lettering, a status timeline, like an incentive finder plus a claims tracker.">
+<meta name="claude:search" content="A California home rebate finder with application tracking. Homeowners, renters and landlords enter an address, pick an upgrade and see which utility, retailer and state rebates apply, who runs them and whether money remains; they then track each application through review and see when more information is requested, with a status legend and a step-by-step path to approval for any application with a problem. A contractor portal for program-certified installers lists every job by stage on phone, tablet or desktop, with a quick-view card that floats beside the cursor over each job. Warm sunset-orange header, cream and peach cards, rounded friendly lettering, a status timeline, like an incentive finder plus a claims tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -137,6 +137,11 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
 .path li.end i{background:var(--ok);color:#fff}
 .path li.now{font-weight:700}
 .path small{display:block;color:var(--soft);font-size:13px;font-weight:600}
+#qv{position:fixed;z-index:20;width:min(340px,calc(100vw - 24px));background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);pointer-events:none;display:grid;gap:8px;font-size:15px}
+#qv p{margin:0}
+#qv .m{color:var(--soft)}
+#qv .nx{background:var(--badbg);color:var(--bad);border-radius:10px;padding:8px 10px;font-weight:700}
+#qv .gd{background:var(--okbg);color:var(--ok);border-radius:10px;padding:8px 10px;font-weight:700}
 footer.band{background:var(--panel);font-size:14px;color:var(--soft)}
 footer p{margin:0 0 8px;max-width:70em}
 @media(max-width:900px){.cd{grid-template-columns:minmax(0,1fr)}.cd.sel .jobs{display:none}.cd:not(.sel) .pane{display:none}.back{display:inline-flex;align-items:center;justify-self:start}.pane{position:static}}
@@ -188,6 +193,7 @@ footer p{margin:0 0 8px;max-width:70em}
  <div class="band" id="h-contractor" hidden><div class="wrap pagehead"><div><h1>Contractor portal</h1><p id="proWho"></p></div><p>For contractors the program administrator has trained and certified.</p></div></div>
 </header>
 
+<div id="qv" role="tooltip" hidden></div>
 <main class="band"><div class="wrap" id="out"></div></main>
 
 <footer class="band"><div class="wrap">
@@ -456,7 +462,7 @@ function paintForm(){
  $("cat").innerHTML=CATS.map(([k,a])=>`<button type="button" id="cat-${k}" data-k="${k}" aria-pressed="${st.cat===k}">${a}</button>`).join("");
 }
 function render(){
- const v=ui.view;
+ const v=ui.view;if(typeof qv!=="undefined"&&qv){qv.hidden=true;qvId=null}
  for(const k of ["find","applications","contractor"]){$("h-"+k).hidden=k!==v;$("t-"+k).setAttribute("aria-current",k===v?"page":"false")}
  const n=apps.filter(a=>a.cust===ME&&a.stage==="info").length;
  $("t-applications").innerHTML=`My applications${n?` <span class="dot">${n}</span>`:""}`;
@@ -487,6 +493,34 @@ $("out").addEventListener("click",e=>{
 });
 $("out").addEventListener("change",e=>{const c=e.target.closest("[data-doc]");if(!c)return;const a=apps.find(x=>x.id===ui.sel);a.docs[+c.dataset.doc][1]=c.checked?1:0;save();render()});
 $("out").addEventListener("input",e=>{if(e.target.id==="q"){ui.q=e.target.value;const pos=e.target.selectionStart;render();const q=$("q");q.focus();q.setSelectionRange(pos,pos)}});
+
+/* ---------- Quick view on hover ---------- */
+function quick(a){
+ const leg=LEGEND.find(l=>l[0]===a.stage)[1];
+ const missing=a.docs.filter(d=>!d[1]).map(d=>d[0]);
+ const last=a.hist[a.hist.length-1];
+ let next="";
+ if(a.stage==="info"&&a.need)next=(a.need.who==="applicant"?"Customer: send ":"You: fix ")+a.need.text;
+ else if(a.stage==="draft")next=missing.length?"You: add "+missing.join(", "):"You: submit to "+adminOf(a);
+ else if(a.stage==="abandoned")next="Start a new application with the fix";
+ return `<div class="tags">${tag(a)}<span class="tag">${esc(a.id)}</span></div>
+ <p class="m">${esc(leg)}</p>
+ ${next?`<p class="nx">Next step: ${esc(next)}</p>`:a.stage==="approved"?`<p class="gd">Done. ${esc(a.amt)} approved.</p>`:`<p class="m"><b>Waiting on:</b> ${esc(waitingOn(a,true))}</p>`}
+ ${missing.length&&!["approved","draft"].includes(a.stage)?`<p><b>Missing:</b> ${esc(missing.join(", "))}</p>`:""}
+ <p class="m">Last update ${esc(fmt(last.d))}: ${esc(last.ev)}${last.note?" ("+esc(last.note)+")":""}</p>`}
+const qv=$("qv");
+function placeQV(x,y){const w=qv.offsetWidth,h=qv.offsetHeight;let l=x+18,t=y+18;if(l+w>innerWidth-12)l=x-w-18;if(l<12)l=12;if(t+h>innerHeight-12)t=Math.max(12,y-h-18);qv.style.left=l+"px";qv.style.top=t+"px"}
+let qvId=null;
+$("out").addEventListener("pointermove",e=>{
+ if(e.pointerType!=="mouse"||ui.view!=="contractor")return;
+ const j=e.target.closest("[data-sel]");
+ if(!j){qv.hidden=true;qvId=null;return}
+ if(qvId!==j.dataset.sel){const a=apps.find(x=>x.id===j.dataset.sel);if(!a)return;qv.innerHTML=quick(a);qv.hidden=false;qvId=a.id}
+ placeQV(e.clientX,e.clientY)});
+$("out").addEventListener("pointerleave",()=>{qv.hidden=true;qvId=null});
+$("out").addEventListener("focusin",e=>{const j=e.target.closest("[data-sel]");if(!j||ui.view!=="contractor")return;const a=apps.find(x=>x.id===j.dataset.sel);qv.innerHTML=quick(a);qv.hidden=false;qvId=a.id;const r=j.getBoundingClientRect();placeQV(r.right-8,r.top)});
+$("out").addEventListener("focusout",()=>{qv.hidden=true;qvId=null});
+addEventListener("scroll",()=>{qv.hidden=true;qvId=null},{passive:true});
 addEventListener("hashchange",route);
 paintForm();route();
 }
