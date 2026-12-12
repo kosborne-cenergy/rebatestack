@@ -1,0 +1,12 @@
+<?php
+// Copy this file to config.local.php and fill in your real values.
+// config.local.php must NEVER be shared or committed — it holds your database password.
+return [
+    'db_dsn'      => 'mysql:host=localhost;dbname=YOUR_DATABASE;charset=utf8mb4',
+    'db_user'     => 'YOUR_DB_USER',
+    'db_password' => 'YOUR_DB_PASSWORD',
+    // Random secret used to hash visitor IPs for spam limits. Make up a long random string.
+    'ip_salt'     => 'CHANGE-ME-to-a-long-random-string',
+    // Optional: get an email each time someone registers. Leave '' to turn off.
+    'notify_email' => '',
+];

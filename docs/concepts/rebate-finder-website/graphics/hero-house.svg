@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-label="A home with solar panels, a heat pump and a rebate coin">
+  <circle cx="290" cy="230" r="200" fill="#E6F4EC"/>
+  <g stroke="#F5B83D" stroke-width="6" stroke-linecap="round">
+    <line x1="455" y1="28" x2="455" y2="42"/><line x1="455" y1="138" x2="455" y2="152"/>
+    <line x1="393" y1="90" x2="407" y2="90"/><line x1="503" y1="90" x2="517" y2="90"/>
+    <line x1="411" y1="46" x2="421" y2="56"/><line x1="489" y1="124" x2="499" y2="134"/>
+    <line x1="489" y1="56" x2="499" y2="46"/><line x1="411" y1="134" x2="421" y2="124"/>
+  </g>
+  <circle cx="455" cy="90" r="36" fill="#F5B83D"/>
+  <ellipse cx="290" cy="392" rx="250" ry="22" fill="#CFE8D8"/>
+  <rect x="150" y="205" width="240" height="180" rx="4" fill="#FFFFFF" stroke="#0E3B2E" stroke-width="5"/>
+  <polygon points="118,215 180,118 360,118 422,215" fill="#0E3B2E" stroke="#0E3B2E" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="196,134 344,134 372,196 168,196" fill="#2B6CB0"/>
+  <g stroke="#9CC6EE" stroke-width="2">
+    <line x1="233" y1="134" x2="219" y2="196"/><line x1="270" y1="134" x2="270" y2="196"/>
+    <line x1="307" y1="134" x2="321" y2="196"/><line x1="182" y1="165" x2="358" y2="165"/>
+  </g>
+  <rect x="174" y="240" width="56" height="52" rx="3" fill="#DDEFF7" stroke="#0E3B2E" stroke-width="4"/>
+  <line x1="202" y1="240" x2="202" y2="292" stroke="#0E3B2E" stroke-width="3"/><line x1="174" y1="266" x2="230" y2="266" stroke="#0E3B2E" stroke-width="3"/>
+  <rect x="310" y="240" width="56" height="52" rx="3" fill="#DDEFF7" stroke="#0E3B2E" stroke-width="4"/>
+  <line x1="338" y1="240" x2="338" y2="292" stroke="#0E3B2E" stroke-width="3"/><line x1="310" y1="266" x2="366" y2="266" stroke="#0E3B2E" stroke-width="3"/>
+  <rect x="248" y="290" width="46" height="95" rx="3" fill="#1E8A5A" stroke="#0E3B2E" stroke-width="4"/>
+  <circle cx="284" cy="340" r="4" fill="#F5B83D"/>
+  <path d="M390 340 H408" stroke="#0E3B2E" stroke-width="5"/>
+  <rect x="408" y="318" width="86" height="64" rx="8" fill="#FFFFFF" stroke="#0E3B2E" stroke-width="5"/>
+  <circle cx="440" cy="350" r="21" fill="#E6F4EC" stroke="#0E3B2E" stroke-width="4"/>
+  <g fill="#1E8A5A"><path d="M440 350 L440 332 A10 10 0 0 1 452 345 Z"/><path d="M440 350 L456 358 A10 10 0 0 1 441 367 Z"/><path d="M440 350 L424 358 A10 10 0 0 1 425 340 Z"/></g>
+  <g stroke="#0E3B2E" stroke-width="3" stroke-linecap="round"><line x1="472" y1="332" x2="484" y2="332"/><line x1="472" y1="344" x2="484" y2="344"/><line x1="472" y1="356" x2="484" y2="356"/><line x1="472" y1="368" x2="484" y2="368"/></g>
+  <g fill="none" stroke="#1E8A5A" stroke-width="3" stroke-linecap="round"><path d="M430 306 q6 -8 0 -16 q-6 -8 0 -16"/><path d="M452 306 q6 -8 0 -16 q-6 -8 0 -16"/></g>
+  <g fill="#1E8A5A"><circle cx="112" cy="372" r="22"/><circle cx="138" cy="362" r="26"/><circle cx="92" cy="382" r="14"/></g>
+  <g fill="#2FA36B"><circle cx="128" cy="352" r="12"/></g>
+  <g transform="rotate(-12 96 140)">
+    <circle cx="96" cy="140" r="34" fill="#F5B83D" stroke="#0E3B2E" stroke-width="4"/>
+    <circle cx="96" cy="140" r="25" fill="none" stroke="#0E3B2E" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="96" y="153" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#0E3B2E">$</text>
+  </g>
+  <g fill="#F5B83D"><path d="M60 230 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z"/><path d="M505 230 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/></g>
+</svg>

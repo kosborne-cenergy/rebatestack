@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Improvement Rebate Finder — Pay less to improve your home</title>
+  <meta name="description" content="We find the rebates, grants and discounts you can get for your home project and help you claim them. Free to check.">
+  <link rel="icon" href="graphics/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Pay less to improve your home — Home Improvement Rebate Finder">
+  <meta property="og:description" content="Free to check. See the rebates, grants and discounts available for your home.">
+  <meta property="og:image" content="graphics/social-share-1200x630.png">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="graphics/logo-mark.svg" alt="">
+        <span>Rebate Finder<small>Home Improvement</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#projects">Projects</a>
+        <a href="#report">Your report</a>
+        <a href="#faq">Questions</a>
+        <a class="btn btn-primary" href="register.html">Check my home free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span> For homeowners</span>
+        <h1 class="reveal">Pay less to <span class="gradient-text">improve your home.</span></h1>
+        <p class="lead reveal">Rebates, grants and discounts from your state, your city, your utility companies and more. We find the money you can get and help you claim it.</p>
+
+        <form class="zip-form reveal" action="register.html" method="get" id="zip-form" novalidate>
+          <label for="hero-zip">Your ZIP code</label>
+          <input id="hero-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Your ZIP code">
+          <button class="btn btn-primary" type="submit">Find my savings</button>
+        </form>
+        <p class="zip-error" id="zip-error" role="alert"></p>
+        <ul class="checks reveal">
+          <li>Free to check</li>
+          <li>Takes about 3 minutes</li>
+          <li>No Social Security number</li>
+        </ul>
+
+        <div class="hero-stage reveal">
+          <div class="hero-panel">
+            <img src="graphics/hero-house.svg" alt="A home with solar panels and a heat pump" width="620" height="487">
+          </div>
+          <div class="chip chip-1"><img src="graphics/icon-roof.svg" alt=""><div><strong>10+ kinds</strong><span>of home projects</span></div></div>
+          <div class="chip chip-2"><img src="graphics/icon-local.svg" alt=""><div><strong>Every source</strong><span>government, utilities &amp; more</span></div></div>
+          <div class="chip chip-3"><img src="graphics/icon-whole-home.svg" alt=""><div><strong>We help</strong><span>you apply</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How it works</span>
+          <h2>Three simple steps.</h2>
+          <p class="lead">Savings come from many different places, each with its own rules. We sort it out for you.</p>
+        </div>
+        <div class="steps">
+          <div class="glass step reveal">
+            <div class="num gradient-text">1</div>
+            <h3>Tell us about your home</h3>
+            <p>Your address, your utility companies, and the project you have in mind. Not sure yet? We’ll check everything.</p>
+          </div>
+          <div class="glass step reveal">
+            <div class="num gradient-text">2</div>
+            <h3>Get your savings report</h3>
+            <p>See what you likely qualify for, what you might qualify for, what to apply for first, and what can be combined.</p>
+          </div>
+          <div class="glass step reveal">
+            <div class="num gradient-text">3</div>
+            <h3>Claim your money</h3>
+            <p>Apply yourself with our step-by-step list, or let us help with the paperwork. Many programs require you to apply <strong>before</strong> work starts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOURCES -->
+    <section class="section" id="sources" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Where the money comes from</span>
+          <h2>We look everywhere, so you don’t have to.</h2>
+          <p class="lead">Most homeowners only hear about one or two programs. We check them all for your address.</p>
+        </div>
+        <div class="sources">
+          <div class="glass source reveal"><strong>Federal &amp; state</strong><span>Energy rebates, grants and home programs</span></div>
+          <div class="glass source reveal"><strong>City &amp; county</strong><span>Home repair, safety and neighborhood programs</span></div>
+          <div class="glass source reveal"><strong>Electric &amp; gas companies</strong><span>Rebates for heating, cooling, appliances and more</span></div>
+          <div class="glass source reveal"><strong>Water districts</strong><span>Water-saving fixtures, lawns and irrigation</span></div>
+          <div class="glass source reveal"><strong>Manufacturers &amp; stores</strong><span>Product rebates, cash back and discounts</span></div>
+          <div class="glass source reveal"><strong>Insurance companies</strong><span>Lower premiums for qualifying safety upgrades</span></div>
+          <div class="glass source reveal"><strong>Nonprofits</strong><span>Help with repairs, accessibility and weatherizing</span></div>
+          <div class="glass source reveal"><strong>Tax benefits</strong><span>Federal, state and local tax breaks that still apply</span></div>
+        </div>
+        <p class="note reveal">We only count money you don’t pay back: rebates, grants and discounts. If a program is a loan, we clearly label it as a loan.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Projects we cover</span>
+          <h2>Money back for almost any home project.</h2>
+          <p class="lead">Amounts depend on where you live, your income and the program. Where there’s a known limit, we show it.</p>
+        </div>
+
+        <div class="bento">
+          <article class="glass tile tile-hero tile-wide tile-tall reveal">
+            <img class="ico" src="graphics/icon-heat-pump.svg" alt="">
+            <h3>Heating &amp; cooling</h3>
+            <p>Heat pumps heat your home in winter and cool it in summer using far less energy. Some of the biggest rebates are for these.</p>
+            <div class="amount gradient-text">Up to $8,000</div>
+            <img class="big-ico" src="graphics/icon-heat-pump.svg" alt="">
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-roof.svg" alt="">
+            <h3>Roof, windows &amp; doors</h3>
+            <div class="amount">Varies</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-insulation.svg" alt="">
+            <h3>Insulation &amp; air sealing</h3>
+            <div class="amount"><small>Up to</small>$1,600</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-solar.svg" alt="">
+            <h3>Solar &amp; batteries</h3>
+            <div class="amount">Varies</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-panel.svg" alt="">
+            <h3>Electrical panel, wiring &amp; EV charger</h3>
+            <div class="amount"><small>Up to</small>$6,500</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-water-heater.svg" alt="">
+            <h3>Water heater</h3>
+            <div class="amount"><small>Up to</small>$1,750</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-stove.svg" alt="">
+            <h3>Kitchen &amp; laundry appliances</h3>
+            <div class="amount"><small>Up to</small>$840</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-water.svg" alt="">
+            <h3>Water-saving &amp; landscaping</h3>
+            <div class="amount">Varies</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-safety.svg" alt="">
+            <h3>Earthquake &amp; wildfire safety</h3>
+            <div class="amount">Varies</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-access.svg" alt="">
+            <h3>Accessibility &amp; aging in place</h3>
+            <div class="amount">Varies</div>
+          </article>
+          <article class="glass tile reveal">
+            <img class="ico" src="graphics/icon-repair.svg" alt="">
+            <h3>Repairs &amp; weatherizing</h3>
+            <div class="amount">Varies</div>
+          </article>
+          <article class="glass tile tile-dark tile-wide reveal">
+            <img class="ico" src="graphics/icon-whole-home.svg" alt="">
+            <h3>Not sure what you need?</h3>
+            <p>Tell us your address and we’ll check every project type for you.</p>
+            <div class="amount" style="font-size:1.1rem;"><a href="register.html" style="color:var(--gold);">Check my home free ›</a></div>
+          </article>
+        </div>
+        <p class="note reveal">“Up to” amounts are the limits in the federal home energy rebate programs that states run. A home can get up to $14,000 total from the appliance and electrical rebates. Each state opens on its own schedule and money can run out. Other savings vary by place and change often.</p>
+      </div>
+    </section>
+
+    <!-- REPORT -->
+    <section class="section" id="report" style="padding-top: 0;">
+      <div class="container report-wrap">
+        <div class="reveal">
+          <span class="eyebrow">Your savings report</span>
+          <h2>See every dollar, in plain English.</h2>
+          <p class="lead">Your free report lists each program, how much it could be worth, what you need, the deadline, and the next step.</p>
+          <ul class="checks checks-left">
+            <li>Sorted into likely, maybe and not a match, with reasons</li>
+            <li>Shows which savings can be combined</li>
+            <li>Flags programs you must apply for before work starts</li>
+            <li>Links to the official program page</li>
+          </ul>
+        </div>
+        <div class="glass report-card reveal" aria-label="Example savings report">
+          <div class="report-top">
+            <div><span class="label">Example report</span><strong>Heat pump + insulation</strong></div>
+            <span class="tag">Example only</span>
+          </div>
+          <ul class="report-lines">
+            <li><span>Project estimate</span><b>$30,000</b></li>
+            <li><span><i class="dot-likely"></i>State rebate</span><b class="minus">−$4,000</b></li>
+            <li><span><i class="dot-likely"></i>Utility rebate</span><b class="minus">−$2,500</b></li>
+            <li><span><i class="dot-maybe"></i>City grant</span><b class="minus">−$3,000</b></li>
+            <li><span><i class="dot-likely"></i>Manufacturer discount</span><b class="minus">−$1,500</b></li>
+            <li><span><i class="dot-maybe"></i>Tax benefit</span><b class="minus">−$2,000</b></li>
+          </ul>
+          <div class="report-total"><span>You could pay</span><strong>$17,000</strong></div>
+          <div class="report-legend"><span><i class="dot-likely"></i>Likely</span><span><i class="dot-maybe"></i>Maybe</span><span class="warn">⚠ Apply before work starts</span></div>
+          <p class="fine">Made-up example to show how a report looks. Your real report depends on your home, your income and the programs open where you live.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DO IT FOR ME -->
+    <section class="section" id="help" style="padding-top: 0;">
+      <div class="container">
+        <div class="difm reveal">
+          <div>
+            <span class="eyebrow eyebrow-dark">Optional</span>
+            <h2>Don’t want the paperwork? <span class="gold">We’ll do it with you.</span></h2>
+            <p>Our “Do It for Me” help takes the hard part off your plate. Nothing is ever sent without your OK.</p>
+          </div>
+          <ol class="difm-steps">
+            <li><b>We fill out the forms</b><span>for every program you choose.</span></li>
+            <li><b>We gather your documents</b><span>and tell you exactly what’s needed.</span></li>
+            <li><b>You approve</b><span>before anything is submitted.</span></li>
+            <li><b>We track it</b><span>until your money arrives.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO QUALIFIES -->
+    <section class="section" id="qualify" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Who qualifies</span>
+          <h2>Something for almost every homeowner.</h2>
+          <p class="lead">Some programs are open to everyone. Others give more to households with lower incomes. We’ll figure out where you fit.</p>
+        </div>
+        <div class="tiers">
+          <div class="glass tier featured reveal">
+            <div class="pct gradient-text">Up to 100%</div>
+            <h3>Lower income</h3>
+            <p>Some programs pay the <strong>full cost</strong> of an upgrade, up to its limit. Free repair help may also be available.</p>
+          </div>
+          <div class="glass tier reveal">
+            <div class="pct gradient-text">Up to 50%</div>
+            <h3>Middle income</h3>
+            <p>Some programs pay <strong>half the cost</strong> of an upgrade, up to its limit.</p>
+          </div>
+          <div class="glass tier reveal">
+            <div class="pct gradient-text">Still check</div>
+            <h3>Any income</h3>
+            <p>Many utility rebates, manufacturer discounts and insurance savings have no income limit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" style="padding-top: 0;">
+      <div class="container faq">
+        <div class="section-head reveal">
+          <span class="eyebrow">Questions</span>
+          <h2>Good questions. Simple answers.</h2>
+        </div>
+        <div class="glass faq-list reveal">
+          <details>
+            <summary>Does it cost anything?</summary>
+            <p>Checking your home and getting your savings report is free. You don’t have to buy anything.</p>
+          </details>
+          <details>
+            <summary>Is this a loan?</summary>
+            <p>No. We look for money you don’t pay back: rebates, grants and discounts. Some programs are loans. If one is, we label it clearly as a loan and never count it as savings.</p>
+          </details>
+          <details>
+            <summary>Are you part of the government?</summary>
+            <p>No. We are an independent company. The money comes from government programs, utility companies, manufacturers and others. We help you find it and apply.</p>
+          </details>
+          <details>
+            <summary>Can I start my project now?</summary>
+            <p>Wait until you’ve applied. Many programs only pay for work that was approved <strong>before</strong> it started, and some require an approved contractor or product. Your report tells you what to do in what order.</p>
+          </details>
+          <details>
+            <summary>Do you cover my area?</summary>
+            <p>Programs are different in every state, county and city. Sign up with your address and we’ll tell you what’s available there. If a program isn’t open yet, we’ll let you know when it opens.</p>
+          </details>
+          <details>
+            <summary>What happened to the federal energy tax credits?</summary>
+            <p>The federal tax credits for home energy upgrades ended for work finished after December 31, 2025. Other rebates, grants and some state or local tax benefits may still apply.</p>
+          </details>
+          <details>
+            <summary>Do I pay tax on a rebate?</summary>
+            <p>It depends on the program. The IRS has said the federal home energy rebates generally don’t count as income. Ask a tax professional about your own situation. We don’t give tax advice.</p>
+          </details>
+          <details>
+            <summary>What do you do with my information?</summary>
+            <p>We only use it to find your savings and help you apply. We never sell it, and we never ask for your Social Security number or bank details to check your home. Read our <a href="#">Privacy Policy</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container">
+      <div class="cta reveal">
+        <h2>See what your home can get.</h2>
+        <p>Free to check. Takes about 3 minutes. No Social Security number.</p>
+        <a class="btn btn-gold btn-lg" href="register.html">Check my home free</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="index.html"><img src="graphics/logo-mark.svg" alt=""><span>Home Improvement Rebate Finder</span></a>
+        <div class="footer-links">
+          <a href="register.html">Sign up</a>
+          <a href="#faq">Questions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+          <a href="mailto:hello@example.com">Contact</a>
+        </div>
+      </div>
+      <p class="disclaimer">Home Improvement Rebate Finder is an independent company. We are not part of the IRS, the U.S. Department of Energy, or any government agency. Program amounts, rules and availability are different in each place and can change. Signing up does not guarantee any rebate, grant or discount. We do not give tax, legal or financial advice. &copy; <span id="year">2026</span> Home Improvement Rebate Finder.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Fade sections in as you scroll
+    const io = 'IntersectionObserver' in window && new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+    // ZIP code box: check it's 5 digits, then go to the sign-up page
+    const zipForm = document.getElementById('zip-form');
+    const zipInput = document.getElementById('hero-zip');
+    const zipError = document.getElementById('zip-error');
+    zipInput.addEventListener('input', () => { zipInput.value = zipInput.value.replace(/\D/g, '').slice(0, 5); zipError.textContent = ''; });
+    zipForm.addEventListener('submit', e => {
+      if (!/^\d{5}$/.test(zipInput.value)) {
+        e.preventDefault();
+        zipError.textContent = 'Please enter a 5-digit ZIP code.';
+        zipInput.focus();
+      }
+    });
+  </script>
+</body>
+</html>
