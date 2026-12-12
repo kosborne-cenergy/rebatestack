@@ -1,12 +1,64 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.9 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v1.0 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
-## 0. System overview and requirements (read this first)
+## 0. The customer experience (start with the end in mind)
+
+Everything in this PRD exists to produce this experience. If a feature doesn't show up on this page, it's not Build Day work.
+
+### The five questions a customer must be able to answer in under 2 minutes
+1. **How much can I get?** (a total, split by who pays it)
+2. **Why do I qualify, and what am I not getting and why?**
+3. **Is it still open today?**
+4. **Who has to do the work, and who files?**
+5. **What do I do first?**
+
+### The journey: one page, top to bottom
+
+**Step 1 — Ask (5 seconds).** Headline: *"California rebates you can actually get, checked today."* The customer enters a ZIP, picks a goal (heat pump · EV + charger · small-business upgrade · solar + battery), says whether they own, rent or run a business, and ticks whether they're income-qualified. Two example chips, "Anaheim heat pump" and "Irvine heat pump", let a judge try it in one click.
+
+**Step 2 — The answer (about 1 second, from the index).**
+> **Up to $X available now for a heat pump in 92805**
+> Federal $0 (checked) · State $0 (checked) · Air district $X · Utility $Y · City $0 (checked) · County $0 (checked)
+> 9 official sources checked · index built 11:40
+
+**Step 3 — It proves itself live (5–20 seconds).** A slim trace rail on the left fills in: *Re-checking 4 programs on their official pages… ✓ GO ZERO confirmed · ✓ Anaheim PU confirmed · Searching announcements from your 9 sources…* Each card gets a "re-checked live 12 s ago ✓" badge. If anything changed, the card updates in place and says what changed.
+
+**Step 4 — Your money (program cards).** One card per program in the stack:
+- amount and how it's computed ("$200 per ton × 3 tons = $600")
+- **why you qualify** (the eligibility line, quoted)
+- conditions (e.g. "finalized permit + before/after photos required")
+- **who does the work:** "approved contractor required" + **Find an approved contractor** (opens the program's own finder)
+- **who files:** contractor / you, with the portal link and the time window
+- source chip; hover shows the exact quote, click opens the page
+
+**Step 5 — Traps we caught (the trust builder).**
+- *HEEHRA (state, federal funds): fully reserved for single-family since Feb 24, 2026, not counted.*
+- *Federal §25C heat pump credit: ended for property placed in service after Dec 31, 2025, not counted.*
+- *Program X: can't be combined with Program Y; we kept the bigger one.*
+
+**Step 6 — New for you.** Announcements and changes from this person's sources only, e.g. *"GO ZERO Phase 2: $60.2M approved Oct 2, 2026; heat pumps installed on or after Sep 4, 2026 qualify."*
+
+**Step 7 — Your plan.** A numbered checklist in the order that keeps the money: choose a contractor approved for every program you're stacking → reserve where required → pull the permit → install → photos + invoice → who files what, where, by when. Print / copy button.
+
+**Step 8 — Compare a neighbor.** *"Try 92618 (Irvine)"*: the same goal ten miles away gives a different stack. That's the local-impact moment.
+
+### What the customer never sees
+A spinner with no steps, an error screen, a number without a source, a guessed status, a contractor we chose for them, or a request for their name, address, income amount or email.
+
+### Worked demo example (facts checked 2026-12-12 on official pages; amounts subject to change)
+| Program | Fact | Source |
+|---|---|---|
+| South Coast AQMD GO ZERO Phase 2 | Board approved $60.2M on Oct 2, 2026. Single-family $500–$1,000, or $1,000–$2,000 in overburdened communities. Installs on or after Sep 4, 2026. Finalized permit + old/new unit photos required. Single-family portal live | aqmd.gov/go-zero · aqmd.gov/home/go-zero-faqs · AQMD Oct–Dec 2026 newsletter |
+| HEEHRA (TECH Clean California) | Single-family fully reserved since Feb 24, 2026; multifamily since Sep 1, 2026 | techcleanca.com/incentives/heehrarebates/ |
+| Federal §25C / §25D / §30D / §25E / §30C | Ended (dates in §13) | IRS P.L. 119-21 FAQ |
+| Anaheim Public Utilities; SCE (Irvine) | Being checked; not used until confirmed | anaheim.net · sce.com |
+
+## 0b. System overview and requirements
 
 RebateStack answers one question for one person: **"What money can I actually get for this upgrade, here, right now, and what do I do to get it?"** Everything below serves that answer.
 
-### 0.1 Top down: who uses it and what they need
+### 0b.1 Top down: who uses it and what they need
 
 | Actor | What they need | How they reach it (Build Day) | Later |
 |---|---|---|---|
@@ -14,7 +66,7 @@ RebateStack answers one question for one person: **"What money can I actually ge
 | **Judge / visitor** | Proof it's real: live Tavily + Claude work, a citation that clicks through | The same website, with the trace rail visible | n/a |
 | **Our team (operator)** | Sources kept current, index fresh, credits under control | Scripts + ledger + a "last refreshed" line | Scheduled runs, an admin page |
 
-### 0.2 Bottom up: how we get the data
+### 0b.2 Bottom up: how we get the data
 
 ```mermaid
 flowchart LR
@@ -33,7 +85,7 @@ flowchart LR
 
 **Data layers, in order of trust:** the official source page (truth) → the extracted quote (verified against that page) → the program record (fields backed by quotes) → the index (all programs) → the report (filtered + stacked for one person). Nothing reaches the report without a quote that traces back down this chain.
 
-### 0.3 Agents: two teams of agents, clearly separated
+### 0b.3 Agents: two teams of agents, clearly separated
 
 An **agent** here is a job with a goal, a fixed set of tools (specific Tavily endpoints + Claude), a credit budget and a pass/fail gate. Project agents run in the background and never see a customer. Customer agents run inside one request, for one person, and store nothing about them.
 
@@ -55,7 +107,7 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 | C3 **Re-checker** | Confirm the matched programs are still open at the same amount, and find what's new for this person | /extract (≤8 pages), restricted /search | `recheck` per program, `new_for_you` | run credit cap; steps down to index mode |
 | C4 **Application Guide** | Contractor requirement, finder link, who files, documents, order of steps | from program records | checklist | fields only from quoted evidence |
 
-### 0.4 Requirements
+### 0b.4 Requirements
 
 **Data (D)**
 - **D1** Sources are official only: government, regulator, utility, CCA, air district, CPUC-authorized administrator. Each lives in the registry with its layer and coverage.
@@ -80,7 +132,7 @@ An **agent** here is a job with a goal, a fixed set of tools (specific Tavily en
 
 **Non-goals for Build Day:** alerts and emails, accounts, saved reports, an outside API/MCP, states other than California, filing applications for people.
 
-### 0.5 Decisions the team must make in the first 30 minutes
+### 0b.5 Decisions the team must make in the first 30 minutes
 1. The three demo ZIPs (§4a).
 2. Who runs A1–A3 on Build Day: Lane B runs A1 + A3, Lane C runs A2, and Lane D runs A4.
 3. One demo Tavily key and one demo Anthropic key, and who holds them.
@@ -314,7 +366,7 @@ The source plan (a Gemini conversation) states several facts that were never che
    - §30C (home charger) ends for property *placed in service* after 30 Jun 2026.
 
    Our quotes came through a page-summarizing fetch tool, so re-read the IRS page before quoting it word for word. Not legal or tax advice.
-2. **Still unverified:** California HEEHRA single-family funding "fully reserved" as of 24 Feb 2026, plus the SCAQMD and Anaheim Public Utilities figures. Lane D confirms each on the program's own page or drops it. The app finds current status live anyway.
+2. **Checked 2026-12-12 on official pages:** HEEHRA single-family fully reserved since Feb 24, 2026, and multifamily since Sep 1, 2026 (techcleanca.com). GO ZERO Phase 2: $60.2M approved Oct 2, 2026, with installs on or after Sep 4, 2026 eligible (aqmd.gov). **Not supported:** "income verifications after Feb 24 aren't processed", so don't use it. The CEC's HEEHRA page is stale and still reads "available"; TECH is the authority. HEEHRA Phase II ($152M) is "not yet available", so watch for it. **Still checking:** Anaheim PU $200/ton and SCE heat pump offers.
 3. ~~Tavily parameter names and limits~~ **Confirmed 2026-12-12**, see `docs/TAVILY_NOTES.md`. Snapshot was not found in Tavily's docs, so don't plan on it.
 4. Event rules: judging criteria, demo length, submission format and whether Snapshot is available. Confirm at kickoff.
 
