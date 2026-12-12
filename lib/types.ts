@@ -125,6 +125,17 @@ export interface Report {
   registry_refreshed_at: string; // ISO timestamp of the last scripts/refresh-registry.ts run
 }
 
+// ---- Lane A: run modes + credit budget (PRD §11a) ----
+export type RunMode = "hybrid" | "index" | "live";
+
+export interface CreditMeter {
+  mode: RunMode; // mode actually used for this run (may be stepped down)
+  stepped_down_reason?: "run_cap" | "daily_cap" | "offline";
+  run_credits: number; // Tavily credits charged this run (from include_usage)
+  today_credits: number;
+  daily_cap: number;
+}
+
 // ---- Lane A: SSE events the UI (Lane E) renders ----
 export type TraceStage = "discover" | "map" | "rank" | "extract" | "facts" | "gapfill" | "stack";
 

@@ -1,6 +1,6 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.5 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v0.6 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 1. One-line pitch
 
@@ -174,6 +174,29 @@ Rough cost: ~26 sources × ~10 program pages ≈ 260 extracts ≈ 100–120 Tavi
 - Target: under 30 seconds end to end on a live run.
 - Tavily cost per live run: about 10 credits (advanced extract of ~14 URLs ≈ 6, plus up to 2 restricted searches ≈ 4). A full registry refresh is about 2 credits per 10 pages mapped per source. Cost isn't the constraint; latency is, and the registry removes the slowest hop.
 
+## 11a. Credit budget and run modes: never run out mid-demo
+
+Tavily supports both pathways, so the app runs in **one of three modes**, chosen by config and stepped down automatically when credits run low:
+
+| Mode | What runs | Tavily credits per visitor query | When |
+|---|---|---|---|
+| `hybrid` (default) | index filter → instant report → live re-check of matched pages | ~2–4 (one `/extract` batch of 3–8 pages) | normal |
+| `index` | index filter only; cards show "as of index HH:MM", no live calls | 0 | budget low, Wi-Fi bad, or many judges hitting it at once |
+| `live` | full live pipeline for the ZIP (§7) | ~10 | source missing from the index, or to demo the raw pipeline |
+
+Plus the background jobs: registry refresh (~2 credits / 10 pages mapped) and index build (~100–120 per full build).
+
+**Budget guard (`lib/budget.ts`, Lane A):**
+- Every Tavily call goes through one wrapper that sends `include_usage: true`, reads the credits actually charged, and adds them to a ledger (`data/credit-ledger.jsonl`: time, endpoint, credits, run id).
+- Env caps: `TAVILY_RUN_CAP` (per query, default 6), `TAVILY_DAILY_CAP` (default 1,500 per key), `TAVILY_BUILD_CAP` (per index build, default 200).
+- **Stepping down, never failing:** a query that would pass its cap skips the re-check and shows "served from index". Once the daily cap is reached, the app switches to `index` mode and the footer says so. A build that hits its cap stops, saves what it has, and lists the sources it skipped.
+- **Reuse before re-reading:** a page re-checked in the last `RECHECK_TTL` (default 30 min) is not fetched again. Its last result is reused and labelled with its time. Many judges hitting the same ZIP cost one re-check, not one each.
+- The trace rail and footer show credits: "this run: 3 credits · today: 412 / 1,500 · mode: hybrid".
+
+**Keys:** each teammate develops on their own Tavily key, so one person's experiments can't drain the demo. The **demo key is used only on the demo laptop and the index build**, and its ledger is checked at 3:00 and 4:00.
+
+**Claude tokens get the same treatment:** extraction runs at index-build time, not per visitor. A visitor query sends Claude only the re-checked pages (or nothing in `index` mode). The large system prompt is cached.
+
 ## 12. Build plan (5 hours)
 
 | Time | Work | Done when |
@@ -223,7 +246,8 @@ The app's own output avoids this problem by design: every number is quoted from 
 |---|---|---|
 | Program pages are PDFs or JS-heavy | Missing amounts | Advanced extract; fall back to "unknown"; pick demo ZIPs tested in hour 1 |
 | Model misreads a table | Wrong dollar figure | Quote check + code-side math |
-| Latency over 30 s | Weak live demo | Parallel searches, cap URLs at 14, cached mode |
+| Latency over 30 s | Weak live demo | Index-first answer, cap URLs at 14, cached mode |
+| Tavily credits run out | Live calls fail during the demo | Per-run / daily / build caps; automatic step-down to `index` mode; re-check reuse window; separate demo key |
 | Kickoff prompt doesn't fit incentives | Low local-impact score | Fallback: permit / zoning feasibility auditor on the same pipeline |
 | Program lives on a site not in the registry | Missed money | "Not in registry" note lists sources checked; adding a source = one JSON entry + refresh |
 | Overclaiming | Trust loss with judges | Disclaimer, open-only totals, "unknown" bucket |
