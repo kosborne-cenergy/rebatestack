@@ -211,8 +211,9 @@ const TESTS: { id: string; title: string; run: (c: Ctx) => Promise<void> }[] = [
       if (!rep) return;
       check("T2", "no Anaheim PU in stack", !rep.stack.some((s) => isAnaheimPU(s.program)), "");
       check("T2", "stack has GO ZERO", rep.stack.some((s) => isGoZero(s.program)), "");
-      const tech = rep.excluded.find((e) => /tech|sce/i.test(`${text(e.program)} ${e.detail}`));
-      check("T2", "an excluded item mentions TECH/SCE", !!tech, tech ? tech.program.name : `excluded: ${rep.excluded.map((e) => e.program.name).join(" | ")}`);
+      // The stale SCE factsheet trap specifically (not HEEHRA, whose text also says TECH).
+      const tech = rep.excluded.find((e) => e.program.program_id === "tech-sce-hvac" || (/sce/i.test(`${text(e.program)} ${e.detail}`) && !/heehra/i.test(e.program.name)));
+      check("T2", "SCE/TECH stale-factsheet trap excluded as closed", !!tech && tech.reason === "closed", tech ? `${tech.program.name} (${tech.reason})` : `excluded: ${rep.excluded.map((e) => e.program.name).join(" | ")}`);
       if (c.t1Total === undefined) check("T2", "total < T1 total", false, "T1 total unavailable (T1 skipped or failed)", true);
       else check("T2", "total < T1 total", rep.total < c.t1Total, `T2 ${rep.total} vs T1 ${c.t1Total}`);
       check("T2", "report is not the sample fixture", !rep.sample, rep.sample ? "sample: true (route still serves the mock)" : "", true);
