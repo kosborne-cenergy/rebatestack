@@ -1,10 +1,10 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.3 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
+2026-12-12 · Draft v0.4 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 1. One-line pitch
 
-Enter a California ZIP code, an upgrade goal and two profile toggles. RebateStack finds every city, county, utility, air-district and California state incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
+Enter a California ZIP code, an upgrade goal and two profile toggles. RebateStack checks all four levels of government (city, county, California state and federal) plus the person's utility and air district, finds every incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
 
 ## 1a. The moat: where to look, what's new, what's relevant to you
 
@@ -53,7 +53,9 @@ California is a good single-state proof because one ZIP can sit under several la
 | Community choice aggregators | e.g. Clean Power Alliance, MCE, Peninsula Clean Energy, Orange County Power Authority |
 | Air districts | South Coast AQMD, Bay Area AQMD, San Joaquin Valley APCD, Sacramento Metro AQMD |
 | State programs | California Energy Commission home-electrification rebates (HEEHRA / HOMES), TECH Clean California, Clean Cars 4 All, Self-Generation Incentive Program (SGIP) |
-| Federal (shown only to explain what's gone) | §25C, §25D, §30D, §25E, §30C, all ended; see §13 |
+| City | City sustainability / climate / small-business pages, e.g. Los Angeles, Irvine, Anaheim, Sacramento, SF Environment |
+| County | County sustainability and economic-development pages, e.g. LA County, Orange County, Sacramento County |
+| Federal | **Still live:** federal money delivered through the state (HEEHRA / HOMES via the CEC) and business programs (e.g. USDA REAP for rural small businesses; §179D-type deductions, which need a check). **Ended:** §25C, §25D, §30D, §25E, §30C (see §13), shown so users stop counting on them |
 
 **Demo ZIP picks:** pick two Orange County or LA-area ZIPs, one served by SCE and one by a municipal utility (e.g. Anaheim or LADWP), plus one Bay Area or Sacramento (SMUD) ZIP. Lane D confirms all three in hour 1.
 
@@ -70,7 +72,7 @@ Presets instead of free text keep every search query sharp, and an odd input can
 
 ## 6. Output (right panel)
 
-1. **Hero number:** total estimated stack (open programs only), plus the count of agencies and pages checked.
+1. **Hero number:** total estimated stack (open programs only), **split by level: Federal · State · County · City · Utility / air district**. A level with nothing open shows "$0 (checked)", so the person knows it was looked at, not skipped. Plus the count of agencies and pages checked.
 2. **Stackable and open:** one card per program with the amount, the agency level (city / county / utility / air district / state), the key condition (e.g. "reserve before installation") and a source chip with favicon.
 3. **Excluded (conflict or ineligible):** programs that exist but lose to a better pick or fail a toggle, each with the verbatim clause that excludes it.
 4. **Closed, waitlisted or status unknown:** never counted in the total. "Unknown" is shown honestly rather than guessed.
@@ -134,6 +136,7 @@ Because the scope is California, we **already know where incentive money lives**
 ## 9. Stacking rules (code)
 
 1. Keep only programs that match the goal and both toggles.
+1a. Every report covers all four government levels (federal, state, county, city) plus utility and air district. Federal money administered by the state is tagged `level: federal` with `administered_by` = the state agency, and is counted once.
 2. The total counts only status = open. Waitlisted, closed and unknown programs are listed but never summed.
 3. Conflicts: build pairs from `cannot_combine_with`, then choose the combination with the highest total. Brute force is fine below ~10 programs.
 4. Percent-of-cost and caps: use one assumed project cost per goal preset and show it on screen, so the math is visible.

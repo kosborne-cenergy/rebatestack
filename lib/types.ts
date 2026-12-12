@@ -58,6 +58,7 @@ export interface Program {
   name: string;
   agency: string;
   level: AgencyLevel;
+  administered_by?: string; // e.g. federal HEEHRA money run by the CEC; counted once, under level
   goal: Goal;
   amount: {
     type: "fixed" | "per_unit" | "percent_cost" | "up_to";
@@ -104,6 +105,7 @@ export interface Report {
   input: RunInput;
   assumed_project_cost: number; // shown on screen for percent-based rebates
   total: number; // sum of stack only
+  by_level: Record<"federal" | "state" | "county" | "city" | "utility_air", { total: number; checked: boolean }>; // hero split; checked=true with total 0 shows "$0 (checked)"
   stack: { program: Program; value: number }[];
   excluded: Excluded[];
   checklist: string[];
