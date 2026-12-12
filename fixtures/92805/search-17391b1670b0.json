@@ -1,0 +1,97 @@
+{
+  "endpoint": "search",
+  "request": {
+    "query": "heat pump rebate incentive program now open, reopened, new, coming soon, waitlist or fully reserved",
+    "topic": "general",
+    "time_range": "month",
+    "include_domains": [
+      "energy.ca.gov",
+      "cpuc.ca.gov",
+      "techcleanca.com",
+      "ocgov.com",
+      "anaheim.net",
+      "socalgas.com",
+      "aqmd.gov"
+    ],
+    "max_results": 10,
+    "search_depth": "basic"
+  },
+  "recorded_at": "2026-12-12T19:33:48.776Z",
+  "response": {
+    "query": "heat pump rebate incentive program now open, reopened, new, coming soon, waitlist or fully reserved",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://cpuc.ca.gov/news-and-updates/all-news/cpuc-provides-additional-incentives-and-framework-for-electric-heat-pump-water-heater-program",
+        "title": "CPUC Provides Additional Incentives and Framework for Electric Heat Pump Water Heater Program",
+        "content": "Title: CPUC Provides Additional Incentives and Framework for Electric Heat Pump Water Heater Program",
+        "score": 0.45950055,
+        "raw_content": null,
+        "id": "da3e3b-00"
+      },
+      {
+        "url": "https://techcleanca.com/about/news/new-electrification-incentives-available-in-san-fernando-valley-residents",
+        "title": "TECH Public Reporting New Electrification Incentives Available in San Fernando Valley Residents",
+        "content": "# New Electrification Incentives Available in San Fernando Valley Residents\n## November 2, 2026\nNovember 2, 2026\n\nAs of November 2, 2026, $20 million in home electrification and upgrade incentives are available for single-family homeowners in San Fernando Valley communities.\n\nEligible households can claim $2,000 to $10,500 in incentives for a new heat pump HVAC system, heat pump water heater system, and panel upsizing. [...] Income-qualified households can claim $1,300 to $31,800 in equity incentives, which are designed to cover the full cost of remediation, weatherization, and home electrification with additional appliances, such as induction ranges and heat pump clothes dryers. Households can receive incentives for multiple appliances through the program, and these funds may be used in combination with other funding sources, if available, to cover up to 100 percent in net participant costs. [...] Contractors serving the San Fernando Valley area are encouraged to enroll in TECH Clean California. Find out more on the on the San Fernando Valley contractor training page.\n\nIn the winter, $10 million in incentives will launch for building owners with properties of two or more units to help modernize their buildings for health, comfort, and increased energy efficiency with new heat pump HVAC systems, heat pump water heater systems, and other electric upgrades.",
+        "score": 0.40115982,
+        "raw_content": null,
+        "id": "6fb7d0-01"
+      },
+      {
+        "url": "https://cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/california-solar-initiative/csi-thermal-program-solar-water-heating",
+        "title": "CSI-Thermal Program / Solar Water Heating",
+        "content": "Title: CSI-Thermal Program / Solar Water Heating",
+        "score": 0.13614832,
+        "raw_content": null,
+        "id": "51a394-02"
+      },
+      {
+        "url": "http://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/energy-efficiency/valid-survey",
+        "title": "Valid Survey",
+        "content": "Title: Valid Survey\nOutreach will be primarily by phone and the survey will be conducted by DNV Energy employees. Recruitment emails and calendar invites may come from users using the @dnv.com domain | NMEC, Net to gross, Interview Request, CA Energy Efficiency Program | October 2026 - January 2027   Emails will originate from users with the @dnv.com domain | To verify the study or its contractors, email Christina Torok at  christina.torok@cpuc.ca.gov |. | Opinion Dynamics/ESource | Email | California Contractor/Installer Survey, Heat Pump Market Study | Active between August - September 2026; Emails come from taylor williams@esource.com | peter.franzese@cpuc.ca.gov |. | Opinion Dynamics/ESource | Email | California Homeowner Survey, Single-Family Homeowner Survey, Heat Pump Market Study, \"Share your opinions in a YouGov Survey\" | Active between August - September 2026; Emails come from \"YouGov\" yougov@yougov.com | peter.franzese@cpuc.ca.gov |. | Guidehouse | Web Survey (Qualtrics) | Residential Efficiency Market, PCE FlexMarket, Pay for Performance Comfortable Home Rebate, Virtual Energy Audit Program, Single-Family Residential NMEC Program | Active between August 2026 - September 2026    Emails originating from the Qualtrics surveys platform, administered by Guidehouse | peng.gong@cpuc.ca.gov |. | Guidehouse | Email and text message (from Qualtrics) | Household Energy Upgrades Survey    Energy Savings Assistance (ESA)    California Alternate Rates for Energy (CARE)    Family Electric Rate Assistance Program (FERA) | April 2026  Emails and text messages originating from the Qualtrics surveys platform, administered by Guidehouse | kapil.kulkarni@cpuc.ca.gov |. Mitchell Analytics and local electricians | Verification and Metering Field Visits (In-Person) | Heat Pump Water  Heater Study  Energy-Efficiency  Starter Kit  Tankless Water Heaters | Active between November 2025 - August 2026  Phone calls made Quantum Analytics, Guidehouse, Jai J. Mitchell Analytics staff  Emails originating from the Qualtrics surveys platform, administered by Guidehouse and CPUCEvaluationStudies@guidehouse.com | melissa.matis@cpuc.ca.gov |. | Verdant Associates, LLC and DNV | Phone or Email to participants and non-participants, including solar contractors and residential tenants. | Verdant Associates | Web Surveys (Qualtrics) | Heat Pump Water Heater Study “Share you experience with your Heat Pump Water Heater” | Active between Dec 2024 – Jan 2026  Emails from verdant@qualtrics-research.com Emails/Phone Calls from Verdant Associates and kW Engineering Staff | garima.chatrath@cpuc.ca.gov |.",
+        "score": 0.10266401,
+        "raw_content": null,
+        "id": "4ad6b7-03"
+      },
+      {
+        "url": "http://cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/self-generation-incentive-program",
+        "title": "Self-Generation Incentive Program",
+        "content": "Title: Self-Generation Incentive Program",
+        "score": 0.064065434,
+        "raw_content": null,
+        "id": "ff6d64-04"
+      },
+      {
+        "url": "http://cpuc.ca.gov/sgip",
+        "title": "Self-Generation Incentive Program",
+        "content": "Title: Self-Generation Incentive Program",
+        "score": 0.064065434,
+        "raw_content": null,
+        "id": "242acf-05"
+      },
+      {
+        "url": "https://cpuc.ca.gov/industries-and-topics/electrical-energy/electric-power-procurement/combined-heat-and-power-program-overview",
+        "title": "Combined Heat and Power (CHP) Program Overview",
+        "content": "Title: Combined Heat and Power (CHP) Program Overview",
+        "score": 0.018511046,
+        "raw_content": null,
+        "id": "ff5d62-06"
+      },
+      {
+        "url": "https://cpuc.ca.gov/about-cpuc/transparency-and-reporting/statistics-on-open-proceedings",
+        "title": "Statistics on Open Proceedings",
+        "content": "Title: Statistics on Open Proceedings\nCalifornia Public Utilities Commission  California Public Utilities Commission. # Statistics on Open Proceedings. The Administrative Law Judge (ALJ) Division makes this information available to promote openness and transparency. This information is updated monthly. The linked spreadsheets listed below are a case processing tool that the ALJ Division uses to track work on open proceedings. The information in each spreadsheet is current as of the date listed in each link. If you are seeking information posted after the most recent spreadsheet, please use the Commission’s Web Docket Card. Each spreadsheet has four tabs:. The “Master” tab contains milestones and statistics on all open proceedings. The “Active” tab contains milestones and statistics on all proceedings that have been continuously active. The “ReOpened” tab contains milestones and statistics on all proceedings that were managed to conclusion, but subsequently reopened, usually due to an application for rehearing (a legal appeal) or a petition to modify (usually because of new facts). The “Definitions” tab contains definitions of all columns that appear in the “Master”, “Active”, and “ReOpened” tab. Refer to this tab to better understand the information in the spreadsheet. Please note that a long open period for a proceeding does not necessarily indicate non-compliance with a statutory deadline. There are many reasons why a proceeding continues to be open for more than 18 months. Most commonly, the scope of a proceeding was modified to address additional issues, and this resets the deadline for closure. In other proceedings, the Commission must await the completion of an environmental review before continuing with processing. * Proceedings Status Report August 17, 2026. * Proceedings Status Report June 23, 2026. * Proceedings Status Report May 27, 2026. * Proceedings Status Report April 2, 2026. * Proceedings Status Report January 28, 2026. * Proceedings Status Report December 16, 2025. * Proceedings Status Report October 13, 2025. * Proceedings Status Report February 24, 2025. * Proceedings Status Report March 12, 2024. * Proceeding Status April 29, 2016. * Proceeding Status March 24, 2016. * Proceeding Status, December 31, 2015. * Proceeding Status May 18, 2015. * Proceeding Status Report Feb. 17, 2015.",
+        "score": 0.008124708,
+        "raw_content": null,
+        "id": "07e0c3-07"
+      }
+    ],
+    "response_time": 0.92,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "fd038b8d-cc02-43ed-b9f4-b326abf3ee16"
+  }
+}
