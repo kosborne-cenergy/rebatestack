@@ -172,7 +172,7 @@ background:var(--bg);color:var(--ink);font:19px/1.5 Nunito,"Trebuchet MS",system
 .rs .job small{color:var(--soft);font-size:15px}
 .rs .pane{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.5vw,24px);display:grid;gap:16px;position:sticky;top:12px}
 .rs .back{display:none}
-.rs .qv{position:fixed;z-index:30;width:min(340px,calc(100vw - 24px));background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);pointer-events:none;display:grid;gap:8px;font-size:16px}
+.rs .qv{position:fixed;z-index:60;width:min(340px,calc(100vw - 24px));background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);pointer-events:none;display:grid;gap:8px;font-size:16px}
 .rs .qv p{margin:0}
 .rs .qv .m{color:var(--soft)}
 .rs .qv .nx{background:var(--badbg);color:var(--bad);border-radius:10px;padding:8px 10px;font-weight:700}

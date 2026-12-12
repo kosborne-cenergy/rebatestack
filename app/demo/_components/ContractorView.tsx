@@ -6,6 +6,7 @@ import { useState } from "react";
 import type { Report } from "@/lib/types";
 import type { Plan, TrackedRebate } from "@/lib/ui/planStore";
 import { money, programCards, trapCards } from "@/lib/ui/viewModel";
+import { LevelBadge, StatusBadge, statusFor } from "@/components/graphics";
 import { LEGEND, Legend, PathToApproval, STAGE_OF, StageTag, Steps, cardFor, shortDate, waitingOn, type Stage } from "./Stages";
 
 const FILTERS: [string, string, (s: Stage) => boolean][] = [
@@ -133,15 +134,15 @@ export function ContractorView(props: {
           <p className="subline">For each open program: where to find the approved-contractor list, who files, the documents and the install window.</p>
           {cards.length ? (
             <div className="grid">
-              {cards.map((c) => {
+              {cards.map((c, i) => {
                 const docs = c.conditions.find((x) => x.startsWith("Documents: "))?.slice(11);
                 const windowText = c.conditions.find((x) => x.startsWith("Window: "))?.slice(8);
                 const reserve = c.conditions.some((x) => x.startsWith("Reserve"));
                 return (
                   <article className="card" key={c.id}>
                     <div className="tags">
-                      <span className="tag open">✓ Open</span>
-                      <span className="tag">{c.levelLabel}</span>
+                      <StatusBadge status="open" size="sm" />
+                      {report.stack[i] && <LevelBadge level={report.stack[i].program.level} size="sm" />}
                     </div>
                     <h3>{c.title}</h3>
                     <div className="by">Run by {c.agency}</div>
@@ -198,7 +199,7 @@ export function ContractorView(props: {
             {traps.map((t) => (
               <article className="card" key={t.id}>
                 <div className="tags">
-                  <span className="tag closed">✕ {t.group}</span>
+                  <StatusBadge status={statusFor(report.excluded.find((e) => e.program.program_id === t.id)?.reason ?? "")} label={t.group} size="sm" />
                 </div>
                 <h3>{t.title}</h3>
                 <p>{t.detail}</p>
@@ -282,9 +283,13 @@ function QuickView({ item, report, x, y }: { item: TrackedRebate; report: Report
   const missing = item.docs.filter((d) => !d.done).map((d) => d.label);
   const card = cardFor(item, report);
   const w = 340;
-  const left = typeof window !== "undefined" && x + 18 + w > window.innerWidth - 12 ? x - w - 18 : x + 18;
+  const vw = typeof window !== "undefined" ? window.innerWidth : 1440;
+  const vh = typeof window !== "undefined" ? window.innerHeight : 900;
+  const left = x + 18 + w > vw - 12 ? x - w - 18 : x + 18;
+  // Open upward near the bottom so the pinned footer never covers it.
+  const pos = y > vh - 300 ? { bottom: vh - y + 18 } : { top: y + 18 };
   return (
-    <div className="qv" role="tooltip" style={{ left: Math.max(12, left), top: y + 18 }}>
+    <div className="qv" role="tooltip" style={{ left: Math.max(12, left), ...pos }}>
       <div className="tags">
         <StageTag item={item} />
       </div>
