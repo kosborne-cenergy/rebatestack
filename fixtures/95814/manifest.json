@@ -1,0 +1,167 @@
+{
+  "zip": "95814",
+  "recorded_at": "2026-12-12T19:54:59.489Z",
+  "place": {
+    "city": "Sacramento",
+    "county": "Sacramento",
+    "state": "CA"
+  },
+  "sources": [
+    "irs-energy-credits",
+    "doe-home-rebates",
+    "cpuc",
+    "cec",
+    "tech-clean-ca",
+    "sacramento-county",
+    "city-sacramento",
+    "smud",
+    "pge",
+    "sacmetro-aqmd"
+  ],
+  "pages": [
+    {
+      "url": "https://techcleanca.com/incentives/heehrarebates/",
+      "from": "evidence",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 18882
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      "from": "evidence",
+      "source_id": "irs-energy-credits",
+      "ok": true,
+      "chars": 8940
+    },
+    {
+      "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+      "from": "seed",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 26475
+    },
+    {
+      "url": "https://www.energy.ca.gov/solicitations/2026-10/rfp-26-501-homes-pay-performance-statewide-implementer",
+      "from": "seed",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 1951
+    },
+    {
+      "url": "https://techcleanca.com/incentives/",
+      "from": "seed",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 5330
+    },
+    {
+      "url": "https://techcleanca.com/heat-pump-data/budget-report/",
+      "from": "seed",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 453
+    },
+    {
+      "url": "https://techcleanca.com/incentives/sanfernandovalley/",
+      "from": "seed",
+      "source_id": "tech-clean-ca",
+      "ok": true,
+      "chars": 19056
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+      "from": "seed",
+      "source_id": "smud",
+      "ok": true,
+      "chars": 10577
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Go-Electric/Residential-Go-Electric",
+      "from": "seed",
+      "source_id": "smud",
+      "ok": true,
+      "chars": 7440
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+      "from": "seed",
+      "source_id": "smud",
+      "ok": true,
+      "chars": 22315
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+      "from": "seed",
+      "source_id": "smud",
+      "ok": true,
+      "chars": 7116
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps",
+      "from": "seed",
+      "source_id": "smud",
+      "ok": true,
+      "chars": 3017
+    },
+    {
+      "url": "https://www.airquality.org/residents/incentive-programs",
+      "from": "seed",
+      "source_id": "sacmetro-aqmd",
+      "ok": true,
+      "chars": 20801
+    },
+    {
+      "url": "https://www.energy.ca.gov/funding-opportunities",
+      "from": "mapped",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 2422
+    },
+    {
+      "url": "https://www.energy.ca.gov/programs-and-topics",
+      "from": "mapped",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 4099
+    },
+    {
+      "url": "https://www.energy.ca.gov/programs-and-topics/topics",
+      "from": "mapped",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 4297
+    },
+    {
+      "url": "https://www.energy.ca.gov/funding-opportunities/funding-workshops",
+      "from": "mapped",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 5999
+    },
+    {
+      "url": "https://www.energy.ca.gov/programs-and-topics/programs",
+      "from": "mapped",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 16108
+    },
+    {
+      "url": "https://www.energy.ca.gov/funding-opportunities/solicitations",
+      "from": "mapped",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 5585
+    },
+    {
+      "url": "https://www.energy.ca.gov/funding-opportunities/awards",
+      "from": "mapped",
+      "source_id": "cec",
+      "ok": true,
+      "chars": 4256
+    }
+  ],
+  "news": {
+    "heat_pump": []
+  },
+  "replay": "TAVILY_FIXTURES=replay TAVILY_FIXTURE_DIR=fixtures/95814"
+}
