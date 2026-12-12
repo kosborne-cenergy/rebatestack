@@ -363,6 +363,20 @@ export function newForYouGroups(report: Report): NewForYouGroups {
   return out;
 }
 
+// ---------- found on official sites (not yet verified) ----------
+
+export interface DiscoveredCard {
+  title: string;
+  url: string;
+  domain: string;
+  snippet: string;
+}
+
+/** Live finds from the "discover" stage. Links only: no amount, never part of the total. */
+export function discoveredCards(report: Report): DiscoveredCard[] {
+  return (report.discovered ?? []).map((d) => ({ title: d.title, url: d.url, domain: d.domain || hostOf(d.url), snippet: d.snippet }));
+}
+
 // ---------- footer ----------
 
 export function footerLine(report: Report): string {

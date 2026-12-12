@@ -7,9 +7,11 @@
 //   news       Lane B  replace seedNews with lib/watch.ts (refresh diff + restricted /search)
 // Server code only. No network in the defaults: they work offline, with no API keys.
 import type { Emit } from "./events";
-import type { ChangeItem, CreditMeter, DiscoveryResult, Program, ProgramIndex, Report, RunInput, TraceStage } from "./types";
+import type { ChangeItem, CreditMeter, DiscoveredItem, DiscoveryResult, Goal, Program, ProgramIndex, Report, RunInput, TraceStage } from "./types";
 import { buildReport, type StackContext } from "./stack";
-import { Budget } from "./budget";
+import { Budget, withBudget } from "./budget";
+import { search as tavilySearch, type SearchData, type SearchHit, type SearchParams, type TavilyResult } from "./tavily";
+import { domainsFor, isDocument, normUrl, sourceById } from "./registry";
 import { discover } from "./discover";
 import { news, type NewsTrace } from "./watch";
 import { recheckProgramsWithPages } from "./recheck";
@@ -19,7 +21,14 @@ import registry from "../data/ca-sources.json";
 
 // Which registry sources the index actually holds programs from, and which report level each source belongs to.
 // A level (or source) counts as "checked" only if we really have indexed programs from it — never just because it governs the ZIP.
-const INDEXED_SOURCES = new Set((seedIndex as unknown as { programs: { source_id?: string }[] }).programs.map((p) => p.source_id).filter(Boolean) as string[]);
+// Keyed by goal: a source that only holds heat-pump programs has not been "checked" for EV (no fake "$0 (checked)").
+const INDEXED_BY_GOAL = new Map<Goal, Set<string>>();
+for (const p of (seedIndex as unknown as { programs: { source_id?: string; goal: Goal }[] }).programs) {
+  if (!p.source_id) continue;
+  if (!INDEXED_BY_GOAL.has(p.goal)) INDEXED_BY_GOAL.set(p.goal, new Set());
+  INDEXED_BY_GOAL.get(p.goal)!.add(p.source_id);
+}
+export const indexedSourcesFor = (goal: Goal): Set<string> => INDEXED_BY_GOAL.get(goal) ?? new Set();
 const LAYER_BUCKET = (layer: string): "federal" | "state" | "county" | "city" | "utility_air" =>
   layer === "federal" ? "federal" : layer === "state" || layer === "regulator" ? "state" : layer === "county" ? "county" : layer === "city" ? "city" : "utility_air";
 const SOURCE_LAYER = new Map((registry as unknown as { sources: { id: string; layer: string }[] }).sources.map((x) => [x.id, x.layer]));
@@ -55,6 +64,83 @@ export interface PipelineDeps {
   news(input: RunInput, sources: string[], budget: Budget, trace?: NewsTrace): Promise<ChangeItem[]>;
   /** Claude confirms each program's status from the re-read page. Optional; defaults to claudeVerify. */
   verify?(programs: Program[], pages: VerifyPage[]): Promise<ClaudeVerdict[]>;
+  /** Tavily /search used by the "discover" stage (official sites, not yet verified). Optional; defaults to lib/tavily search. */
+  officialSearch?(p: SearchParams): Promise<TavilyResult<SearchData>>;
+}
+
+// ---- Live "found on official sites, not yet verified" (never counted, never stacked) ----
+
+const DISCOVER_GOAL_WORDS: Record<Goal, { label: string; query: string }> = {
+  heat_pump: { label: "heat pump", query: "heat pump" },
+  ev: { label: "EV and charger", query: "electric vehicle EV charger" },
+  smb_efficiency: { label: "energy efficiency", query: "energy efficiency" },
+  solar_battery: { label: "solar and battery", query: "solar battery storage" },
+};
+
+export const discoverLabel = (input: RunInput, place: RouteResult["place"]): string =>
+  `Searching official sites for more ${DISCOVER_GOAL_WORDS[input.goal].label} programs near ${place.city ?? input.zip}`;
+
+export function discoverQuery(input: RunInput, place: RouteResult["place"]): string {
+  const where = place.city ?? (place.county ? `${place.county} County` : input.zip);
+  return `${where} California residential ${DISCOVER_GOAL_WORDS[input.goal].query} rebate incentive`;
+}
+
+const hostname = (url: string): string => {
+  try {
+    return new URL(url).hostname.toLowerCase().replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+};
+
+/** Official = a government domain (.gov, .ca.gov, .ca.us) or one of this ZIP's registry domains (or a subdomain of one). */
+export function isOfficialHost(host: string, registryDomains: string[]): boolean {
+  if (!host) return false;
+  if (host.endsWith(".gov") || host.endsWith(".ca.us")) return true;
+  return registryDomains.some((d) => host === d || host.endsWith(`.${d}`));
+}
+
+/** Keep https, non-document pages on official domains that no program in the report already cites. Snippet <= 220 chars. */
+export function filterDiscovered(hits: SearchHit[], registryDomains: string[], cited: Set<string>, max = 8): DiscoveredItem[] {
+  const out: DiscoveredItem[] = [];
+  const seen = new Set(cited);
+  for (const h of hits) {
+    if (!h?.url || !h.url.startsWith("https://")) continue;
+    if (isDocument(h.url) || /\.pdf(\?|#|$)/i.test(h.url)) continue;
+    const host = hostname(h.url);
+    if (!isOfficialHost(host, registryDomains)) continue;
+    const key = normUrl(h.url);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const text = (h.content ?? "").replace(/\s+/g, " ").trim();
+    const snippet = text.length > 220 ? `${text.slice(0, 219).trimEnd()}…` : text;
+    const domain = host;
+    const source_id = registrySourceFor(host);
+    out.push({ title: (h.title ?? "").trim() || domain, url: h.url, snippet, domain, ...(source_id ? { source_id } : {}) });
+    if (out.length >= max) break;
+  }
+  return out;
+}
+
+const REGISTRY_IDS = (registry as unknown as { sources: { id: string }[] }).sources.map((x) => x.id);
+function registrySourceFor(host: string): string | undefined {
+  return REGISTRY_IDS.find((id) => {
+    const d = sourceById(id)?.domain;
+    return !!d && (host === d || host.endsWith(`.${d}`));
+  });
+}
+
+/** Every URL the report already points at (evidence, portals, finders, news), normalized. */
+export function citedUrls(report: Report): Set<string> {
+  const urls: string[] = [];
+  for (const p of [...report.stack.map((s) => s.program), ...report.excluded.map((e) => e.program)]) {
+    urls.push(...p.evidence.map((e) => e.url));
+    if (p.application?.portal_url) urls.push(p.application.portal_url);
+    if (p.contractor?.finder_url) urls.push(p.contractor.finder_url);
+    if (p.funding?.source_url) urls.push(p.funding.source_url);
+  }
+  urls.push(...report.new_for_you.map((n) => n.url));
+  return new Set(urls.map(normUrl));
 }
 
 // ---- Default deps (offline; built only from what is on main) ----
@@ -179,10 +265,11 @@ export async function runHybrid(input: RunInput, emit: Emit, deps: PipelineDeps 
     (r) => r.programs.length,
   );
 
+  const indexed = indexedSourcesFor(input.goal);
   const ctx = (programs: Program[], extra: Partial<StackContext>): StackContext => ({
     jurisdiction: route.jurisdiction,
-    sources_checked: route.sources.filter((id) => INDEXED_SOURCES.has(id)),
-    checked_levels: [...new Set(route.sources.filter((id) => INDEXED_SOURCES.has(id)).map((id) => LAYER_BUCKET(SOURCE_LAYER.get(id) ?? "")))],
+    sources_checked: route.sources.filter((id) => indexed.has(id)),
+    checked_levels: [...new Set(route.sources.filter((id) => indexed.has(id)).map((id) => LAYER_BUCKET(SOURCE_LAYER.get(id) ?? "")))],
     registry_refreshed_at: matched.built_at,
     needs_address_check: route.needs_address_check,
     ...(route.address_note ? { address_note: route.address_note } : {}),
@@ -241,9 +328,40 @@ export async function runHybrid(input: RunInput, emit: Emit, deps: PipelineDeps 
       onError: (message) => emit({ type: "error", message, t: now() }),
     }), (r) => r.length);
 
+  // Live discovery: ONE restricted /search for official pages we have not indexed yet. Only with a key; never fatal.
+  let discovered: DiscoveredItem[] = [];
+  if (process.env.TAVILY_API_KEY) {
+    const label = discoverLabel(input, route.place);
+    const start = now();
+    emit({ type: "stage_start", stage: "discover", label, t: start });
+    try {
+      const registryDomains = domainsFor(route.sources);
+      const params: SearchParams = {
+        query: discoverQuery(input, route.place),
+        topic: "general",
+        search_depth: "basic",
+        max_results: 8,
+        include_domains: [...new Set([...registryDomains, "ca.gov"])],
+      };
+      const r = await withBudget(budget, "search(discover)", 1, () => (deps.officialSearch ?? tavilySearch)(params));
+      if (!r.ok) emit({ type: "error", message: `official-site search skipped: ${r.reason === "run_cap" ? "run credit cap reached" : "daily credit cap reached"}`, t: now() });
+      else if (!r.value.ok) emit({ type: "error", message: `official-site search failed: ${r.value.error}`, t: now() });
+      else {
+        const cited = citedUrls(first);
+        for (const n of news) cited.add(normUrl(n.url));
+        discovered = filterDiscovered(r.value.results ?? [], registryDomains, cited);
+        for (const d of discovered) emit({ type: "url", stage: "discover", url: d.url, ok: true, t: now() });
+      }
+    } catch (e) {
+      emit({ type: "error", message: `official-site search failed: ${e instanceof Error ? e.message : String(e)}`, t: now() });
+      discovered = [];
+    }
+    emit({ type: "stage_done", stage: "discover", label, count: discovered.length, ms: now() - start, t: now() });
+  }
+
   const m = meter();
   emit({ type: "meter", meter: m, t: now() });
-  const final = deps.stack(
+  const stacked2 = deps.stack(
     input,
     programs,
     ctx(programs, {
@@ -252,6 +370,8 @@ export async function runHybrid(input: RunInput, emit: Emit, deps: PipelineDeps 
       counts: { agencies: route.sources.length, pages_read: pagesOf(programs) + rc.pages_read, pages_failed: rc.pages_failed },
     }),
   );
+  // Discovered pages are links only: never in the stack, never in any total.
+  const final: Report = { ...stacked2, discovered };
   emit({ type: "report", report: final, final: true, t: now() });
   return final;
 }

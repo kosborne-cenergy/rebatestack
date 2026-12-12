@@ -18,6 +18,7 @@ import {
   type ProgramCard,
   type TrapLabel,
 } from "@/lib/ui/viewModel";
+import { Discovered } from "./Discovered";
 
 const TRAP_TAG: Record<TrapLabel, string> = {
   "Closed / ended": "closed",
@@ -261,6 +262,7 @@ function NewList({ title, tag, items }: { title: string; tag: string; items: New
 export function NewForYou({ report }: { report: Report }) {
   const g = newForYouGroups(report);
   return (
+    <>
     <section>
       <h2>New for you</h2>
       <p className="subline">Changes on this ZIP&apos;s official sources since the last refresh.</p>
@@ -271,6 +273,8 @@ export function NewForYou({ report }: { report: Report }) {
         {g.other.length > 0 && <NewList title="Other updates" tag="" items={g.other} />}
       </div>
     </section>
+    <Discovered report={report} />
+    </>
   );
 }
 

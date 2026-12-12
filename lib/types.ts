@@ -136,6 +136,15 @@ export interface ChangeItem {
   quote?: string; // verbatim line that shows the change
 }
 
+// Live "found on official sites, not yet verified" (pipeline stage "discover"). Links only: never counted, never stacked.
+export interface DiscoveredItem {
+  title: string;
+  url: string;
+  snippet: string; // <= 220 chars, from the search result
+  domain: string;
+  source_id?: string; // registry id when the domain belongs to a registry source
+}
+
 export interface Report {
   input: RunInput;
   assumed_project_cost: number; // shown on screen for percent-based rebates
@@ -156,6 +165,7 @@ export interface Report {
   needs_address_check?: boolean;
   address_note?: string;
   sample?: boolean; // true only in fixtures/sample-report.json
+  discovered?: DiscoveredItem[]; // official pages found live this run, not yet verified (never in total or stack)
 }
 
 // ---- Lane A: run modes + credit budget (PRD §11a) ----
