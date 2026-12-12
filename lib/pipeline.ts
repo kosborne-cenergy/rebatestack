@@ -10,6 +10,8 @@ import type { Emit } from "./events";
 import type { ChangeItem, CreditMeter, DiscoveryResult, Program, ProgramIndex, Report, RunInput, TraceStage } from "./types";
 import { buildReport, type StackContext } from "./stack";
 import { Budget } from "./budget";
+import { discover } from "./discover";
+import { news } from "./watch";
 import seedIndex from "../fixtures/program-index.seed.json";
 import sampleAnaheim from "../fixtures/sample-report.json";
 import sampleIrvine from "../fixtures/sample-report-92618.json";
@@ -110,11 +112,11 @@ export async function seedNews(input: RunInput, sources: string[]): Promise<Chan
 }
 
 export const defaultDeps: PipelineDeps = {
-  discover: zipRoute,
+  discover, // Lane B (lib/discover.ts): ZIP -> place -> registry sources
   matchIndex: seedMatch,
   stack: buildReport,
   recheck: noRecheck,
-  news: seedNews,
+  news, // Lane B (lib/watch.ts): stored changes + live restricted /search when TAVILY_API_KEY is set
 };
 
 // ---- The run ----

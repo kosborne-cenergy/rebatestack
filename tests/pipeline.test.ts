@@ -53,8 +53,8 @@ test("business_owner/commercial 92805: GO ZERO small business $4,000 in stack", 
   assert.equal(report.total, 4000);
 });
 
-test("unknown ZIP 95814: needs_address_check, statewide sources, no crash", async () => {
-  const { report, events } = await run({ zip: "95814" });
+test("unknown ZIP 93101 (not in Lane B table): needs_address_check, statewide sources, no crash", async () => {
+  const { report, events } = await run({ zip: "93101" });
   assert.equal(report.needs_address_check, true);
   assert.ok(report.address_note);
   assert.equal(report.total, 0);
