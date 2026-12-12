@@ -1,4 +1,5 @@
 "use client";
+import type { AnalysisMode } from "@/lib/ui/useAnalysis";
 import { useState } from "react";
 import type { Report } from "@/lib/types";
 import {
@@ -125,6 +126,17 @@ function MoneyCard({ c, tracked, onTrack }: { c: ProgramCard; tracked: boolean; 
               rel="noopener noreferrer"
               title={`${ci.field}: "${ci.quote}"${ci.verified ? " (quote found on page)" : " (quote not yet verified)"}`}
             >
+              <img
+                className="fav"
+                src={`https://www.google.com/s2/favicons?domain=${encodeURIComponent(ci.label)}&sz=32`}
+                alt=""
+                width={14}
+                height={14}
+                loading="lazy"
+                onError={(e) => {
+                  e.currentTarget.style.display = "none";
+                }}
+              />
               {ci.label} · {ci.field}
             </a>
           ))}
@@ -293,16 +305,38 @@ export function YourPlan({ report }: { report: Report }) {
   );
 }
 
-export function Footer({ report }: { report: Report | null }) {
+export function Footer({
+  report,
+  mode,
+  onMode,
+}: {
+  report: Report | null;
+  mode?: AnalysisMode;
+  onMode?: (m: AnalysisMode) => void;
+}) {
   return (
     <footer className="band">
       <div className="wrap">
-        <p>
-          {report
-            ? footerLine(report)
-            : "Estimates come from official California program pages. Confirm with each program before buying. Not tax or legal advice."}
-        </p>
-        <p>RebateStack · fallback demo screen at /demo, design ported from Lily&apos;s prototype.</p>
+        <div className="foot-row">
+          <p className="confirm">
+            <b>Estimates only. Confirm with each program before you buy.</b> Not tax or legal advice.
+          </p>
+          {onMode && (
+            <div className="foot-mode">
+              <span id="rs-modeL">Sources:</span>
+              <div className="seg" role="group" aria-labelledby="rs-modeL">
+                <button type="button" aria-pressed={mode !== "cached"} onClick={() => onMode("hybrid")}>
+                  Live
+                </button>
+                <button type="button" aria-pressed={mode === "cached"} onClick={() => onMode("cached")}>
+                  Cached
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+        {report && <p>{footerLine(report)}</p>}
+        <p>RebateStack · built with Claude + Tavily.</p>
       </div>
     </footer>
   );

@@ -29,7 +29,7 @@ export function Intake(props: {
   onMode: (m: AnalysisMode) => void;
   onRun: (input?: RunInput) => void;
 }) {
-  const { input, mode, running, onChange, onMode, onRun } = props;
+  const { input, running, onChange, onRun } = props;
   const zipOk = /^\d{5}$/.test(input.zip);
   return (
     <form
@@ -54,7 +54,7 @@ export function Intake(props: {
         </div>
         <div>
           <span className="lbl">Who you are</span>
-          <div className="fixed">Property owner</div>
+          <div className="owner-fixed">Property owner</div>
         </div>
         <div>
           <label htmlFor="rs-prop">Property type</label>
@@ -99,15 +99,6 @@ export function Intake(props: {
             {s.label} · {s.zip}
           </button>
         ))}
-        <span style={{ marginLeft: "auto" }} id="rs-modeL">Sources:</span>
-        <div className="seg" role="group" aria-labelledby="rs-modeL">
-          <button type="button" aria-pressed={mode === "hybrid"} onClick={() => onMode("hybrid")}>
-            Live
-          </button>
-          <button type="button" aria-pressed={mode === "cached"} onClick={() => onMode("cached")}>
-            Cached
-          </button>
-        </div>
       </div>
     </form>
   );
