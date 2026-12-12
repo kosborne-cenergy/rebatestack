@@ -28,6 +28,7 @@ Both ZIPs run live in `hybrid` mode · the trace rail shows the live Tavily call
 | B: sources + what's new (Tavily) | [#2](../../issues/2) | `data/`, `lib/tavily.ts`, `lib/discover.ts`, `lib/registry.ts`, `lib/watch.ts`, `scripts/refresh-registry.ts`, `scripts/record.ts` |
 | C: read + facts + index (Claude) | [#3](../../issues/3) | `lib/rank.ts`, `lib/extract.ts`, `lib/facts.ts`, `lib/quoteCheck.ts`, `lib/recheck.ts`, `scripts/build-index.ts`, `prompts/` |
 | D: stacking, answer key, demo script | [#4](../../issues/4) | `lib/stack.ts`, `lib/gapfill.ts`, `lib/checklist.ts`, `tests/`, `docs/DEMO.md`, `fixtures/answer-key/` |
+| F: graphics (Gwyn) | [#6](../../issues/6) | `public/brand/`, `components/graphics/`, `docs/media/`, `app/icon.svg` |
 | E: UI | [#5](../../issues/5) | `app/page.tsx`, `components/`, `app/globals.css` |
 
 **Rules:** only Lane A edits `lib/types.ts` · stay in your lane's files · branch `lane-x/...` → small PR → Lane A merges · push often · develop against `fixtures/` to save credits.
