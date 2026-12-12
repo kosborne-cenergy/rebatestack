@@ -10,18 +10,20 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "acceptance": "tsx scripts/acceptance.ts",
-    "check-links": "tsx scripts/check-links.ts"
+    "check-links": "tsx scripts/check-links.ts",
+    "ui-smoke": "tsx scripts/ui-smoke.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "@tavily/core": "latest",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "@anthropic-ai/sdk": "latest",
-    "@tavily/core": "latest",
-    "zod": "latest",
-    "server-only": "latest"
+    "server-only": "latest",
+    "zod": "latest"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -29,7 +31,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
-    "typescript": "^5",
-    "tsx": "latest"
+    "tsx": "latest",
+    "typescript": "^5"
   }
 }
