@@ -150,6 +150,9 @@ export interface Report {
   registry_refreshed_at: string; // ISO timestamp of the last scripts/refresh-registry.ts run
   jurisdiction: { name: string; level: AgencyLevel; role?: string }[]; // "Who serves 92805" strip (PRD §0 step 2)
   meter?: CreditMeter;
+  // ZIPs that may straddle a city and unincorporated county land (mentor note). No geocoding today: UI shows a one-line notice.
+  needs_address_check?: boolean;
+  address_note?: string;
   sample?: boolean; // true only in fixtures/sample-report.json
 }
 

@@ -10,6 +10,13 @@ import sampleIrvine from "@/fixtures/sample-report-92618.json";
 // Until integration: 92618 gets the Irvine sample, every other ZIP the Anaheim one (marked sample: true).
 const sampleFor = (zip: string) => (zip === "92618" ? sampleIrvine : sampleAnaheim) as unknown as Report;
 
+// Demo ZIPs known to sit inside city limits. Every other ZIP gets the address notice until Lane B's place table covers it.
+const INSIDE_CITY = new Set(["92618", "92805"]);
+const addressCheck = (zip: string) =>
+  INSIDE_CITY.has(zip)
+    ? { needs_address_check: false }
+    : { needs_address_check: true, address_note: "Parts of this ZIP may be unincorporated county land, where different programs apply. Confirm your street address before applying." };
+
 // Next 16 (cacheComponents): no `runtime` / `dynamic` exports. Route handlers that read the request are dynamic, on Node, by default.
 
 function parseInput(u: URL): RunInput | string {
@@ -51,7 +58,7 @@ export async function GET(req: Request) {
 
 async function runMock(input: RunInput, emit: Emit, t: () => number) {
     // ---- MOCK (replace at integration) ----
-    const report = { ...sampleFor(input.zip), input };
+    const report = { ...sampleFor(input.zip), input, ...addressCheck(input.zip) };
     const step = async (stage: TraceStage, label: string, ms: number, count?: number) => {
       emit({ type: "stage_start", stage, label, t: t() });
       await sleep(ms);
