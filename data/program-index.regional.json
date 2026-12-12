@@ -1,0 +1,1068 @@
+{
+  "built_at": "2026-12-12T21:20:12.897Z",
+  "sources": 9,
+  "note": "Regional index (LA 90012, SF 94103, San Diego 92101, Fresno 93721, Riverside 92501). Built by scripts/build-regional-index.ts; every amount quote verified verbatim on its page. See data/program-index.regional.report.md.",
+  "programs": [
+    {
+      "program_id": "ladwp-used-ev-rebate",
+      "name": "Used Electric Vehicle Rebate Program",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "ev",
+      "amount": {
+        "type": "up_to",
+        "value": 1500,
+        "unit": "vehicle"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "http://myaccount.ladwp.com/ladwp/faces/UsedEVRebate",
+        "documents": [
+          "copy of current DMV registration or certificate of title",
+          "bill of sale, certificate of sale, or EV purchase contract/sales invoice"
+        ],
+        "window": "within 12 months of purchase"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Anyone whose primary residence gets electricity from LADWP can qualify for rebates up to $1,500.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/used-electric-vehicle-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Funds are available on a first-come, first served basis.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/used-electric-vehicle-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Please complete the application after purchasing the used EV.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/used-electric-vehicle-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "your rebate application must be submitted within 12 months of purchase",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/used-electric-vehicle-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Anyone whose primary residence gets electricity from LADWP can qualify for rebates up to $1,500.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/used-electric-vehicle-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Households enrolled in EZ-SAVE or Lifeline can get up to $4,000; vehicle must be on the approved list and model year 2-8 years old; only one rebate per applicant. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "ladwp-residential-ev-charger-rebate",
+      "name": "Residential EV Charger Rebate Program",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "ev",
+      "amount": {
+        "type": "up_to",
+        "value": 1000,
+        "unit": "charger"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://www.ladwp.com/ladwp/faces/ResidentialEV",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "All LADWP residential power account holders may receive rebates up to $1,000 on the purchase and installation of a qualified home EV charger.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/residential-ev-charger-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Customers may submit an application online, or by mail.",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/residential-ev-charger-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "with an active LADWP electric meter on a residential rate plan can apply for LADWP’s rebates on home EV chargers",
+          "url": "https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles/residential-ev-charger-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Income-qualified customers in Lifeline or EZ-SAVE get an additional $500 (up to $1,500); an extra $250 is available for a dedicated EV meter; LADWP recommends booking a service assessment before installing. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "ladwp-crp-heat-pump-hvac",
+      "name": "Consumer Rebate Program - Heat Pump HVAC system",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "up_to",
+        "value": 2500,
+        "unit": "ton"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "copy of LADWP bill (Page 1)",
+          "original proof of purchase (with manufacturer, product make and model number)"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "CRP Rebate up to $2,500 per ton",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funding is limited and available on a first-come, first-served basis.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Customers have two options for submitting their application: online or by mail.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "New construction and Accessory Dwelling Units (ADUs) are not eligible.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Homes or multi-residential dwellings may be eligible for a rebate on more than one unit if applied for at one time.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate depends on SEER2/HSPF2 rating; central/ducted units pay $1,000-$1,250 per ton, mini-splits $1,500-$2,500 per ton. New construction, ADUs and packaged terminal heat pumps are not eligible. Review: Page names homes and multi-residential dwellings; the model's 'up to $2,500 per ton' is the mini-split top rate, counted once (not per ton).",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "ladwp-crp-heat-pump-water-heater",
+      "name": "Consumer Rebate Program - ENERGY STAR Qualified Heat Pump Water Heater",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "up_to",
+        "value": 2500,
+        "unit": "unit"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "copy of LADWP bill (Page 1)",
+          "original proof of purchase (with manufacturer, product make and model number)"
+        ]
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "CRP Rebate up to $2,500 per unit",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program funding is limited and available on a first-come, first-served basis.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Customers have two options for submitting their application: online or by mail.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "exclusion",
+          "quote": "New construction, additions, and Accessory Dwelling Units (ADUs) are not eligible.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Homes or multi-residential dwellings may be eligible for a rebate on more than one unit if applied for at one time.",
+          "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "Rebate ranges from $1,500 to $2,500 per unit depending on tank size and UEF. New construction, additions and ADUs are not eligible. Review: Page names homes and multi-residential dwellings.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "pge-residential-ev-charging-rebate-plus",
+      "name": "Residential EV Charging Rebate - Rebate Plus option",
+      "agency": "Pacific Gas and Electric Company",
+      "level": "utility",
+      "goal": "ev",
+      "amount": {
+        "type": "up_to",
+        "value": 2000,
+        "unit": "charger installation",
+        "cap": 5000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/trade-ally-network.html"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://energyinsight.pge.com/Residential-EV-Charging/",
+        "documents": [
+          "PG&E bill with account number and Service Agreement ID",
+          "California DMV registration card for the BEV/PHEV",
+          "income verification (Household Summary Form and IRS Form 4506-C, Pre-Owned EV Rebate confirmation, or public assistance document)"
+        ],
+        "window": "apply before the Trade Ally Network contractor purchases and installs the equipment"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Up to $2,000 for installation of an eligible EV charger",
+          "url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Up to $5,000 for a panel upgrade and installation of an eligible EV charger",
+          "url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "You make less than 80% of the Area Median Income (AMI) for your county and household size.",
+          "url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "the applicant’s TAN contractor must purchase the equipment.",
+          "url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Applicants may apply for the Rebate Plus option if they meet all the requirements and specific income-based criteria.",
+          "url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The Rebate Plus option requires pre-approval before eligible charging equipment is purchased and installed.",
+          "url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Must be active PG&E residential electric customers.",
+          "url": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html",
+          "verified": true
+        }
+      ],
+      "notes": "Up to $5,000 applies when a panel upgrade is needed along with the charger; rebate is paid to the Trade Ally Network contractor, and customers who already bought equipment only qualify for the Standard option. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "pge"
+    },
+    {
+      "program_id": "pge-pre-owned-ev-rebate",
+      "name": "Pre-Owned EV Rebate Program",
+      "agency": "Pacific Gas and Electric Company",
+      "level": "utility",
+      "goal": "ev",
+      "amount": {
+        "type": "up_to",
+        "value": 4000,
+        "unit": "used EV",
+        "cap": 4000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": true
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "proof of enrollment in a qualified public assistance program",
+          "IRS tax return transcripts"
+        ],
+        "window": "within 90 days of the date of EV purchase or lease"
+      },
+      "cannot_combine_with": [
+        "SCE Pre-Owned EV Rebate",
+        "SDG&E Pre-Owned EV Rebate",
+        "California Clean Fuel Reward"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Get up to $4,000 back on a used EV.",
+          "url": "https://www.pge.com/en/save-energy-and-money/rebates-and-incentives.html",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Customers who meet the PG&E Pre-Owned EV Rebate program requirements and are income-qualified may be eligible for the rebate of $4,000.",
+          "url": "https://evrebates.pge.com/program-requirements",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Application must be successfully submitted within 90 days of the date of EV purchase or lease.",
+          "url": "https://evrebates.pge.com/program-requirements",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Applicant must be an active PG&E residential electric customer.",
+          "url": "https://evrebates.pge.com/program-requirements",
+          "verified": true
+        },
+        {
+          "field": "cannot_combine_with",
+          "quote": "has already received a rebate for the same vehicle from the SCE Pre-Owned EV Rebate, the SDG&E Pre-Owned EV Rebate, or the California Clean Fuel Reward (CCFR)",
+          "url": "https://evrebates.pge.com/program-requirements",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Applicant must be an active PG&E residential electric customer.",
+          "url": "https://evrebates.pge.com/program-requirements",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Applicant must meet income requirements found in the Income Eligibility section.",
+          "url": "https://evrebates.pge.com/program-requirements",
+          "verified": true
+        }
+      ],
+      "notes": "Only a summary on the rebates hub page; eligibility and application terms are not given in these pages. Review: Income-qualified only: the program requirements page lists income limits for every applicant. Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "pge"
+    },
+    {
+      "program_id": "rpu-used-ev-rebate",
+      "name": "Used EV Rebate",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "ev",
+      "amount": {
+        "type": "up_to",
+        "value": 1000,
+        "unit": "vehicle",
+        "cap": 1000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.na1.echosign.com/public/esignWidget?wid=CBFCIBAA3AAABLblqZhCPQ5OXqHW1e_5xS9z2hZYFafJJOryH3QSNMq_xCLsGE6iIbyQj1JgkPklbEF2b_y4%2A",
+        "documents": [
+          "copy of purchase or lease agreement of the used EV/plug-in hybrid",
+          "copy of current CA DMV registration"
+        ],
+        "window": "within 180 days of purchase"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Get up to a $1,000 rebate for a used Battery Electric or Plug-In Hybrid vehicle if purchased or leased after January 1, 2023.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit application within 180 days of purchase.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Must be a resident at the address on the application.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "SHARE low-income customers can get up to $4,000. Limit one rebate per household every three years. Offer is subject to fund availability. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-ev-level-2-charger",
+      "name": "EV Level 2 Residential Charger Rebate",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "ev",
+      "amount": {
+        "type": "up_to",
+        "value": 1500,
+        "unit": "charger",
+        "cap": 1500
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://riversideca.na1.echosign.com/public/esignWidget?wid=CBFCIBAA3AAABLblqZhCPQ5OXqHW1e_5xS9z2hZYFafJJOryH3QSNMq_xCLsGE6iIbyQj1JgkPklbEF2b_y4%2A",
+        "documents": [
+          "photo of the installed EV charger",
+          "building/electrical inspection sign off",
+          "photo of the serial number on the Level 2 charger",
+          "charging station purchase and installation receipts"
+        ],
+        "window": "within 180 days of completed installation"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "on or after July 1, 2021, are eligible for up to a $1,500 rebate.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The incentive offer is on a first-come, first-served basis and is effective until funding is expended, or the program is discontinued.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit application within 180 days of completed installation.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The EV charger must be installed at applicant’s residence serviced under Riverside Public Utilities territory.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/ev-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "SHARE low-income customers can get up to $2,500. Electrical permit required for hard-wired chargers. Limit one charger rebate per household every three years. A new or existing 240V outlet is not eligible. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-heat-pump-hvac",
+      "name": "Residential Heating and Cooling Rebate Program - Electric Heat Pumps",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "per_unit",
+        "value": 750,
+        "unit": "ton"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "completed and signed application",
+          "proof-of-purchase"
+        ],
+        "window": "within 90 days of the purchase date"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Electric Heat Pump Air Conditioner SEER rating of 15.2 and above are rebated at $750 per ton.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed and signed application, proof-of-purchase and other supporting documentation as required, within 90 days of the purchase date",
+          "url": "https://riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "This public benefit program offers rebates to residential electric customers when they purchase and install new energy-efficient heat pump or air conditioning systems in their homes.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Heat pump must be 15.2 SEER or greater. For split systems both the condenser and evaporative coil must be new and listed in combination on the AHRI Directory. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-energy-storage-rebate",
+      "name": "Energy Storage Rebate Program",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "solar_battery",
+      "amount": {
+        "type": "per_unit",
+        "value": 500,
+        "unit": "kWh",
+        "cap": 10000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "documents": [
+          "proof of purchase with dated sales receipt paid in full",
+          "documentation showing the installation has been permitted"
+        ],
+        "window": "within 180 days of the energy storage system purchase date"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$500 per kWh, up to $10,000",
+          "url": "https://riversideca.gov/utilities/residents/rebates/energy-rebates/energy-storage-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Submit your completed application and supporting documentation within 180 days of the energy storage system purchase date.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/energy-rebates/energy-storage-rebate-program",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "This public benefit program offers rebates to residential electric customers who purchase and install a qualifying energy storage system for their home.",
+          "url": "https://riversideca.gov/utilities/residents/rebates/energy-rebates/energy-storage-rebate-program",
+          "verified": true
+        }
+      ],
+      "notes": "SHARE low-income customers get $850 per kWh up to $17,000. Systems must be purchased on or after July 1, 2026. Customers must be on a Time-of-Use rate for the life of the system. No solar required. One rebate per year per service address. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "cleanpowersf-residential-battery-storage",
+      "name": "Residential Battery Storage Program",
+      "agency": "CleanPowerSF",
+      "level": "cca",
+      "goal": "solar_battery",
+      "amount": {
+        "type": "per_unit",
+        "value": 250,
+        "unit": "kWh",
+        "cap": 3750
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://sfpuc.tfaforms.net/wfLZ4PB",
+        "documents": [],
+        "window": "Reserve incentive before PG&E Permission to Operate"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "CleanPowerSF offers incentives starting at $250/kWh to help make battery storage more accessible for residents.",
+          "url": "https://www.cleanpowersf.org/residential-battery-storage",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Receive up to $3,750 to install a home battery storage system powered by on-site solar.",
+          "url": "https://www.cleanpowersf.org/residential-battery-storage",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The Residential Battery Storage Program is now accepting applications.",
+          "url": "https://www.cleanpowersf.org/residential-battery-storage",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Apply for and receive an incentive reservation from this program before the battery storage system receives Permission to Operate (PTO) from PG&E.",
+          "url": "https://www.cleanpowersf.org/residential-battery-storage",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be a CleanPowerSF residential customer.",
+          "url": "https://www.cleanpowersf.org/news/residential-battery-storage-program",
+          "verified": true
+        }
+      ],
+      "notes": "Market rate is $250/kWh; CARE and FERA customers get $600/kWh and DAC-SASH customers get $1,100/kWh. Incentive is capped at 15 kWh. Must be on PG&E's Solar Billing Plan and have no existing battery. Review: Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "cleanpowersf"
+    },
+    {
+      "program_id": "cleanpowersf-electrify-your-home-heat-pump-water-heater",
+      "name": "Electrify Your Home - Heat Pump Water Heater Bill Credits",
+      "agency": "CleanPowerSF",
+      "level": "cca",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "up_to",
+        "value": 1200,
+        "unit": "system",
+        "cap": 1200
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown",
+        "finder_url": "https://www.switchison.org/contractor-finder/search?location=San+Francisco"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://sfpuc.tfaforms.net/5175395",
+        "documents": [],
+        "window": "Installation on or after March 15, 2025"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Earn up to $1,200 in bill credits.",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Receive $50 per month for 24 months ($1,200 total).",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Now that you’ve upgraded your appliance, you’re ready to apply for bill credits.",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Complete the online application at",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be a residential customer of CleanPowerSF.",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be a residential customer of CleanPowerSF.",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        }
+      ],
+      "notes": "Paid as $50 per month for 24 months. Customers must enroll in an electrification rate such as EV2-A or E-ELEC. CARE/FERA customers may get an extra $600. Review: Paid as $50/month bill credits for 24 months. Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "cleanpowersf"
+    },
+    {
+      "program_id": "cleanpowersf-electrify-your-home-heat-pump-heating",
+      "name": "Electrify Your Home - Heat Pump Heating Bill Credits",
+      "agency": "CleanPowerSF",
+      "level": "cca",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "up_to",
+        "value": 1200,
+        "unit": "system",
+        "cap": 1200
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown",
+        "finder_url": "https://www.switchison.org/contractor-finder/search?location=San+Francisco"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://sfpuc.tfaforms.net/5175395",
+        "documents": [],
+        "window": "Installation on or after April 14, 2026"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Earn up to $1,200 in bill credits. See",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "Receive $50 per month for 24 months ($1,200 total).",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Now that you’ve upgraded your appliance, you’re ready to apply for bill credits.",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Complete the online application at",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "To be eligible, installation must occur on or after April 14, 2026.",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be a residential customer of CleanPowerSF.",
+          "url": "https://www.cleanpowersf.org/waterheater",
+          "verified": true
+        }
+      ],
+      "notes": "Paid as $50 per month for 24 months. Customers must enroll in an electrification rate such as EV2-A or E-ELEC. CARE/FERA customers may get an extra $600. Review: Paid as $50/month bill credits for 24 months. Page limits it to residential customers but states no housing type, so it is listed for single-family and multifamily.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "cleanpowersf"
+    },
+    {
+      "program_id": "sdcp-solar-battery-savings",
+      "name": "Solar Battery Savings",
+      "agency": "San Diego Community Power",
+      "level": "cca",
+      "goal": "solar_battery",
+      "amount": {
+        "type": "per_unit",
+        "value": 350,
+        "unit": "kWh"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "approved_list"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "Emergency Load Relief Program (ELRP)",
+        "Demand Side Grid Support (DSGS)"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "| **Market rate** | $350 per kWh | $250 per kWh |",
+          "url": "https://sdcommunitypower.org/solar-battery-savings",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Program enrollment opened on September 30, 2025.",
+          "url": "https://sdcommunitypower.org/solar-battery-savings",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Install the battery at a single-family home with the same address where you receive service",
+          "url": "https://sdcommunitypower.org/solar-battery-savings",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Select from our list of local contractors to install your system.",
+          "url": "https://sdcommunitypower.org/solar-battery-savings",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Your contractor will submit your application to Community Power for approval before installation and reserve your rebate.",
+          "url": "https://sdcommunitypower.org/solar-battery-savings",
+          "verified": true
+        },
+        {
+          "field": "cannot_combine_with",
+          "quote": "Not be enrolled in other energy programs like the Emergency Load Relief Program (ELRP) or Demand Side Grid Support (DSGS)",
+          "url": "https://sdcommunitypower.org/solar-battery-savings",
+          "verified": true
+        }
+      ],
+      "notes": "Standard market-rate figure shown for new solar and battery; existing solar with a new battery is $250 per kWh, and nonmarket-rate customers get $500 or $350 per kWh. Participants also earn $0.10 per kWh discharged in the weekday dispatch window and must stay enrolled five years to keep the full rebate.",
+      "indexed_at": "2026-12-12T21:20:12.897Z",
+      "source_id": "sd-community-power"
+    }
+  ]
+}
