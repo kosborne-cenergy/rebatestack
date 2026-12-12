@@ -3,9 +3,24 @@
 import type { Emit } from "./events";
 import type { Program } from "./types";
 import { extractPages } from "./extract";
-import { canonUrl, quoteCheck } from "./quoteCheck";
+import { canonUrl, normalize, quoteCheck } from "./quoteCheck";
 
 const MAX_PAGES = Number(process.env.RECHECK_MAX_PAGES ?? 8);
+
+// Plain statements that a program has stopped taking applications. Conditional wording ("may be paused") does not count.
+const CLOSURE = /\b(funding (has been |is )?(exhausted|depleted)|fully (reserved|subscribed)|no longer accepting|not (currently )?accepting (new )?applications|wait ?list(ed)?|(is|are|has been|have been) (paused|suspended)|closed to new)\b/i;
+
+/** First sentence on the page that announces a closure and is not one of the program's own quotes. Exported for tests. */
+export function closureSentence(markdown: string, ownQuotesNormalized: Set<string>): string | null {
+  for (const raw of markdown.split(/(?<=[.!?])\s+|\n+/)) {
+    const sentence = raw.replace(/[*_#>`|]/g, " ").replace(/\s+/g, " ").trim();
+    if (sentence.length < 12 || !CLOSURE.test(sentence)) continue;
+    const n = normalize(sentence);
+    if ([...ownQuotesNormalized].some((q) => q.includes(n) || n.includes(q))) continue;
+    return sentence.length > 220 ? sentence.slice(0, 217) + "..." : sentence;
+  }
+  return null;
+}
 
 /** The pages that back a program's amount and status, then any other evidence page. */
 function keyUrls(p: Program): string[] {
@@ -58,6 +73,17 @@ export async function recheckPrograms(programs: Program[], emit: Emit): Promise<
         status: statusLost ? ("unknown" as const) : p.status,
         recheck: { at, result: "changed" as const, note: `The ${what} is no longer on the official page.` },
       };
+    }
+    // Closure-notice guard (Kevin, issue #3): the old quotes can still be on the page under a new "fully reserved" banner.
+    if (p.status !== "closed" && p.status !== "waitlisted") {
+      const own = new Set(p.evidence.map((e) => normalize(e.quote)));
+      for (const u of mine) {
+        const page = livePages.find((x) => canonUrl(x.url) === canonUrl(u));
+        const hit = page && closureSentence(page.markdown, own);
+        if (hit) {
+          return { ...p, evidence, amount: null, recheck: { at, result: "changed" as const, note: `Page now says: "${hit}" Left out of the total until a person checks.` } };
+        }
+      }
     }
     return { ...p, evidence, recheck: { at, result: "confirmed" as const } };
   });
