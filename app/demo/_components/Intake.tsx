@@ -80,7 +80,7 @@ export function Intake(props: {
             ))}
           </select>
         </div>
-        <button className="pri go" type="submit" disabled={!zipOk}>
+        <button className="pri go" type="submit" disabled={!zipOk} aria-label="Run: show my rebates">
           {running ? "Checking…" : "Show my rebates"}
         </button>
       </div>
