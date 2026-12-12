@@ -1,10 +1,10 @@
 # RebateStack PRD — hyper-local rebates and incentives stacker
 
-2026-12-12 · Draft v0.1 for Claude Community × Tavily Build Day · Team RebateStack
+2026-12-12 · Draft v0.2 for Claude Community × Tavily Build Day · Team RebateStack · **Scope: California only (proof of concept)**
 
 ## 1. One-line pitch
 
-Enter a ZIP code, an upgrade goal and two profile toggles. RebateStack finds every city, county, utility, air-district and state incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
+Enter a California ZIP code, an upgrade goal and two profile toggles. RebateStack finds every city, county, utility, air-district and California state incentive that applies, reads the fine print, and returns the largest dollar stack you can legally claim right now. It also lists the programs that conflict and the ones that are closed or waitlisted, and every number carries a citation.
 
 ## 2. Problem
 
@@ -25,7 +25,7 @@ A plain LLM can't fix this, because its knowledge stops at its training cutoff a
 
 - No login, accounts, saved searches or database.
 - No application filing or form pre-fill.
-- No nationwide coverage guarantee. It works on any ZIP, but quality is tuned on the demo region.
+- **California only.** A non-California ZIP gets a polite "California only for now" message. The concept proof is that two California ZIPs a few miles apart give different, cited stacks. Other states are a roadmap slide, not a build item.
 - No tax or legal advice. Output is an estimate with a disclaimer.
 
 ## 4. Users and core scenario
@@ -34,11 +34,26 @@ A plain LLM can't fix this, because its knowledge stops at its training cutoff a
 
 **Core scenario:** "I'm in 92618, I own my home, I'm income-qualified, I want a heat pump." In under 30 seconds the user gets: "$X open now across 3 programs; Program B excluded because it can't be combined with A; Program C waitlisted since [date]; reserve A before install."
 
+## 4a. California scope: the sources we expect to hit
+
+California is a good single-state proof because one ZIP can sit under several layers at once: an investor-owned or municipal utility, a regional air district, a city and the state. The pipeline still discovers sources live. The list below is a seed so Lane B can test discovery and Lane D can build the answer key. **Every program on it must be confirmed on its own page on Build Day before it appears anywhere.** Programs open and close mid-year.
+
+| Layer | Examples to check (not claims) |
+|---|---|
+| Investor-owned utilities | PG&E, SCE, SDG&E (electric); SoCalGas (gas) |
+| Municipal utilities (best for the "different ZIP, different stack" moment) | LADWP, SMUD, Anaheim Public Utilities, Riverside Public Utilities, Glendale / Burbank / Pasadena water & power |
+| Community choice aggregators | e.g. Clean Power Alliance, MCE, Peninsula Clean Energy, Orange County Power Authority |
+| Air districts | South Coast AQMD, Bay Area AQMD, San Joaquin Valley APCD, Sacramento Metro AQMD |
+| State programs | California Energy Commission home-electrification rebates (HEEHRA / HOMES), TECH Clean California, Clean Cars 4 All, Self-Generation Incentive Program (SGIP) |
+| Federal (shown only to explain what's gone) | §25C, §25D, §30D, §25E, §30C, all ended; see §13 |
+
+**Demo ZIP picks:** pick two Orange County or LA-area ZIPs, one served by SCE and one by a municipal utility (e.g. Anaheim or LADWP), plus one Bay Area or Sacramento (SMUD) ZIP. Lane D confirms all three in hour 1.
+
 ## 5. Inputs
 
 | Input | Control | Values |
 |---|---|---|
-| ZIP code | text, 5 digits | any U.S. ZIP |
+| ZIP code | text, 5 digits | California ZIPs only (90001–96162), validated before any API call |
 | Goal | 4 presets | Heat pump HVAC / water heater · EV + home charger · Small-business efficiency upgrade · Solar + home battery |
 | Applicant type | toggle | Homeowner · Renter · Small business |
 | Tier | toggle | Standard · Income-qualified (or small business under 25 staff) |
@@ -60,15 +75,15 @@ The app is stateless. One API route streams typed events to the browser over SSE
 
 | # | Step | Engine | Key settings | Output |
 |---|---|---|---|---|
-| 1 | Find local agencies | Tavily /search, 2–3 parallel queries | search_depth advanced, max_results ~8 | City, county, electric + gas utility, air district, state portal; root domains + direct program URLs |
-| 2 | Find the fine-print pages | Tavily /map on top 2–3 domains | instructions = "rebate amounts, eligibility, income limits, stacking rules, funding status"; max_depth 2; limit 20; no external | URL list incl. buried FAQ and eligibility pages |
+| 1 | Find local agencies | Tavily /search, 2–3 parallel queries | search_depth advanced (2 credits each), max_results ~8; queries name the California place | City, county, electric + gas utility (IOU, muni or CCA), air district, California state portals; root domains + direct program URLs |
+| 2 | Find the fine-print pages | Tavily /map on top 2–3 domains | instructions = "rebate amounts, eligibility, income limits, stacking rules, funding status" (doubles map cost to 2 credits / 10 pages); max_depth 2; limit 20; **allow_external: false** (default is true); timeout 30 | `results` = plain URL strings |
 | 3 | Pick the best URLs | Claude Haiku 5.5 (claude-haiku-5-5) | rank by signal; prefer eligibility/status pages over press releases | 10–14 URLs |
-| 4 | Read them | Tavily /extract, one batch | extract_depth advanced; format markdown; query focused on amounts, exclusions, deadlines, status; include favicon | Markdown per page + failed_results |
+| 4 | Read them | Tavily /extract, one batch (max 20 URLs) | extract_depth advanced; format markdown; query on amounts, exclusions, deadlines, status; chunks_per_source 3–5 (only works with query); include_favicon; timeout ≤30 | `results[].raw_content` + `failed_results[]` (check both even on HTTP 200) |
 | 5 | Extract program facts | Claude Sonnet 5.5 (claude-sonnet-5-5), structured output | one record per program, each field with a verbatim quote + URL | Program records (§8) |
 | 6 | Fill gaps | Tavily /search, at most 1–2 targeted calls | only for a top program missing a current funding status | Updated status or "unknown" |
 | 7 | Stack | Deterministic code, not the model | rules in §9 | Final report JSON |
 
-Confirm the Tavily parameter names above (especially /map `instructions` and /extract `query`) against the live Tavily docs in the first 30 minutes (see §13).
+Tavily parameters above were checked against docs.tavily.com and its OpenAPI spec on 2026-12-12; see `docs/TAVILY_NOTES.md`. Claude SDK details (structured output via `output_config.format`) are in `docs/CLAUDE_API_NOTES.md`.
 
 **The design choice that matters:** the model reads and quotes, and the code does the arithmetic and the stacking. A judge who clicks a number must find it on the page, and an LLM adding up dollars is the easiest place for the demo to go wrong.
 
@@ -138,9 +153,15 @@ Confirm the Tavily parameter names above (especially /map `instructions` and /ex
 
 The source plan (a Gemini conversation) states several facts that were never checked against a primary source. Treat each one as unverified until confirmed:
 
-1. Federal credit end dates: 25C / 25D after 2025, new/used EV credits after 30 Sep 2025, 30C after 30 Jun 2026. Confirm on irs.gov.
-2. California HEEHRA single-family funding "fully reserved" as of 24 Feb 2026, plus the SCAQMD and Anaheim Public Utilities figures. Confirm each on the program's own page or drop it. The app finds current status live anyway.
-3. Tavily parameter names and limits: /map `instructions`, /extract `query` and `chunks_per_source`, the 20-URL batch cap and credit costs. Confirm in docs.tavily.com.
+1. ~~Federal credit end dates~~ **Confirmed 2026-12-12** against the IRS FAQ on P.L. 119-21 (https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb). The four credits use three different tests, so word each one exactly in the pitch:
+   - §25C ends for property *placed in service* after 31 Dec 2025.
+   - §25D ends for *expenditures made* after 31 Dec 2025. An expenditure counts as made when installation is completed.
+   - §30D (new EVs) and §25E (used EVs) end for vehicles *acquired* after 30 Sep 2025. "Acquired" means a written binding contract was signed and a payment made, not the delivery date.
+   - §30C (home charger) ends for property *placed in service* after 30 Jun 2026.
+
+   Our quotes came through a page-summarizing fetch tool, so re-read the IRS page before quoting it word for word. Not legal or tax advice.
+2. **Still unverified:** California HEEHRA single-family funding "fully reserved" as of 24 Feb 2026, plus the SCAQMD and Anaheim Public Utilities figures. Lane D confirms each on the program's own page or drops it. The app finds current status live anyway.
+3. ~~Tavily parameter names and limits~~ **Confirmed 2026-12-12**, see `docs/TAVILY_NOTES.md`. Snapshot was not found in Tavily's docs, so don't plan on it.
 4. Event rules: judging criteria, demo length, submission format and whether Snapshot is available. Confirm at kickoff.
 
 The app's own output avoids this problem by design: every number is quoted from a page read that day.
@@ -166,7 +187,7 @@ The app's own output avoids this problem by design: every number is quoted from 
 
 ## 16. Open questions
 
-1. Host city and demo ZIPs (needed in the first 30 minutes).
+1. The three California demo ZIPs (needed in the first 30 minutes; see §4a).
 2. Stack: a single Next.js app (recommended) or Vite + FastAPI?
 3. Team size, and who owns the backend and who owns the UI.
 4. The assumed project cost per preset for percent-based rebates.

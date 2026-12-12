@@ -1,0 +1,110 @@
+// RebateStack shared contracts. Owner: Lane A (lead).
+// Every lane codes against these types. Change them only by PR, and post in team chat when you do.
+
+export type Goal = "heat_pump" | "ev" | "smb_efficiency" | "solar_battery";
+export type Applicant = "homeowner" | "renter" | "small_business";
+export type Tier = "standard" | "income_qualified";
+
+export interface RunInput {
+  zip: string; // 5 digits
+  goal: Goal;
+  applicant: Applicant;
+  tier: Tier;
+}
+
+// ---- Lane B output: who governs this ZIP, and which pages to read ----
+export type AgencyLevel = "city" | "county" | "utility" | "air_district" | "state" | "federal";
+
+export interface Agency {
+  name: string;
+  level: AgencyLevel;
+  domain: string; // e.g. "sce.com"
+}
+
+export interface CandidateUrl {
+  url: string;
+  agency: string; // Agency.name
+  source: "search" | "map";
+  title?: string;
+}
+
+export interface DiscoveryResult {
+  place: { city?: string; county?: string; state: string };
+  agencies: Agency[];
+  candidates: CandidateUrl[]; // unranked, deduped
+}
+
+// ---- Lane C output: pages read and program facts ----
+export interface ExtractedPage {
+  url: string;
+  markdown: string;
+  favicon?: string;
+}
+
+export interface FailedPage {
+  url: string;
+  error: string;
+}
+
+export interface Evidence {
+  field: string; // "amount" | "status" | "eligibility" | "cannot_combine_with" | ...
+  quote: string; // verbatim from the page
+  url: string;
+  verified: boolean; // set by quoteCheck(): quote found in that page's markdown
+}
+
+export interface Program {
+  program_id: string;
+  name: string;
+  agency: string;
+  level: AgencyLevel;
+  goal: Goal;
+  amount: {
+    type: "fixed" | "per_unit" | "percent_cost" | "up_to";
+    value: number;
+    unit?: string;
+    cap?: number;
+  } | null; // null when no verified amount
+  eligibility: { applicant: Applicant[]; income_qualified_only: boolean };
+  status: "open" | "waitlisted" | "closed" | "unknown";
+  status_as_of: string | null; // YYYY-MM-DD
+  deadline: string | null;
+  requires_preapproval: boolean;
+  cannot_combine_with: string[]; // program_ids
+  evidence: Evidence[];
+}
+
+export interface ExtractionResult {
+  pages: ExtractedPage[];
+  failed: FailedPage[];
+  programs: Program[];
+}
+
+// ---- Lane D output: the verdict ----
+export interface Excluded {
+  program: Program;
+  reason: "conflict" | "ineligible" | "closed" | "waitlisted" | "unknown_status" | "no_verified_amount";
+  detail: string; // plain sentence
+  clause?: Evidence; // the quote that caused it
+}
+
+export interface Report {
+  input: RunInput;
+  assumed_project_cost: number; // shown on screen for percent-based rebates
+  total: number; // sum of stack only
+  stack: { program: Program; value: number }[];
+  excluded: Excluded[];
+  checklist: string[];
+  counts: { agencies: number; pages_read: number; pages_failed: number };
+  read_at: string; // ISO timestamp
+}
+
+// ---- Lane A: SSE events the UI (Lane E) renders ----
+export type TraceStage = "discover" | "map" | "rank" | "extract" | "facts" | "gapfill" | "stack";
+
+export type RunEvent =
+  | { type: "stage_start"; stage: TraceStage; label: string; t: number }
+  | { type: "stage_done"; stage: TraceStage; label: string; count?: number; failed?: number; ms: number; t: number }
+  | { type: "url"; stage: TraceStage; url: string; ok: boolean; t: number }
+  | { type: "report"; report: Report; t: number }
+  | { type: "error"; message: string; t: number }; // non-fatal; the run keeps going where it can
