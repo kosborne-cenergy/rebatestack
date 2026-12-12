@@ -110,7 +110,7 @@ function deps(verify: PipelineDeps["verify"], pageText = (url: string) => `page 
   };
 }
 
-test("pipeline: closed with verified quote moves the program out of the stack", async () => {
+test("pipeline: a closed read is advisory — program stays stacked with a visible check note", async () => {
   const events: RunEvent[] = [];
   let seen: string[] = [];
   const report = await runHybrid(input, (e) => events.push(e), deps(async (programs, pages) => {
@@ -119,11 +119,9 @@ test("pipeline: closed with verified quote moves the program out of the stack", 
     return [{ program_id: target.program_id, status: "closed", quote: "Funding has been exhausted.", url: pages[0].url }];
   }));
   assert.ok(seen.includes("apu-heat-pump"));
-  assert.ok(!report.stack.some((s) => s.program.program_id === "apu-heat-pump"));
-  const ex = report.excluded.find((e) => e.program.program_id === "apu-heat-pump");
-  assert.equal(ex?.reason, "closed");
-  assert.equal(ex?.program.recheck?.result, "changed");
-  assert.match(ex?.program.recheck?.note ?? "", /^Claude: page now says/);
+  const st = report.stack.find((s) => s.program.program_id === "apu-heat-pump");
+  assert.ok(st, "program stays in the stack");
+  assert.match(st!.program.recheck?.note ?? "", /^Check: Claude read this line on the page as closed/);
   const done = events.find((e) => e.type === "stage_done" && e.stage === "claude");
   assert.ok(done && done.type === "stage_done" && done.count === 1);
 });

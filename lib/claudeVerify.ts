@@ -147,11 +147,12 @@ export function applyVerdicts(programs: Program[], verdicts: ClaudeVerdict[], at
       if (p.evidence.some((e) => e.field === "status" && e.quote === v.quote)) return p;
       return { ...p, evidence: [...p.evidence, ev] };
     }
+    // A "closed/waitlisted" read is ADVISORY: pages often keep history ("Phase 1 ... closed on Sep 4") next to a newer
+    // opening, and Claude can mistake the old line for current status. Flag it on the card for a person to check,
+    // but never silently drop money on one model read.
     return {
       ...p,
-      status: v.status,
-      evidence: [...p.evidence, ev],
-      recheck: { at, result: "changed" as const, note: `Claude: page now says "${v.quote}"` },
+      recheck: { at, result: p.recheck?.result ?? "confirmed", note: `Check: Claude read this line on the page as ${v.status} — "${v.quote}"` },
     };
   });
 }
