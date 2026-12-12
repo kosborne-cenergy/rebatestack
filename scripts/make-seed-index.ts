@@ -6,7 +6,9 @@
 //   fixtures/sample-report.json, fixtures/sample-report-92618.json  -> every stacked + excluded Program
 //   fixtures/answer-key/programs-business-92805.json                -> GO ZERO small business (Lane D's record of
 //                                                                      docs/VERIFIED_FACTS.md Update 2)
+//   fixtures/answer-key/programs-smud-95814.json                    -> SMUD heat pump HVAC rebate (docs/VERIFIED_FACTS.md Update 4)
 //   fixtures/raw/core-pages-extract.json                            -> recorded page text; every quote is re-checked
+//   fixtures/95814/pages.json                                       -> recorded Sacramento page text (SMUD quotes re-checked)
 // Each Program gets an extra JSON property `source_id` (registry id, data/ca-sources.json) so the pipeline
 // can filter by the sources that serve a ZIP. Excluded programs keep the sample's plain-language reason as
 // `status_note` (extra property, display only).
@@ -27,6 +29,7 @@ const SOURCE_ID: Record<string, string> = {
   "aqmd-go-zero-smb": "scaqmd",
   "heehra-sf": "tech-clean-ca",
   "irs-25c": "irs-energy-credits",
+  "smud-heat-pump-hvac": "smud",
   "tech-sce-hvac": "sce",
 };
 
@@ -49,11 +52,15 @@ function main() {
   const smb = (Array.isArray(biz) ? biz : biz.programs).find((p) => p.program_id === "aqmd-go-zero-smb");
   if (!smb) throw new Error("aqmd-go-zero-smb missing from fixtures/answer-key/programs-business-92805.json");
   add(smb);
+  const smud = read<{ programs: Program[] }>("fixtures/answer-key/programs-smud-95814.json").programs.find((p) => p.program_id === "smud-heat-pump-hvac");
+  if (!smud) throw new Error("smud-heat-pump-hvac missing from fixtures/answer-key/programs-smud-95814.json");
+  add(smud);
 
   // Re-check every quote against the recorded page text where we have that page (warn, never rewrite).
   const raw = read<{ results: { url: string; raw_content?: string }[] }>("fixtures/raw/core-pages-extract.json");
   const norm = (s: string) => s.replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
-  const pages = new Map(raw.results.map((r) => [r.url, norm(r.raw_content ?? "")]));
+  const sac = read<{ results: { url: string; raw_content?: string }[] }>("fixtures/95814/pages.json");
+  const pages = new Map([...raw.results, ...sac.results].map((r) => [r.url, norm(r.raw_content ?? "")]));
   let checked = 0;
   let missing = 0;
   for (const p of byId.values())

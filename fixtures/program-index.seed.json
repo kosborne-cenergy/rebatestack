@@ -1,6 +1,6 @@
 {
   "built_at": "2026-12-12T18:00:00Z",
-  "sources": 5,
+  "sources": 6,
   "programs": [
     {
       "program_id": "apu-heat-pump",
@@ -292,6 +292,107 @@
       ],
       "source_id": "irs-energy-credits",
       "status_note": "The federal heat pump tax credit ended for equipment placed in service after Dec 31, 2025."
+    },
+    {
+      "program_id": "smud-heat-pump-hvac",
+      "name": "SMUD heat pump HVAC rebate (gas-to-electric)",
+      "agency": "SMUD",
+      "level": "utility",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "up_to",
+        "value": 3000,
+        "unit": "gas-to-electric heat pump HVAC conversion"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": "2026-12-12",
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "approved_list",
+        "finder_url": "https://smudcontractornetwork.org/"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "contractor",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Up to $3,000 for gas-to-electric heat pump HVAC system conversions.",
+          "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps",
+          "verified": true
+        },
+        {
+          "field": "amount_tiers",
+          "quote": "| Variable-stage heat pump system  - gas to electric | $3,000 |",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        },
+        {
+          "field": "amount_tiers",
+          "quote": "| Two-stage heat pump (15.2 SEER2 minimum) HVAC system  - gas to electric | $2,000 |",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligibility for single-family and multi-family dwellings (up to 4 units).",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "To be eligible for rebates, the resident or homeowner must be a SMUD customer with an active SMUD account.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "SMUD announced new, increased rebate levels for residential heat pump installations beginning this month.",
+          "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps",
+          "verified": true
+        },
+        {
+          "field": "funding",
+          "quote": "Rebates are subject to availability of funding and must be submitted by a qualified participating contractor through the [SMUD Contractor Network](https://smudcontractornetwork.org/).",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        },
+        {
+          "field": "contractor",
+          "quote": "Product must be installed by a participating contractor in the [SMUD Contractor Network](https://smudcontractornetwork.org/).",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Rebates are subject to availability of funding and must be submitted by a qualified participating contractor through the [SMUD Contractor Network](https://smudcontractornetwork.org/).",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        },
+        {
+          "field": "stacking",
+          "quote": "SMUD heat pump HVAC rebates can be stacked with various statewide and federal incentive programs available.",
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "verified": true
+        }
+      ],
+      "source_id": "smud"
     },
     {
       "program_id": "tech-sce-hvac",
