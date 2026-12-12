@@ -1,0 +1,53 @@
+{
+  "_about": "PROPOSED registry sources for data/program-index.nocost.json (lane C, no-cost upgrades). Not yet merged into data/ca-sources.json: until they are, lib/pipeline.ts matches no ZIP to these records (it filters the index by the ZIP's registry source ids). Same Source shape as data/ca-sources.json.",
+  "sources": [
+    {
+      "id": "csd",
+      "name": "California Department of Community Services and Development (CSD)",
+      "layer": "state",
+      "domain": "csd.ca.gov",
+      "covers": { "statewide": true },
+      "goals": ["smb_efficiency"],
+      "program_paths": ["/Pages/.*Weatherization.*", "/Pages/.*Energy-Efficiency.*", "/programs"],
+      "announcement_paths": ["/Pages/.*News.*", "/.*press.*"],
+      "contractor_paths": ["/.*service-provider.*", "/.*local.*", "/.*find.*"],
+      "seed_urls": [
+        "https://www.csd.ca.gov/Pages/Low-Income-Weatherization-Program.aspx",
+        "https://www.csd.ca.gov/Pages/Multi-Family-Energy-Efficiency-and-Renewables.aspx",
+        "https://www.csd.ca.gov/Pages/Residential-Energy-Efficiency.aspx",
+        "https://www.csd.ca.gov/programs"
+      ],
+      "verified": true,
+      "role": "State administrator of LIWP (no-cost solar + efficiency for low-income farmworker and multifamily affordable housing), DOE WAP and LIHEAP weatherization through local service providers",
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        { "url": "https://www.csd.ca.gov/Pages/Low-Income-Weatherization-Program.aspx", "saved_in": "fixtures/nocost/pages.json" },
+        { "url": "https://www.csd.ca.gov/programs", "saved_in": "fixtures/nocost/pages.json" },
+        { "url": "https://www.csd.ca.gov/Pages/Multi-Family-Energy-Efficiency-and-Renewables.aspx", "saved_in": "fixtures/nocost/pages.json" }
+      ]
+    },
+    {
+      "id": "somah",
+      "name": "SOMAH (Solar on Multifamily Affordable Housing)",
+      "layer": "program_administrator",
+      "domain": "calsomah.org",
+      "covers": { "service_area": "PG&E, SCE, SDG&E, Pacific Power and Liberty Utilities territories (incl. CCA customers there); confirm per address" },
+      "goals": ["solar_battery"],
+      "program_paths": ["/program-overview-requirements", "/incentives-finance", "/landing/property-owner", "/start-your-application"],
+      "announcement_paths": ["/resources/.*waitlist.*", "/news.*"],
+      "contractor_paths": ["/contractors-overview-requirements", "/find-property-leads", "/start-your-application", "/application-process-and-documents"],
+      "seed_urls": [
+        "https://calsomah.org/program-overview-requirements",
+        "https://calsomah.org/landing/property-owner",
+        "https://calsomah.org/incentives-finance"
+      ],
+      "verified": true,
+      "role": "CPUC-overseen incentive + no-cost technical assistance for solar (and storage, waitlisted in PG&E/SDG&E) on deed-restricted low-income multifamily rentals",
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        { "url": "https://calsomah.org/program-overview-requirements", "saved_in": "fixtures/nocost/pages.json" },
+        { "url": "https://calsomah.org", "saved_in": "fixtures/nocost/pages.json" }
+      ]
+    }
+  ]
+}
