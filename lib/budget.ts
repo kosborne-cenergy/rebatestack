@@ -2,6 +2,7 @@
 // (route handlers, scripts). It reads env and writes the ledger file with node:fs.
 // "server-only" is deliberately not imported so node:test can load this file directly.
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import type { CreditMeter, RunMode } from "./types";
 
@@ -23,9 +24,23 @@ export function budgetConfig() {
     dailyCap: num("TAVILY_DAILY_CAP", 1500),
     buildCap: num("TAVILY_BUILD_CAP", 200),
     recheckTtlMin: num("RECHECK_TTL_MIN", 30),
-    ledgerPath: path.resolve(process.cwd(), process.env.LEDGER_PATH || "data/credit-ledger.jsonl"),
+    ledgerPath: defaultLedgerPath(),
   };
 }
+
+// On Vercel the deployment filesystem is read-only except the OS temp dir, so the default ledger goes there
+// (per-instance and ephemeral: the daily cap is then best-effort per warm instance). LEDGER_PATH always wins.
+// turbopackIgnore: the ledger is written at runtime, never bundled; without it the env-derived path makes the
+// build trace the whole project (docs, tests, media) into the /api/analyze function.
+function defaultLedgerPath(): string {
+  if (process.env.LEDGER_PATH) return path.resolve(/*turbopackIgnore: true*/ process.cwd(), process.env.LEDGER_PATH);
+  if (process.env.VERCEL) return path.join(/*turbopackIgnore: true*/ os.tmpdir(), "rebatestack-credit-ledger.jsonl");
+  return path.resolve(/*turbopackIgnore: true*/ process.cwd(), "data/credit-ledger.jsonl");
+}
+
+// Ledger lines that could not be written to disk (read-only filesystem, bad LEDGER_PATH). Counted by todayCredits()
+// so the caps still hold for this process; a ledger write must never throw into a request.
+const unwritten = new Map<string, { t: string; credits: number }[]>();
 
 function localDate(d: Date): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -40,15 +55,20 @@ export function todayCredits(): number {
   const hit = todayCache.get(ledgerPath);
   if (hit && hit.date === today) return hit.total;
   let total = 0;
-  if (fs.existsSync(ledgerPath)) {
-    for (const line of fs.readFileSync(ledgerPath, "utf8").split("\n")) {
-      if (!line.trim()) continue;
-      try {
-        const e = JSON.parse(line) as { t?: string; credits?: number };
-        if (e.t && localDate(new Date(e.t)) === today) total += Number(e.credits) || 0;
-      } catch {
-        /* skip malformed line */
-      }
+  for (const e of unwritten.get(ledgerPath) ?? []) if (localDate(new Date(e.t)) === today) total += e.credits;
+  let text = "";
+  try {
+    if (fs.existsSync(ledgerPath)) text = fs.readFileSync(ledgerPath, "utf8");
+  } catch {
+    /* unreadable ledger: count only what this process holds in memory */
+  }
+  for (const line of text.split("\n")) {
+    if (!line.trim()) continue;
+    try {
+      const e = JSON.parse(line) as { t?: string; credits?: number };
+      if (e.t && localDate(new Date(e.t)) === today) total += Number(e.credits) || 0;
+    } catch {
+      /* skip malformed line */
     }
   }
   todayCache.set(ledgerPath, { date: today, total });
@@ -87,9 +107,16 @@ export class Budget {
   record(endpoint: string, credits: number): void {
     const { ledgerPath } = budgetConfig();
     const now = new Date();
-    fs.mkdirSync(path.dirname(ledgerPath), { recursive: true });
     const line = { t: now.toISOString(), runId: this.runId, kind: this.kind, endpoint, credits };
-    fs.appendFileSync(ledgerPath, JSON.stringify(line) + "\n");
+    try {
+      fs.mkdirSync(path.dirname(ledgerPath), { recursive: true });
+      fs.appendFileSync(ledgerPath, JSON.stringify(line) + "\n");
+    } catch (err) {
+      const list = unwritten.get(ledgerPath) ?? [];
+      if (list.length === 0) console.warn(`[budget] ledger not writable (${ledgerPath}); keeping credits in memory: ${String(err)}`);
+      list.push({ t: line.t, credits });
+      unwritten.set(ledgerPath, list);
+    }
     this.runTotal += credits;
     const today = localDate(now);
     const hit = todayCache.get(ledgerPath);

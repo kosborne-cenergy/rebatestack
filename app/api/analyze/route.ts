@@ -7,6 +7,8 @@ import { runHybrid, defaultDeps } from "@/lib/pipeline";
 import type { RunInput } from "@/lib/types";
 
 // Next 16 (cacheComponents): no `runtime` / `dynamic` exports. Route handlers that read the request are dynamic, on Node, by default.
+// maxDuration is still a supported route segment option under cacheComponents; Vercel reads it from the build output.
+export const maxDuration = 60;
 
 function parseInput(u: URL): RunInput | string {
   const zip = u.searchParams.get("zip") ?? "";
