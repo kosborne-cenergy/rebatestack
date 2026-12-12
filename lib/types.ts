@@ -171,7 +171,7 @@ export interface CreditMeter {
 
 // ---- Lane A: SSE events the UI (Lane E) renders ----
 // hybrid flow: route -> index -> stack -> (report) -> recheck + news -> (updated report)
-export type TraceStage = "route" | "index" | "discover" | "map" | "rank" | "extract" | "facts" | "recheck" | "news" | "gapfill" | "stack";
+export type TraceStage = "route" | "index" | "discover" | "map" | "rank" | "extract" | "facts" | "recheck" | "news" | "gapfill" | "stack" | "claude";
 
 export type RunEvent =
   | { type: "stage_start"; stage: TraceStage; label: string; t: number }

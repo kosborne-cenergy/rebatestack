@@ -12,7 +12,8 @@ import { buildReport, type StackContext } from "./stack";
 import { Budget } from "./budget";
 import { discover } from "./discover";
 import { news, type NewsTrace } from "./watch";
-import { recheckPrograms } from "./recheck";
+import { recheckProgramsWithPages } from "./recheck";
+import { applyVerdicts, claudeVerify, type ClaudeVerdict, type VerifyPage } from "./claudeVerify";
 import seedIndex from "../fixtures/program-index.seed.json";
 import registry from "../data/ca-sources.json";
 
@@ -42,6 +43,7 @@ export interface RecheckResult {
   programs: Program[]; // same programs, with `recheck` (and any changed facts) set
   pages_read: number;
   pages_failed: number;
+  pages?: VerifyPage[]; // text of the pages re-read live (for the Claude status step)
 }
 
 export interface PipelineDeps {
@@ -51,6 +53,8 @@ export interface PipelineDeps {
   /** Re-read each matched program's pages live. Call onUrl once per page read. */
   recheck(programs: Program[], onUrl: (url: string, ok: boolean) => void, budget: Budget): Promise<RecheckResult>;
   news(input: RunInput, sources: string[], budget: Budget, trace?: NewsTrace): Promise<ChangeItem[]>;
+  /** Claude confirms each program's status from the re-read page. Optional; defaults to claudeVerify. */
+  verify?(programs: Program[], pages: VerifyPage[]): Promise<ClaudeVerdict[]>;
 }
 
 // ---- Default deps (offline; built only from what is on main) ----
@@ -117,7 +121,7 @@ export async function laneCRecheck(programs: Program[], onUrl: (url: string, ok:
   if (!process.env.TAVILY_API_KEY) return noRecheck(programs);
   let read = 0;
   let failed = 0;
-  const out = await recheckPrograms(programs, (e) => {
+  const { programs: out, pages } = await recheckProgramsWithPages(programs, (e) => {
     if (e.type !== "url") return;
     if (e.ok) read++;
     else failed++;
@@ -126,7 +130,7 @@ export async function laneCRecheck(programs: Program[], onUrl: (url: string, ok:
   // Lane C's /extract runs outside withBudget, so record its cost here at Tavily's published rate:
   // advanced extract = 2 credits per 5 successful URLs (failed URLs are free). TODO(Lane C): use withBudget + include_usage.
   if (read > 0) budget.record("extract(advanced, lane C recheck)", Math.ceil(read / 5) * 2);
-  return { programs: out, pages_read: read, pages_failed: failed };
+  return { programs: out, pages_read: read, pages_failed: failed, pages };
 }
 
 const SEED_NEWS: ChangeItem[] = [...sampleAnaheim.new_for_you, ...sampleIrvine.new_for_you].filter(
@@ -210,7 +214,25 @@ export async function runHybrid(input: RunInput, emit: Emit, deps: PipelineDeps 
     },
     (r) => r.pages_read,
   );
-  const fresh = new Map(rc.programs.map((p) => [p.program_id, p]));
+  // Live Claude step: Haiku confirms each re-read program's current status, quote verified in code.
+  // Runs only with both keys and at least one page re-read; any failure leaves the re-check result as it was.
+  let checked = rc.programs;
+  if (process.env.TAVILY_API_KEY && process.env.ANTHROPIC_API_KEY && rc.pages_read > 0 && rc.pages?.length) {
+    const label = "Claude confirms each program's status from the live page";
+    const start = now();
+    emit({ type: "stage_start", stage: "claude", label, t: start });
+    let count = 0;
+    try {
+      const toCheck = rc.programs.filter((p) => p.recheck?.result !== "failed").slice(0, 3);
+      const verdicts = toCheck.length ? await (deps.verify ?? claudeVerify)(toCheck, rc.pages) : [];
+      count = verdicts.length;
+      checked = applyVerdicts(rc.programs, verdicts);
+    } catch {
+      checked = rc.programs;
+    }
+    emit({ type: "stage_done", stage: "claude", label, count, ms: now() - start, t: now() });
+  }
+  const fresh = new Map(checked.map((p) => [p.program_id, p]));
   const programs = matched.programs.map((p) => fresh.get(p.program_id) ?? p);
 
   const news = await stage("news", "Searching announcements from your sources", () =>
