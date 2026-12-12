@@ -1,0 +1,2456 @@
+{
+  "built_at": "2026-12-12T21:41:00.855Z",
+  "sources": 8,
+  "programs": [
+    {
+      "program_id": "mwd-turf-replacement",
+      "name": "Water — SoCal Water$mart Turf Replacement (Metropolitan base rate)",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 2,
+        "unit": "sq ft",
+        "cap": 10000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": [],
+        "window": "complete within 180 days of reservation"
+      },
+      "cannot_combine_with": [
+        "rpu-turf-replacement"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Metropolitan Water District is offering a rebate of $2.00 per square foot up to 5,000 square feet of converted yard per year.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The intent of the Turf Replacement program is to have homeowners remove their existing grass",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "In order to receive a rebate, you must apply to reserve rebate funds prior to starting your project.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program",
+          "verified": true
+        }
+      ],
+      "notes": "Cap $10,000 is computed by code: $2.00 x 5,000 sq ft per year. Synthetic turf does not qualify. Your water agency may add to this rate (see LADWP and Western Water add-ons). Multifamily turf goes through the commercial track (LADWP page), so this residential record lists single_family only. Alternatives, one per home: one turf replacement rebate rate: Metropolitan base ($2/sq ft) or Riverside's all-in rate ($7 then $2/sq ft). Not combinable with rpu-turf-replacement.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-turf-tree-rebate",
+      "name": "Water — SoCal Water$mart Tree Rebate (with turf replacement)",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 500,
+        "unit": "project (5 trees x $100)",
+        "cap": 500
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Turf Replacement Program applicants will be eligible to receive $100 per tree installed, for a maximum incentive for up to 5 trees ($500) per turf replacement application in addition to the turf replacement incentive.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The intent of the Turf Replacement program is to have homeowners remove their existing grass",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/turf-replacement-program",
+          "verified": true
+        }
+      ],
+      "notes": "Only with a turf replacement application; stacks on top of the turf rate ('in addition to the turf replacement incentive').",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-clothes-washer",
+      "name": "Water — SoCal Water$mart High-Efficiency Clothes Washer (Metropolitan base)",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 85,
+        "unit": "washer"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "rpu-clothes-washer",
+        "western-clothes-washer"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates start at $85 per eligible model.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Click to verify eligibility and identify the current rebate amounts. Rebates may vary by water agency and are based on the availability of funding.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        }
+      ],
+      "notes": "Metropolitan's base amount; the page says rebate amounts may vary by participating water agency (MWD member-agency service areas only). Washer must meet CEE Tier 1. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one high-efficiency clothes washer rebate: Metropolitan base ($85) or an agency's all-in amount. Not combinable with rpu-clothes-washer, western-clothes-washer.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-premium-he-toilet",
+      "name": "Water — SoCal Water$mart Premium High-Efficiency Toilet (Metropolitan base)",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 40,
+        "unit": "toilet"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "rpu-premium-he-toilet",
+        "western-premium-he-toilet"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates of $40 per toilet are available for Premium High Efficiency Toilets using 1.1 gallons per flush or less.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Click to verify eligibility and identify the current rebate amounts. Rebates may vary by water agency and are based on the availability of funding.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        }
+      ],
+      "notes": "Metropolitan's base amount; the page says rebate amounts may vary by participating water agency (MWD member-agency service areas only). Per toilet; the app counts one. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one premium high-efficiency toilet rebate: Metropolitan base ($40) or an agency's all-in amount. Not combinable with rpu-premium-he-toilet, western-premium-he-toilet.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-weather-based-irrigation-controller",
+      "name": "Water — SoCal Water$mart Weather-Based Irrigation Controller (Metropolitan base)",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 80,
+        "unit": "controller (under 1 acre)"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-soil-moisture-sensor",
+        "irwd-weather-based-irrigation-controller",
+        "rpu-weather-based-irrigation-controller",
+        "western-weather-based-irrigation-controller"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$80/Controller for Less than 1 Acre of Landscape & $35/Station for More than 1 Acre of Landscape.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/irrigation-controllers",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Click to verify eligibility and identify the current rebate amounts. Rebates may vary by water agency and are based on the availability of funding.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "cannot_combine_with",
+          "quote": "A customer cannot apply for and receive a rebate for a Weather-Based Irrigation Controller (WBIC) AND a Soil Moisture Sensor System (SMSS).",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+          "verified": true
+        }
+      ],
+      "notes": "Metropolitan's base amount; the page says rebate amounts may vary by participating water agency (MWD member-agency service areas only). Sites over 1 acre are paid $35 per active station instead. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one smart-irrigation rebate: a weather-based controller (Metropolitan base or an agency's all-in amount) OR a soil moisture sensor system, never both (SoCal Water$mart rule). Not combinable with mwd-soil-moisture-sensor, irwd-weather-based-irrigation-controller, rpu-weather-based-irrigation-controller, western-weather-based-irrigation-controller.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-soil-moisture-sensor",
+      "name": "Water — SoCal Water$mart Soil Moisture Sensor System (Metropolitan base)",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 80,
+        "unit": "controller (under 1 acre)"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-weather-based-irrigation-controller",
+        "irwd-weather-based-irrigation-controller",
+        "rpu-weather-based-irrigation-controller",
+        "western-weather-based-irrigation-controller"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates start at $80/controller for less than 1 acre of landscape; $35/station for more than 1 acre – Eligible SMSS will be rebated only for active stations.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Click to verify eligibility and identify the current rebate amounts. Rebates may vary by water agency and are based on the availability of funding.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "cannot_combine_with",
+          "quote": "A customer who applies for one will be prohibited from applying for the other.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+          "verified": true
+        }
+      ],
+      "notes": "Metropolitan's base amount; the page says rebate amounts may vary by participating water agency (MWD member-agency service areas only). Either a WBIC or a soil moisture sensor system, never both. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one smart-irrigation rebate: a weather-based controller (Metropolitan base or an agency's all-in amount) OR a soil moisture sensor system, never both (SoCal Water$mart rule). Not combinable with mwd-weather-based-irrigation-controller, irwd-weather-based-irrigation-controller, rpu-weather-based-irrigation-controller, western-weather-based-irrigation-controller.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-rain-barrel",
+      "name": "Water — SoCal Water$mart Rain Barrel",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 35,
+        "unit": "barrel (max 2)"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-cistern"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates start at $35 per barrel (up to 2 barrels) or $250-$350 for a cistern depending on gallon capacity.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Click to verify eligibility and identify the current rebate amounts. Rebates may vary by water agency and are based on the availability of funding.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "cannot_combine_with",
+          "quote": "Applicants may not submit a rebate claim for both rain barrels and cisterns.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/rain-barrels-cisterns",
+          "verified": true
+        }
+      ],
+      "notes": "Metropolitan's base amount; the page says rebate amounts may vary by participating water agency (MWD member-agency service areas only). $35 per barrel, max two per water service address; the app counts one. Barrels OR a cistern, not both. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: rain barrels or a cistern, not both (SoCal Water$mart rule). Not combinable with mwd-cistern.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-cistern",
+      "name": "Water — SoCal Water$mart Rain Cistern",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 350,
+        "unit": "cistern (by capacity)",
+        "cap": 350
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-rain-barrel"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates start at $35 per barrel (up to 2 barrels) or $250-$350 for a cistern depending on gallon capacity.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Click to verify eligibility and identify the current rebate amounts. Rebates may vary by water agency and are based on the availability of funding.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "cannot_combine_with",
+          "quote": "Applicants may not submit a rebate claim for both rain barrels and cisterns.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/rain-barrels-cisterns",
+          "verified": true
+        }
+      ],
+      "notes": "Metropolitan's base amount; the page says rebate amounts may vary by participating water agency (MWD member-agency service areas only). $250 (200-500 gal), $300 (501-999 gal), $350 (1,000+ gal); one per address. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: rain barrels or a cistern, not both (SoCal Water$mart rule). Not combinable with mwd-rain-barrel.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "mwd-flow-monitor",
+      "name": "Water — SoCal Water$mart Flow Monitor / Leak Detection Device (Metropolitan base)",
+      "agency": "Metropolitan Water District of Southern California (SoCal Water$mart)",
+      "level": "program_administrator",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 100,
+        "unit": "device"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "rpu-flow-monitor"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates start at $100 for qualifying models.",
+          "url": "https://socalwatersmart.com/en/residential/rebates/available-rebates/available-rebates-overview",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Various rebates are available region-wide, so apply now to secure your place!",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Click to verify eligibility and identify the current rebate amounts. Rebates may vary by water agency and are based on the availability of funding.",
+          "url": "https://socalwatersmart.com/en/residential",
+          "verified": true
+        }
+      ],
+      "notes": "Metropolitan's base amount; the page says rebate amounts may vary by participating water agency (MWD member-agency service areas only). Not all models qualify in all areas. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one flow monitor rebate: Metropolitan base ($100) or Riverside's all-in ($175). Not combinable with rpu-flow-monitor.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "mwd-socalwatersmart"
+    },
+    {
+      "program_id": "ladwp-turf-replacement-addon",
+      "name": "Water — LADWP Turf Replacement add-on (on top of Metropolitan's $2/sq ft)",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 3,
+        "unit": "sq ft",
+        "cap": 15000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "LADWP customers can get $5 per square foot (LADWP $3/sq ft + MWD $2/sq ft = $5/sq ft)",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Apply Now",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Applications submitted are eligible to receive a rebate for turf replacement of $5.00 per square foot for 5,000 square feet (Sq. Ft.) maximum.",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Application preapproval is required before starting any turf replacement project.",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        }
+      ],
+      "notes": "LADWP's own $3/sq ft share; stacks with mwd-turf-replacement ($2) to the page's $5/sq ft, max 5,000 sq ft ($25,000 all-in per the page table). Cap $15,000 computed by code: $3 x 5,000 sq ft. Residential (non-multifamily) tier; multifamily is listed separately.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "ladwp-turf-replacement-multifamily",
+      "name": "Water — LADWP Turf Replacement, Commercial/Multi-Family rate (all-in)",
+      "agency": "LADWP",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 6,
+        "unit": "sq ft",
+        "cap": 300000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Applications submitted are eligible to receive a rebate for turf replacement of $6.00 per Sq. Ft. for the first 50,000 Sq. Ft.",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Apply Now",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "For Commercial/Multi-Family customers, the rebate amount will not exceed eligible program costs.",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Application preapproval is required before starting any turf replacement project.",
+          "url": "https://www.ladwp.com/who-we-are/water-system/water-conservation/turf-replacement-rebate",
+          "verified": true
+        }
+      ],
+      "notes": "All-in LADWP + Metropolitan rate for multifamily properties ($300,000 for the first 50,000 sq ft per the page table; $4/sq ft beyond). Not combinable with any per-sq-ft MWD record (none is indexed for multifamily). Rebate cannot exceed eligible program costs.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "ladwp"
+    },
+    {
+      "program_id": "irwd-weather-based-irrigation-controller",
+      "name": "Water — IRWD Smart Sprinkler / Weather-Based Irrigation Controller (all-in)",
+      "agency": "Irvine Ranch Water District",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 200,
+        "unit": "controller",
+        "cap": 200
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-weather-based-irrigation-controller",
+        "mwd-soil-moisture-sensor",
+        "rpu-weather-based-irrigation-controller",
+        "western-weather-based-irrigation-controller"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates up to $200 per controller and $35 per station for more than 1 acre of landscape.",
+          "url": "http://www.irwd.com/save-water-money/residential/rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "A variety of rebates are available to IRWD customers through District programs and other local agencies, including the Metropolitan Water District and Municipal Water District of Orange County.",
+          "url": "http://www.irwd.com/save-water-money/residential/rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-weather-based-irrigation-controller ($80), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. IRWD page gives no open/closed line ('Rebate amounts are subject to change and funding availability'), so status is unknown. Alternatives, one per home: one smart-irrigation rebate: a weather-based controller (Metropolitan base or an agency's all-in amount) OR a soil moisture sensor system, never both (SoCal Water$mart rule). Not combinable with mwd-weather-based-irrigation-controller, mwd-soil-moisture-sensor, rpu-weather-based-irrigation-controller, western-weather-based-irrigation-controller.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "irwd"
+    },
+    {
+      "program_id": "irwd-mwdoc-spray-to-drip",
+      "name": "Water — Spray-to-Drip Rebate (MWDOC, via IRWD)",
+      "agency": "Municipal Water District of Orange County (listed by IRWD)",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 0.25,
+        "unit": "sq ft"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Replace your standard spray irrigation with an eligible in-line emitter tubing drip system and receive $0.25 per square foot of converted area irrigated with potable water.",
+          "url": "http://www.irwd.com/save-water-money/residential/rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "A variety of rebates are available to IRWD customers through District programs and other local agencies, including the Metropolitan Water District and Municipal Water District of Orange County.",
+          "url": "http://www.irwd.com/save-water-money/residential/rebates",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "customers interested in the Spray-to-Drip Rebate Program must apply before purchasing their Retrofit Kit.",
+          "url": "http://www.irwd.com/save-water-money/residential/rebates",
+          "verified": true
+        }
+      ],
+      "notes": "No square-foot cap stated on the IRWD page. Recycled-water areas currently unfunded. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Status unknown (no open/closed line).",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "irwd"
+    },
+    {
+      "program_id": "rpu-turf-replacement",
+      "name": "Water — Riverside Public Utilities Residential Turf Replacement (all-in)",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 7,
+        "unit": "sq ft (first 1,000; then $2)",
+        "cap": 15000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-turf-replacement"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates are $7 per square foot for the first 1,000 square feet of existing, irrigated turf removed and replaced with climate-appropriate landscape.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "After 1,000 square feet, the rebate is $2 per square foot, up to a total of 5,000 square feet removed.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply today, please visit SoCal Water$mart.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Reduce water usage by up to an estimated 60% by removing turf and converting to drought-tolerant landscape.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-turf-replacement ($2/sq ft), never added to it. Cap $15,000 computed by code: $7 x 1,000 + $2 x 4,000 sq ft. Listed under 'Residential Turf Replacement Program'; single_family like the MWD residential track. Alternatives, one per home: one turf replacement rebate rate: Metropolitan base ($2/sq ft) or Riverside's all-in rate ($7 then $2/sq ft). Not combinable with mwd-turf-replacement.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-clothes-washer",
+      "name": "Water — Riverside Public Utilities High-Efficiency Clothes Washer (all-in)",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 285,
+        "unit": "washer"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-clothes-washer",
+        "western-clothes-washer"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates start at $285 for qualified clothes washers.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply today, please visit SoCal Water$mart.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Riverside Public Utilities (RPU) has partnered with the Metropolitan Water District of Southern California (MWD) to streamline and automate the rebate process for high-efficiency toilets, clothes washers, irrigation controllers, and many other water-saving devices.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-clothes-washer ($85), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one high-efficiency clothes washer rebate: Metropolitan base ($85) or an agency's all-in amount. Not combinable with mwd-clothes-washer, western-clothes-washer.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-premium-he-toilet",
+      "name": "Water — Riverside Public Utilities Premium High-Efficiency Toilet (all-in)",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 140,
+        "unit": "toilet"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-premium-he-toilet",
+        "western-premium-he-toilet"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates start at $140 per eligible model.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply today, please visit SoCal Water$mart.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Riverside Public Utilities (RPU) has partnered with the Metropolitan Water District of Southern California (MWD) to streamline and automate the rebate process for high-efficiency toilets, clothes washers, irrigation controllers, and many other water-saving devices.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-premium-he-toilet ($40), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one premium high-efficiency toilet rebate: Metropolitan base ($40) or an agency's all-in amount. Not combinable with mwd-premium-he-toilet, western-premium-he-toilet.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-weather-based-irrigation-controller",
+      "name": "Water — Riverside Public Utilities Weather-Based Irrigation Controller (all-in)",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 200,
+        "unit": "controller (under 1 acre)",
+        "cap": 200
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-weather-based-irrigation-controller",
+        "mwd-soil-moisture-sensor",
+        "irwd-weather-based-irrigation-controller",
+        "western-weather-based-irrigation-controller"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates are up to $200/controller for less than 1 acre of landscape and $35/station for properties more than 1 acre.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply today, please visit SoCal Water$mart.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Riverside Public Utilities (RPU) has partnered with the Metropolitan Water District of Southern California (MWD) to streamline and automate the rebate process for high-efficiency toilets, clothes washers, irrigation controllers, and many other water-saving devices.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-weather-based-irrigation-controller ($80), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one smart-irrigation rebate: a weather-based controller (Metropolitan base or an agency's all-in amount) OR a soil moisture sensor system, never both (SoCal Water$mart rule). Not combinable with mwd-weather-based-irrigation-controller, mwd-soil-moisture-sensor, irwd-weather-based-irrigation-controller, western-weather-based-irrigation-controller.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "rpu-flow-monitor",
+      "name": "Water — Riverside Public Utilities Water Flow Monitoring Device (all-in)",
+      "agency": "Riverside Public Utilities",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 175,
+        "unit": "device",
+        "cap": 175
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-flow-monitor"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebates up to $175 are available for eligible devices.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply today, please visit SoCal Water$mart.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Riverside Public Utilities (RPU) has partnered with the Metropolitan Water District of Southern California (MWD) to streamline and automate the rebate process for high-efficiency toilets, clothes washers, irrigation controllers, and many other water-saving devices.",
+          "url": "https://riversideca.gov/utilities/utilities/residents/rebates/water-rebates/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-flow-monitor ($100), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one flow monitor rebate: Metropolitan base ($100) or Riverside's all-in ($175). Not combinable with mwd-flow-monitor.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "riverside-pu"
+    },
+    {
+      "program_id": "western-turf-replacement-addon",
+      "name": "Water — Western Water Turf Replacement add-on (on top of Metropolitan)",
+      "agency": "Western Municipal Water District (Western Water)",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 3,
+        "unit": "sq ft (first 1,000)",
+        "cap": 3000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Western Water offers an additional $3 per square foot, on top of what MWD offers, for the first 1,000 square feet of turf removed.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Don’t wait! Funding is limited.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Through Western Water’s partnership with the Metropolitan Water District of Southern California (MWD), customers can access the following indoor and outdoor rebates.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Rebates are secured by making a reservation through the",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Adds to mwd-turf-replacement ($2/sq ft); separate money. Cap $3,000 computed by code: $3 x 1,000 sq ft. Residential turf section (commercial add-on differs).",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "western-water"
+    },
+    {
+      "program_id": "western-clothes-washer",
+      "name": "Water — Western Water High-Efficiency Clothes Washer (all-in)",
+      "agency": "Western Municipal Water District (Western Water)",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 350,
+        "unit": "washer"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-clothes-washer",
+        "rpu-clothes-washer"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$350 for a qualifying high-efficiency clothes washer",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Don’t wait! Funding is limited.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Through Western Water’s partnership with the Metropolitan Water District of Southern California (MWD), customers can access the following indoor and outdoor rebates.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Western Water's rebate amounts are outlined below.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-clothes-washer ($85), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one high-efficiency clothes washer rebate: Metropolitan base ($85) or an agency's all-in amount. Not combinable with mwd-clothes-washer, rpu-clothes-washer.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "western-water"
+    },
+    {
+      "program_id": "western-premium-he-toilet",
+      "name": "Water — Western Water Premium High-Efficiency Toilet (all-in)",
+      "agency": "Western Municipal Water District (Western Water)",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 250,
+        "unit": "toilet"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-premium-he-toilet",
+        "rpu-premium-he-toilet"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$250 for a qualifying premium high-efficiency toilet",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Don’t wait! Funding is limited.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Through Western Water’s partnership with the Metropolitan Water District of Southern California (MWD), customers can access the following indoor and outdoor rebates.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-premium-he-toilet ($40), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one premium high-efficiency toilet rebate: Metropolitan base ($40) or an agency's all-in amount. Not combinable with mwd-premium-he-toilet, rpu-premium-he-toilet.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "western-water"
+    },
+    {
+      "program_id": "western-weather-based-irrigation-controller",
+      "name": "Water — Western Water Weather-Based Irrigation Controller (all-in)",
+      "agency": "Western Municipal Water District (Western Water)",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 300,
+        "unit": "controller",
+        "cap": 300
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "portal_url": "https://socalwatersmart.com/en/residential/rebates/apply-online/",
+        "documents": []
+      },
+      "cannot_combine_with": [
+        "mwd-weather-based-irrigation-controller",
+        "mwd-soil-moisture-sensor",
+        "irwd-weather-based-irrigation-controller",
+        "rpu-weather-based-irrigation-controller"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Up to $300 for a qualifying weather-based irrigation controller",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Don’t wait! Funding is limited.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Through Western Water’s partnership with the Metropolitan Water District of Southern California (MWD), customers can access the following indoor and outdoor rebates.",
+          "url": "http://wmwd.com/411/Rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Amount is the agency's all-in figure for its customers (it already includes Metropolitan's base rebate), so it is an alternative to mwd-weather-based-irrigation-controller ($80), never added to it. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Alternatives, one per home: one smart-irrigation rebate: a weather-based controller (Metropolitan base or an agency's all-in amount) OR a soil moisture sensor system, never both (SoCal Water$mart rule). Not combinable with mwd-weather-based-irrigation-controller, mwd-soil-moisture-sensor, irwd-weather-based-irrigation-controller, rpu-weather-based-irrigation-controller.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "western-water"
+    },
+    {
+      "program_id": "sac-irrigation-upgrade-materials",
+      "name": "Water — City of Sacramento Irrigation Upgrade Rebate (drip / high-efficiency nozzles)",
+      "agency": "City of Sacramento Department of Utilities",
+      "level": "city",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 400,
+        "unit": "project",
+        "cap": 400
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": [],
+        "window": "complete within 120 days of approval"
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Maximum rebate of $800, including up to $400 for materials used to upgrade current irrigation system to drip-irrigation or high efficiency sprinkler nozzles",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "this is a limited, first-come, first-served program",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be the property owner or bill-paying tenant with written consent from the property owner.",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Irrigation Upgrade Rebate Application Single-Family and Duplexes",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Applicant understands that a pre-inspection is required before starting his/her irrigation upgrade project.",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        }
+      ],
+      "notes": "Single-family and duplexes (the form title); listed single_family. Up to $150 of C-27 contractor labor counts inside the $400. Separate from the smart-controller rebate; the two together max $800.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-sacramento"
+    },
+    {
+      "program_id": "sac-smart-irrigation-controller",
+      "name": "Water — City of Sacramento Smart Irrigation Controller Rebate",
+      "agency": "City of Sacramento Department of Utilities",
+      "level": "city",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 400,
+        "unit": "controller",
+        "cap": 400
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A separate rebate of up to $400 is available towards a smart irrigation controller.",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "this is a limited, first-come, first-served program",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Be the property owner or bill-paying tenant with written consent from the property owner.",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Irrigation Upgrade Rebate Application Single-Family and Duplexes",
+          "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-conservation/documents/updated-rebate-applications-(may-2024)/MAR%2026%20Irrigation%20Upgrade%20(SF)%20Print%20Application%20aa.pdf",
+          "verified": true
+        }
+      ],
+      "notes": "EPA WaterSense-labeled smart controller; no pre-inspection needed for a controller-only project. If you took SMUD Energy Store's $150 instant rebate on the controller, the city pays at most $250 more.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-sacramento"
+    },
+    {
+      "program_id": "sfpuc-ultra-high-efficiency-toilet",
+      "name": "Water — SFPUC Ultra-High Efficiency Toilet Rebate",
+      "agency": "San Francisco Public Utilities Commission",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 200,
+        "unit": "toilet",
+        "cap": 200
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Receive a rebate of up to $200 to replace your old toilets.",
+          "url": "https://www.sfpuc.gov/en//accounts-services/sign-up-for-savings",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The SFPUC offers rebates and incentives to help you save money, water and energy.",
+          "url": "https://www.sfpuc.gov/en//accounts-services/sign-up-for-savings",
+          "verified": true
+        }
+      ],
+      "notes": "Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Program detail page not read; status unknown.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "sfpuc"
+    },
+    {
+      "program_id": "sfpuc-hot-water-recirculation-pump",
+      "name": "Water — SFPUC Hot Water Recirculation Pump Rebate",
+      "agency": "San Francisco Public Utilities Commission",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "fixed",
+        "value": 100,
+        "unit": "pump"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "unknown",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "We are offering a $100 rebate for the purchase and installation of a hot water recirculation pump.",
+          "url": "https://www.sfpuc.gov/en//accounts-services/sign-up-for-savings",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The SFPUC offers rebates and incentives to help you save money, water and energy.",
+          "url": "https://www.sfpuc.gov/en//accounts-services/sign-up-for-savings",
+          "verified": true
+        }
+      ],
+      "notes": "Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line. Program detail page not read; status unknown.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "sfpuc"
+    },
+    {
+      "program_id": "sfpuc-laundry-to-landscape",
+      "name": "Water — SFPUC Laundry-to-Landscape Graywater Rebate",
+      "agency": "San Francisco Public Utilities Commission",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 100,
+        "unit": "system (3 components)",
+        "cap": 100
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "a rebate up to $100 off the purchase cost of three essential L2L graywater components",
+          "url": "https://www.sfpuc.gov/learning/conserve-water/graywater-laundry-landscape-rebate",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Rebates are processed on a first come, first served basis.",
+          "url": "https://www.sfpuc.gov/learning/conserve-water/graywater-laundry-landscape-rebate",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "install a L2L graywater system at a single-family or two-unit multi-family property in San Francisco",
+          "url": "https://www.sfpuc.gov/learning/conserve-water/graywater-laundry-landscape-rebate",
+          "verified": true
+        }
+      ],
+      "notes": "Single-family or two-unit multifamily only. Component maxima per the page image: PVC pipe $25, three-way valve $50, auto-vent $25. W-9 required before payment.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "sfpuc"
+    },
+    {
+      "program_id": "fresno-lawn-to-garden",
+      "name": "Water — City of Fresno Expanded Lawn to Garden Rebate (residential)",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 4,
+        "unit": "sq ft",
+        "cap": 40000
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": "2026-12-31",
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Get $4 per square foot for replacing your front lawn with water-efficient plants",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/lawntogarden",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "Rebate available on a first-come, first-served basis.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/lawntogarden",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The residential rebate now covers up to 10,000 square feet",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/lawntogarden",
+          "verified": true
+        },
+        {
+          "field": "deadline",
+          "quote": "Applications must receive City approval to begin a conversion project no later than December 31, 2026.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/lawntogarden",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "After the consultation, and upon receiving approval, begin your lawn conversion project.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/lawntogarden",
+          "verified": true
+        }
+      ],
+      "notes": "Front-yard / publicly visible lawn only, 200 sq ft minimum. Cap $40,000 computed by code: $4 x 10,000 sq ft. Grant-funded $4 rate is temporary; approval does not guarantee the enhanced rate at completion. Deadline is the approval-to-begin date. Residential, no housing-type limit stated.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-toilet-residential",
+      "name": "Water — City of Fresno Residential Toilet Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 105,
+        "unit": "toilet",
+        "cap": 105
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $105 is available for the purchase of a qualifying new WaterSense High-Efficiency Toilet",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "City of Fresno residential water customers may be eligible for a rebate when replacing an old high water use toilet",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Replaces a pre-1992 toilet over 1.6 gpf with a 1.28 gpf WaterSense model; up to 3 per account (app counts one). Multifamily properties use fresno-toilet-multifamily.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-toilet-multifamily",
+      "name": "Water — City of Fresno Multi-Family Toilet Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 105,
+        "unit": "toilet",
+        "cap": 105
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $105 is available for the purchase of a qualifying new WaterSense High-Efficiency Toilet",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "City of Fresno commercial and multi-family water customers may be eligible for a rebate when replacing old high water use toilets",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Commercial & Multi-Family track: up to 10 per account (app counts one). Residential record covers single-family.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-clothes-washer",
+      "name": "Water — City of Fresno Residential Clothes Washer Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 105,
+        "unit": "washer",
+        "cap": 105
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $105 is available for the purchase of a new qualifying high-efficiency clothes washer",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "Rebates are limited to one (1) clothes washer per single family billing account for the lifetime of the account.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "ENERGY STAR, water factor 6.0 or less; one per single-family account, lifetime.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-drip-irrigation",
+      "name": "Water — City of Fresno Micro (Drip) Irrigation Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "per_unit",
+        "value": 0.55,
+        "unit": "sq ft",
+        "cap": 550
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": true,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A $0.55 per square foot rebate is available for the replacement of existing overhead spray sprinklers with micro (drip) irrigation.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "This rebate is available for single-family or multi-family residential properties.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "preapproval",
+          "quote": "Customers must schedule a free Water-Wise Landscape Consultation before purchasing micro (drip) irrigation supplies and materials",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Max 1,000 sq ft; cap $550 computed by code: $0.55 x 1,000 sq ft.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-sprinkler-nozzles",
+      "name": "Water — City of Fresno High-Efficiency Sprinkler Nozzle Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 100,
+        "unit": "project ($4.50/nozzle, min 6)",
+        "cap": 100
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "Rebate requires a minimum of 6 nozzles. The maximum rebate is $100.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The City of Fresno offers a variety of rebates to qualified customers",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "Up to $4.50 per qualified nozzle, minimum 6, maximum $100. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-smart-irrigation-controller",
+      "name": "Water — City of Fresno Smart Irrigation Controller Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 105,
+        "unit": "controller",
+        "cap": 105
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $105 is available for the purchase and installation of a qualifying new WaterSense certified Smart Irrigation Controller.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The City of Fresno offers a variety of rebates to qualified customers",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "One per account, lifetime; a post-install Irrigation Efficiency Audit by city staff is required. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-rain-sensor",
+      "name": "Water — City of Fresno Rain Sensor Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 55,
+        "unit": "sensor",
+        "cap": 55
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $55 is available for the purchase and installation of a qualifying new rain sensor.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "City of Fresno residential water customers may be eligible for a rebate when purchasing and installing a qualifying new rain sensor.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "One per account, lifetime. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-pool-cover",
+      "name": "Water — City of Fresno Swimming Pool Cover Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 105,
+        "unit": "cover",
+        "cap": 105
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $105 is available for the purchase and installation of a qualifying new swimming pool cover.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The City of Fresno offers a variety of rebates to qualified customers",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "One per account, lifetime. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-hot-water-recirculating-pump",
+      "name": "Water — City of Fresno Hot Water Recirculating Pump Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 105,
+        "unit": "pump",
+        "cap": 105
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $105 is available for the purchase and installation of a qualifying hot water recirculating pump.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The City of Fresno offers a variety of rebates to qualified customers",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "One per account, lifetime. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    },
+    {
+      "program_id": "fresno-rain-barrel",
+      "name": "Water — City of Fresno Rain Barrel Rebate",
+      "agency": "City of Fresno Water Division",
+      "level": "utility",
+      "goal": "smb_efficiency",
+      "amount": {
+        "type": "up_to",
+        "value": 55,
+        "unit": "account (up to 2 barrels)",
+        "cap": 55
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "unknown",
+        "documents": []
+      },
+      "cannot_combine_with": [],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "A rebate of up to $55 is available for the purchase and installation of up to two (2) qualifying rain barrels.",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "To apply for a Water Conservation Program Rebate, click on the rebate information below to print the appropriate rebate form",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "The City of Fresno offers a variety of rebates to qualified customers",
+          "url": "https://www.fresno.gov/publicutilities/water-conservation-program/water-rebates",
+          "verified": true
+        }
+      ],
+      "notes": "One rebate per account, lifetime. Page sets no housing-type limit for this measure; listed for single-family and multifamily on the page's own eligibility line.",
+      "indexed_at": "2026-12-12T21:41:00.855Z",
+      "source_id": "city-fresno-water"
+    }
+  ]
+}
