@@ -42,6 +42,6 @@ npm run dev                  # http://localhost:3000 ; stream: /api/analyze?zip=
 ```
 Then tell your Claude Code: *"Read CLAUDE.md, README.md, docs/WORKPLAN.md and lib/types.ts. I own Lane X. Start on issue #N."*
 
-The PRD ([`docs/PRD.md`](docs/PRD.md), frozen at v1.3) is the deep reference. Read §0 (the customer experience) first.
+The PRD ([`docs/PRD.md`](docs/PRD.md), frozen at v1.3) is the deep reference. Read §0 (the customer experience) first. Mentor notes + new requirements (address vs ZIP): [`docs/MENTOR_NOTES.md`](docs/MENTOR_NOTES.md).
 
 > Totals are estimates from official pages as read at run time. Not tax or legal advice.
