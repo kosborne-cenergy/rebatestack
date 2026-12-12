@@ -28,6 +28,13 @@ Next.js App Router + TypeScript, one repo, deploy to Vercel (or localhost for th
 - Funds-left meter.
 - Verifying sources beyond the core 8–10.
 
+**Stretch: "My Plan" rebate tracker (Lane E, 12:55–1:20 only, after the must-have list is green)**
+- "Track this rebate" on an open card adds it to a My Plan drawer. Status: Planned → Contractor booked → Pre-approved → Submitted → Paid.
+- Per program: contractor name / phone (next to the official finder link), next appointment or deadline date, and a document checklist from the report's claim checklist.
+- A running total by stage: targeted / in progress / approved or paid.
+- **Browser `localStorage` only:** no accounts, no database, nothing sent to our server. One file: `components/RebateTracker.tsx`. No changes to `lib/types.ts`.
+- Not clean by 1:20 → hide it and mention it as roadmap. It gets 10 seconds of the demo at most.
+
 **Hard rules**
 - Only Lane A edits `lib/types.ts`. Need a field? Ask in the Lane A issue.
 - Lane E builds against `fixtures/sample-report.json` until the 1:45 integration.
