@@ -79,13 +79,13 @@ export interface LevelRow {
   label: string;
   total: number;
   checked: boolean;
-  display: string; // "$X" | "$0 (checked)" | "not checked"
+  display: string; // "$X" | "$0 (checked)" | "not checked yet"
 }
 
 export function levelRows(report: Report): LevelRow[] {
   return LEVEL_ORDER.map(({ key, label }) => {
     const b = report.by_level[key] ?? { total: 0, checked: false };
-    const display = b.total > 0 ? money(b.total) : b.checked ? "$0 (checked)" : "not checked";
+    const display = b.total > 0 ? money(b.total) : b.checked ? "$0 (checked)" : "not checked yet";
     return { key, label, total: b.total, checked: b.checked, display };
   });
 }

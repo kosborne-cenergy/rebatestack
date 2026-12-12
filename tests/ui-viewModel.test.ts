@@ -47,7 +47,7 @@ test("levelRows: fixed order, federal shows $0 (checked), utility shows its tota
   assert.equal(rows[0].display, "$0 (checked)");
   assert.equal(rows[4].display, "$1,600");
   const unchecked: Report = { ...anaheim, by_level: { ...anaheim.by_level, county: { total: 0, checked: false } } };
-  assert.equal(levelRows(unchecked)[2].display, "not checked");
+  assert.equal(levelRows(unchecked)[2].display, "not checked yet");
 });
 
 test("jurisdictionStrip and addressNotice", () => {

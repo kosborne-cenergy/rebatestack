@@ -14,6 +14,14 @@ import { discover } from "./discover";
 import { news } from "./watch";
 import { recheckPrograms } from "./recheck";
 import seedIndex from "../fixtures/program-index.seed.json";
+import registry from "../data/ca-sources.json";
+
+// Which registry sources the index actually holds programs from, and which report level each source belongs to.
+// A level (or source) counts as "checked" only if we really have indexed programs from it — never just because it governs the ZIP.
+const INDEXED_SOURCES = new Set((seedIndex as unknown as { programs: { source_id?: string }[] }).programs.map((p) => p.source_id).filter(Boolean) as string[]);
+const LAYER_BUCKET = (layer: string): "federal" | "state" | "county" | "city" | "utility_air" =>
+  layer === "federal" ? "federal" : layer === "state" || layer === "regulator" ? "state" : layer === "county" ? "county" : layer === "city" ? "city" : "utility_air";
+const SOURCE_LAYER = new Map((registry as unknown as { sources: { id: string; layer: string }[] }).sources.map((x) => [x.id, x.layer]));
 import sampleAnaheim from "../fixtures/sample-report.json";
 import sampleIrvine from "../fixtures/sample-report-92618.json";
 
@@ -167,7 +175,8 @@ export async function runHybrid(input: RunInput, emit: Emit, deps: PipelineDeps 
 
   const ctx = (programs: Program[], extra: Partial<StackContext>): StackContext => ({
     jurisdiction: route.jurisdiction,
-    sources_checked: route.sources,
+    sources_checked: route.sources.filter((id) => INDEXED_SOURCES.has(id)),
+    checked_levels: [...new Set(route.sources.filter((id) => INDEXED_SOURCES.has(id)).map((id) => LAYER_BUCKET(SOURCE_LAYER.get(id) ?? "")))],
     registry_refreshed_at: matched.built_at,
     needs_address_check: route.needs_address_check,
     ...(route.address_note ? { address_note: route.address_note } : {}),
