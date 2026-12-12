@@ -2,7 +2,8 @@
 // and re-verify each amount and status quote. Sets Program.recheck; Lane D decides what a "changed" or "failed" program does to the total.
 import type { Emit } from "./events";
 import type { Program } from "./types";
-import { extractPages } from "./extract";
+import { extractPages, offlineMode } from "./extract";
+import { withBudget, type Budget } from "./budget";
 import { canonUrl, normalize, quoteCheck } from "./quoteCheck";
 
 const MAX_PAGES = Number(process.env.RECHECK_MAX_PAGES ?? 8);
@@ -33,7 +34,11 @@ export async function recheckPrograms(programs: Program[], emit: Emit): Promise<
 }
 
 /** Same as recheckPrograms, and also returns the page text it re-read (for the Claude status step). */
-export async function recheckProgramsWithPages(programs: Program[], emit: Emit): Promise<{ programs: Program[]; pages: { url: string; markdown: string }[] }> {
+export async function recheckProgramsWithPages(
+  programs: Program[],
+  emit: Emit,
+  budget?: Budget,
+): Promise<{ programs: Program[]; pages: { url: string; markdown: string }[] }> {
   const t = () => Date.now();
   const t0 = t();
   // Pick up to MAX_PAGES URLs, taking each program's most important page first.
@@ -51,7 +56,29 @@ export async function recheckProgramsWithPages(programs: Program[], emit: Emit):
   }
 
   emit({ type: "stage_start", stage: "recheck", label: `Re-checking ${programs.length} matched programs live on ${urls.length} official pages`, t: t0 });
-  const { pages, failed, fromFixture } = await extractPages(urls);
+  // With a Budget (and a live Tavily key), the /extract goes through withBudget: the run cap is checked first and the
+  // actual credits from Tavily's include_usage land in the ledger (estimate: 2 credits per 5 pages, advanced).
+  let read: Awaited<ReturnType<typeof extractPages>>;
+  if (budget && !offlineMode()) {
+    const r = await withBudget(budget, "extract(advanced, lane C recheck)", Math.ceil(urls.length / 5) * 2, async () => {
+      const x = await extractPages(urls);
+      // Tavily charges nothing for failed URLs: if no page came back live, record 0 instead of the estimate.
+      const bad = new Set(x.failed.map((f) => canonUrl(f.url)));
+      const liveOk = x.pages.filter((p) => !bad.has(canonUrl(p.url))).length;
+      const credits = x.credits ?? (liveOk === 0 ? 0 : undefined);
+      return { ...x, usage: credits != null ? { credits } : undefined };
+    });
+    if (!r.ok) {
+      const at = new Date().toISOString();
+      const note = r.reason === "daily_cap" ? "Daily credit limit reached; showing the indexed facts." : "Credit limit for this search reached; showing the indexed facts.";
+      emit({ type: "stage_done", stage: "recheck", label: "Live re-check skipped: credit limit", count: 0, ms: t() - t0, t: t() });
+      return { programs: programs.map((p) => ({ ...p, recheck: { at, result: "failed" as const, note } })), pages: [] };
+    }
+    read = r.value;
+  } else {
+    read = await extractPages(urls);
+  }
+  const { pages, failed, fromFixture } = read;
   const failedSet = new Set(failed.map((f) => canonUrl(f.url)));
   const livePages = fromFixture ? pages : pages.filter((p) => !failedSet.has(canonUrl(p.url)));
   for (const u of urls) emit({ type: "url", stage: "recheck", url: u, ok: !failedSet.has(canonUrl(u)), t: t() });
