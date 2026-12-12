@@ -2,7 +2,7 @@
   "id": "carb",
   "domain": "ww2.arb.ca.gov",
   "root": "https://ww2.arb.ca.gov",
-  "mapped_at": "2026-12-12T19:43:39.681Z",
+  "mapped_at": "2026-12-12T20:16:44.414Z",
   "credits": 2,
   "mapped": 20,
   "limit": 20,
@@ -13,7 +13,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/medium-and-heavy-duty-and-road-equipment-incentives",
@@ -21,7 +21,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/community-based-funding-and-other-incentives",
@@ -29,7 +29,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/news/california-publica-evaluaciones-preliminares-sobre-el-riesgo-de-cancer-para-dos-sustancias",
@@ -37,7 +37,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/applications/public-comments",
@@ -45,7 +45,7 @@
         "contractor"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/news/after-cutting-cancer-risk-60-carb-adopts-new-plan-tackle-emerging-air-toxics",
@@ -53,7 +53,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/our-work/programs",
@@ -61,7 +61,7 @@
         "program"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/news/california-cuts-climate-emissions-again-2024-economy-keeps-growing",
@@ -69,7 +69,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/news/carb-reaches-193507-settlement-tjx-companies-inc-violating-toxic-formaldehyde-emissions-rule",
@@ -77,7 +77,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/news/carb-passes-new-amendments-phase-out-toxic-hexavalent-chromium",
@@ -85,7 +85,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/applications/truck-and-bus-regulation-check-compliance-status",
@@ -93,7 +93,7 @@
         "contractor"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/news/california-and-quebec-release-summary-results-48th-joint-cap-and-trade-allowance-auction",
@@ -101,7 +101,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/news/california-and-quebec-release-summary-results-49th-joint-cap-and-invest-allowance-auction",
@@ -109,7 +109,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
-      "last_seen": "2026-12-12T19:43:39.681Z"
+      "last_seen": "2026-12-12T20:16:44.414Z"
     },
     {
       "url": "https://ww2.arb.ca.gov/our-work/topics/incentives",
@@ -166,6 +166,62 @@
       ],
       "first_seen": "2026-12-12T19:43:39.681Z",
       "last_seen": "2026-12-12T19:43:39.681Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/emergency-backup-generators",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:44.414Z",
+      "last_seen": "2026-12-12T20:16:44.414Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/advanced-clean-trucks",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:44.414Z",
+      "last_seen": "2026-12-12T20:16:44.414Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/carl-moyer-program-state-reserve",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:44.414Z",
+      "last_seen": "2026-12-12T20:16:44.414Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/resources/documents/annual-performance-goals-enhanced-fleet-modernization-program-and-clean-cars-4",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:44.414Z",
+      "last_seen": "2026-12-12T20:16:44.414Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/truck-loan-assistance-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:44.414Z",
+      "last_seen": "2026-12-12T20:16:44.414Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/portable-equipment-registration-program-perp",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:44.414Z",
+      "last_seen": "2026-12-12T20:16:44.414Z"
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/our-work/programs/use-road-diesel-fueled-fleets-regulation",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:16:44.414Z",
+      "last_seen": "2026-12-12T20:16:44.414Z"
     }
   ]
 }

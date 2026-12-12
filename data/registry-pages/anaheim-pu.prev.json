@@ -1,0 +1,36 @@
+{
+  "id": "anaheim-pu",
+  "domain": "anaheim.net",
+  "root": "https://www.anaheim.net",
+  "mapped_at": "2026-12-12T19:44:23.057Z",
+  "credits": 0,
+  "mapped": 0,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:23.057Z",
+      "last_seen": "2026-12-12T19:44:23.057Z"
+    },
+    {
+      "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+      "kinds": [
+        "program",
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:23.057Z",
+      "last_seen": "2026-12-12T19:44:23.057Z"
+    },
+    {
+      "url": "https://www.anaheim.net/DocumentCenter/View/70621/Home-Incentives-Program-Application",
+      "kinds": [
+        "contractor"
+      ],
+      "first_seen": "2026-12-12T19:44:23.057Z",
+      "last_seen": "2026-12-12T19:44:23.057Z"
+    }
+  ]
+}

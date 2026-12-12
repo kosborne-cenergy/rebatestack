@@ -1,0 +1,171 @@
+{
+  "id": "usda-reap",
+  "domain": "rd.usda.gov",
+  "root": "https://rd.usda.gov",
+  "mapped_at": "2026-12-12T19:43:41.561Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://rd.usda.gov/newsroom/stakeholder-announcements",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/federal-funding-opportunities",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/news-releases",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/programs-services/energy-programs/biorefinery-renewable-chemical-and-biobased-product-manufacturing-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-grants",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/made-usa-versatile-tile-manufacturer-receives-support-usda",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/re-building-wastewater-treatment-facility-rural-montana",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/northwest-illinois-cooperative-drives-stronger-connections-stronger-communities-0",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/news-release/usda-rural-development-invests-new-wheeler-county-facility-foster-education-community-work-oregon",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/news-release/oregon-fertilizer-plant-gets-boost-usda",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/cheesemaking-distilling-spirits-usda-loan-helps-minnesota-creamery-venture-new-industry",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/news-release/usda-invests-693636-increase-educational-opportunities-lasara-texas",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/infrastructure-safer-tomorrow-how-rural-development-supporting-maine-towns-solon-and-belgrade",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/news-release/usda-invests-3-million-wisconsin-rapids-health-facility",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/ohio-feed-mill-modernizes-usda-lending-partnership",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/connecting-communities-strengthening-futures-madison-county-launches-usda-reconnect-fiber-network",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/success-stories/transforming-lives-quality-healthcare-services-rural-alabama",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/newsroom/news-release/usda-rural-development-tennessee-announces-nearly-450000-invested-local-meat-processer",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    },
+    {
+      "url": "https://rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:43:41.561Z",
+      "last_seen": "2026-12-12T19:43:41.561Z"
+    }
+  ]
+}

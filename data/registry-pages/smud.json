@@ -2,9 +2,9 @@
   "id": "smud",
   "domain": "smud.org",
   "root": "https://www.smud.org",
-  "mapped_at": "2026-12-12T19:44:47.347Z",
-  "credits": 2,
-  "mapped": 20,
+  "mapped_at": "2026-12-12T20:17:34.885Z",
+  "credits": 0,
+  "mapped": 0,
   "limit": 20,
   "pages": [
     {
@@ -120,23 +120,7 @@
       "last_seen": "2026-12-12T19:44:47.347Z"
     },
     {
-      "url": "https://www.smud.org/hm/Corporate/About-us/News-and-Media",
-      "kinds": [
-        "announcement"
-      ],
-      "first_seen": "2026-12-12T19:44:47.347Z",
-      "last_seen": "2026-12-12T19:44:47.347Z"
-    },
-    {
       "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2023",
-      "kinds": [
-        "announcement"
-      ],
-      "first_seen": "2026-12-12T19:44:47.347Z",
-      "last_seen": "2026-12-12T19:44:47.347Z"
-    },
-    {
-      "url": "https://www.smud.org/ir/Corporate/About-us/News-and-Media",
       "kinds": [
         "announcement"
       ],
@@ -166,6 +150,47 @@
       ],
       "first_seen": "2026-12-12T19:44:47.347Z",
       "last_seen": "2026-12-12T19:44:47.347Z"
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:34.885Z",
+      "last_seen": "2026-12-12T20:17:34.885Z"
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Go-Electric/Residential-Go-Electric",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:34.885Z",
+      "last_seen": "2026-12-12T20:17:34.885Z"
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:34.885Z",
+      "last_seen": "2026-12-12T20:17:34.885Z"
+    },
+    {
+      "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:34.885Z",
+      "last_seen": "2026-12-12T20:17:34.885Z"
+    },
+    {
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T20:17:34.885Z",
+      "last_seen": "2026-12-12T20:17:34.885Z"
     }
   ]
 }

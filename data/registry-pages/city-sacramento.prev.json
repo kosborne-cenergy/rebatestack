@@ -1,0 +1,171 @@
+{
+  "id": "city-sacramento",
+  "domain": "cityofsacramento.gov",
+  "root": "https://cityofsacramento.gov",
+  "mapped_at": "2026-12-12T19:44:33.071Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability.html",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/police/police-news.html",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/police/police-news",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/city-government/news-media-contacts.html",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/city-government/news-media-contacts",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/mobility--parking--and-curb-management.html",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-7/District7-News-And-Events.html",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/mobility--parking--and-curb-management",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/transportation-planning",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate.html",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/transportation-planning.html",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/police/police-news/national-night-out.html",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/police/police-news/public-information-office",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/police/police-news/police-and-public-safety-alerts",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/police/police-news/national-night-out",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/finance/procurement/sustainability-options",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/finance/procurement/sustainability-options.html",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    },
+    {
+      "url": "https://www.cityofsacramento.gov/mayor-council/district-7/District7-News-And-Events",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:33.071Z",
+      "last_seen": "2026-12-12T19:44:33.071Z"
+    }
+  ]
+}

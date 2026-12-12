@@ -1,10 +1,19 @@
 {
   "id": "sacmetro-aqmd",
   "domain": "airquality.org",
-  "root": "https://airquality.org",
-  "mapped_at": "2026-12-12T19:44:45.417Z",
+  "root": "https://www.airquality.org",
+  "mapped_at": "2026-12-12T20:17:39.760Z",
   "credits": 0,
   "mapped": 0,
   "limit": 20,
-  "pages": []
+  "pages": [
+    {
+      "url": "https://www.airquality.org/residents/incentive-programs",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T20:17:39.760Z",
+      "last_seen": "2026-12-12T20:17:39.760Z"
+    }
+  ]
 }

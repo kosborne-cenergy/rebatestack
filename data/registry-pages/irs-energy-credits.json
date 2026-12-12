@@ -2,7 +2,7 @@
   "id": "irs-energy-credits",
   "domain": "irs.gov",
   "root": "https://www.irs.gov",
-  "mapped_at": "2026-12-12T19:43:36.851Z",
+  "mapped_at": "2026-12-12T20:16:40.550Z",
   "credits": 0,
   "mapped": 1,
   "limit": 20,
@@ -14,7 +14,7 @@
         "announcement"
       ],
       "first_seen": "2026-12-12T19:43:36.851Z",
-      "last_seen": "2026-12-12T19:43:36.851Z"
+      "last_seen": "2026-12-12T20:16:40.550Z"
     },
     {
       "url": "https://www.irs.gov/payments/online-payment-agreement-application",
@@ -22,7 +22,7 @@
         "contractor"
       ],
       "first_seen": "2026-12-12T19:43:36.851Z",
-      "last_seen": "2026-12-12T19:43:36.851Z"
+      "last_seen": "2026-12-12T20:16:40.550Z"
     }
   ]
 }

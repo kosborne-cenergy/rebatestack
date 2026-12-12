@@ -1,0 +1,172 @@
+{
+  "id": "city-irvine",
+  "domain": "cityofirvine.org",
+  "root": "https://cityofirvine.org",
+  "mapped_at": "2026-12-12T19:44:13.506Z",
+  "credits": 2,
+  "mapped": 20,
+  "limit": 20,
+  "pages": [
+    {
+      "url": "https://cityofirvine.org/sustainability",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/news-media",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/public-works-sustainability-department/how-can-we-help",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/single-use-plastic-reduction",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability/green-business-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/past-workshops",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/landscaping",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/stormwater-quality-resources",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability/rebates-residents",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/news-media/press-release",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability/events",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/news-media/all",
+      "kinds": [
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability/rebates-incentives",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/additional-links",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/business-organics-food-waste-recycling-program",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability/news-legislative-updates",
+      "kinds": [
+        "program",
+        "announcement"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/hauler-information",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/community-development/sustainability-commission",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/environmental-programs/climate-action-adaptation-plan",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    },
+    {
+      "url": "https://cityofirvine.org/sustainability-division/drinking-water-quality",
+      "kinds": [
+        "program"
+      ],
+      "first_seen": "2026-12-12T19:44:13.506Z",
+      "last_seen": "2026-12-12T19:44:13.506Z"
+    }
+  ]
+}
