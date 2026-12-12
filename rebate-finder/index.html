@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>California rebate finder</title>
-<meta name="claude:search" content="A California home rebate finder with application tracking. Homeowners, renters and landlords enter an address, pick an upgrade and see which utility, retailer and state rebates apply, who runs them and whether money remains; they then track each application through review and see when more information is requested. A contractor portal for program-certified installers lists every job by stage on phone, tablet or desktop. Warm sunset-orange header, cream and peach cards, rounded friendly lettering, a status timeline, like an incentive finder plus a claims tracker.">
+<meta name="claude:search" content="A California home rebate finder with application tracking. Homeowners, renters and landlords enter an address, pick an upgrade and see which utility, retailer and state rebates apply, who runs them and whether money remains; they then track each application through review and see when more information is requested, with a status legend and a step-by-step path to approval for any application with a problem. A contractor portal for program-certified installers lists every job by stage on phone, tablet or desktop. Warm sunset-orange header, cream and peach cards, rounded friendly lettering, a status timeline, like an incentive finder plus a claims tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -73,7 +73,7 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:600;margin-bottom:6px}
 .check,.draft{background:var(--warnbg);color:var(--warn);border-color:transparent}
 .closed,.info{background:var(--badbg);color:var(--bad);border-color:transparent}
 .submitted,.review,.resubmitted{background:var(--infobg);color:var(--info);border-color:transparent}
-.abandoned{background:var(--panel);color:var(--soft)}
+.abandoned{background:light-dark(#ece9e6,#2f2c2a);color:light-dark(#5f5a55,#bdb7b1);border-color:transparent}
 .card p{margin:0}
 .amt{font-family:Nunito,sans-serif;font-size:19px;font-weight:600}
 .how{font-size:15px;display:flex;gap:8px;align-items:center}
@@ -122,6 +122,20 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
 .back{display:none}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .toolbar input{flex:1 1 200px;width:auto}
+.legend{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:6px 18px 14px}
+.legend ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px 18px}
+.legend li{display:grid;gap:2px;font-size:15px}
+.legend li span:last-child{color:var(--soft)}
+.path{background:var(--okbg);border-radius:14px;padding:12px 14px}
+.path b{color:var(--ok);display:block;margin-bottom:6px}
+.path ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.path li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;font-size:15px;position:relative;padding-bottom:10px}
+.path li:not(:last-child)::after{content:"";position:absolute;left:13px;top:26px;bottom:0;border-left:2px dashed var(--ok);opacity:.5}
+.path i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;border:2px solid var(--ok);color:var(--ok);background:var(--card)}
+.path li.now i{background:var(--bad);border-color:var(--bad);color:#fff}
+.path li.end i{background:var(--ok);color:#fff}
+.path li.now{font-weight:700}
+.path small{display:block;color:var(--soft);font-size:13px;font-weight:600}
 footer.band{background:var(--panel);font-size:14px;color:var(--soft)}
 footer p{margin:0 0 8px;max-width:70em}
 @media(max-width:900px){.cd{grid-template-columns:minmax(0,1fr)}.cd.sel .jobs{display:none}.cd:not(.sel) .pane{display:none}.back{display:inline-flex;align-items:center;justify-self:start}.pane{position:static}}
@@ -339,6 +353,27 @@ function waitingOn(a,forPro){
  if(a.stage==="approved"||a.stage==="abandoned")return "Nobody, it's closed";
  return adminOf(a)}
 
+
+/* ---------- Legend and path to green ---------- */
+const LEGEND=[["draft","Contractor is filling in the paperwork with you. Nothing has been sent yet."],["submitted","Sent to the program administrator and waiting in line."],["review","The administrator is checking documents and eligibility."],["info","Something is missing or wrong. Someone has to act before it can move."],["resubmitted","Fixed and sent back. It goes into review again."],["approved","Approved. The rebate is paid to you or taken off your invoice."],["abandoned","Closed without approval. You can usually start a new one."]];
+const legend=()=>`<details class="legend"${matchMedia("(min-width:700px)").matches?" open":""}><summary>What the statuses mean</summary><ul>${LEGEND.map(([k,t])=>`<li><span><span class="tag ${k}">${esc(STAGE[k])}</span></span><span>${esc(t)}</span></li>`).join("")}</ul></details>`;
+function pathGreen(a,forPro){
+ const you=forPro?"Customer":"You",pro=forPro?"You":"Your contractor",ad=adminOf(a);
+ const missing=a.docs.filter(d=>!d[1]).map(d=>d[0]);
+ let st=[];
+ if(a.stage==="info"&&a.need){
+  if(a.need.who==="applicant")st=[[you,"Send it: "+a.need.text,"now"],[pro,"Add it to the file and resubmit"],[ad,"Reviews the corrected application"]];
+  else st=[[pro,"Fix it: "+a.need.text,"now"],[pro,"Resubmit with a note on what changed"],[ad,"Reviews the corrected application"]];
+ }else if(a.stage==="draft"){
+  st=missing.length?[[pro,"Add the missing documents: "+missing.join(", "),"now"],[pro,`Submit to ${ad}`]]:[[pro,`Submit to ${ad}`,"now"]];
+  st.push([ad,"Reviews the application"]);
+ }else if(a.stage==="abandoned"){
+  const why=[...a.hist].reverse().find(h=>h.note);
+  st=[[forPro?"You":"You and your contractor","Fix what closed it"+(why?": "+why.note:""),"now"],[pro,"Check the program still has funding, then start a new application"],[pro,"Upload complete documents before submitting"+(missing.length?" (missing last time: "+missing.join(", ")+")":"")],[ad,"Reviews the new application"]];
+ }else return "";
+ st.push(["",a.stage==="abandoned"?"Approved on the new application":"Approved","end"]);
+ return `<div class="path"><b>Path to approval</b><ol>${st.map(([w,t,c],i)=>`<li class="${c||""}"><i>${c==="end"?"✓":i+1}</i><span>${w?`<small>${esc(w)}${c==="now"?" · next step":""}</small>`:""}${esc(t)}</span></li>`).join("")}</ol></div>`;
+}
 /* ---------- Applicant view ---------- */
 function renderApps(){
  const mine=apps.filter(a=>a.cust===ME);
@@ -346,7 +381,7 @@ function renderApps(){
  $("appSum").innerHTML=act.length?`<span class="tag info" style="font-size:15px">${act.length} need${act.length>1?"":"s"} something from you or your contractor</span>`:"";
  const order=a=>a.stage==="info"?0:a.stage==="approved"||a.stage==="abandoned"?2:1;
  const list=mine.slice().sort((x,y)=>order(x)-order(y));
- $("out").innerHTML=list.length?`<div class="grid">${list.map(a=>{const p=prog(a.p);
+ $("out").innerHTML=legend()+(list.length?`<div class="grid">${list.map(a=>{const p=prog(a.p);
   let need="";
   if(a.stage==="info"&&a.need){
    const mineToDo=a.need.who==="applicant";
@@ -354,10 +389,10 @@ function renderApps(){
   return `<article class="card">
    <div class="tags">${tag(a)}<span class="tag">${esc(a.id)}</span></div>
    <h3>${esc(a.what)}</h3><div class="by">${esc(p.n)}${adminOf(a)!==p.n?" · "+esc(adminOf(a)):""}</div>
-   ${steps(a)}${need}
+   ${steps(a)}${need}${pathGreen(a,false)}
    <div class="kv"><div class="k"><span>Expected rebate</span><b>${esc(a.amt)}</b></div><div class="k"><span>Contractor</span><b>${esc(a.pro)}</b></div><div class="k"><span>Waiting on</span><b>${esc(waitingOn(a,false))}</b></div></div>
    <details${a.stage==="info"?" open":""}><summary>History (${a.hist.length} updates)</summary>${timeline(a,false)}</details>
-  </article>`}).join("")}</div>`:`<div class="empty">No applications yet. Find a rebate and press Start an application.</div>`;
+  </article>`}).join("")}</div>`:`<div class="empty">No applications yet. Find a rebate and press Start an application.</div>`);
 }
 
 /* ---------- Contractor view ---------- */
@@ -372,7 +407,7 @@ function renderPro(){
  const sel=jobs.find(a=>a.id===ui.sel);
  const stats=FILTERS.map(([k,n,fn])=>`<button type="button" data-filter="${k}" aria-pressed="${ui.filter===k}" class="${k==="info"?"hot":""}"><b>${jobs.filter(fn).length}</b><span>${esc(n)}</span></button>`).join("");
  $("out").innerHTML=`<div class="stats">${stats}</div>
- <div class="toolbar"><input type="text" id="q" placeholder="Search customer, address or job number" value="${esc(ui.q)}" aria-label="Search jobs"></div>
+ ${legend()}<div class="toolbar"><input type="text" id="q" placeholder="Search customer, address or job number" value="${esc(ui.q)}" aria-label="Search jobs"></div>
  <div class="cd${sel?" sel":""}">
   <div class="jobs">${list.length?list.map(a=>`<button type="button" class="job" data-sel="${esc(a.id)}" aria-current="${a.id===ui.sel}"><span class="r"><b>${esc(a.cust===ME?"Sample homeowner":a.cust)}</b>${tag(a)}</span><small>${esc(a.what)}</small><small>${esc(adminOf(a))} · ${esc(a.id)} · updated ${esc(fmt(a.hist[a.hist.length-1].d))}</small></button>`).join(""):`<div class="empty">No jobs match.</div>`}</div>
   <div class="pane">${sel?detail(sel):`<p class="sub" style="margin:0">Pick a job to see its documents, history and next step.</p>`}</div>
@@ -391,6 +426,7 @@ function detail(a){
   <h2 style="font-size:26px;margin:0">${esc(a.what)}</h2>
   ${steps(a)}
   ${a.stage==="info"&&a.need?`<div class="need"><b>More info requested${a.need.due?`, due ${esc(fmt(a.need.due))}`:""}</b><p>${esc(a.need.text)}</p><p>${a.need.who==="applicant"?"Waiting on the customer to send it to you.":"You need to fix this and resubmit."}</p></div>`:""}
+  ${pathGreen(a,true)}
   <div class="kv"><div class="k"><span>Customer</span><b>${esc(a.cust===ME?"Sample homeowner":a.cust)}</b></div><div class="k"><span>Address</span><b>${esc(a.addr)}</b></div><div class="k"><span>Program</span><b>${esc(p.n)}</b></div><div class="k"><span>Expected rebate</span><b>${esc(a.amt)}</b></div><div class="k"><span>Waiting on</span><b>${esc(waitingOn(a,true))}</b></div></div>
   <div><h3 style="font-size:18px;margin-bottom:6px">Documents ${missing?`<span class="tag check">${missing} missing</span>`:`<span class="tag open">Complete</span>`}</h3>
    <ul class="docs">${a.docs.map((d,i)=>`<li><label><input type="checkbox" data-doc="${i}" ${d[1]?"checked":""} ${open?"":"disabled"}>${esc(d[0])}</label></li>`).join("")}</ul></div>
