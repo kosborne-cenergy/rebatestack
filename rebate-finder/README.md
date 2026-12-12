@@ -17,9 +17,10 @@ The address lookup only knows a few sample places (City of Los Angeles, East LA 
 ## Files
 
 - `index.html`: the prototype page.
+- `PLAN.md`: the hackathon plan, including the eligibility and payout table per program.
 - `art/approval-cadence.html` and `art/approval-cadence.png`: infographic of how rebate programs approve contractors (rolling, re-certified yearly) and retailers (yearly sign-up), and why the app re-checks contractor lists weekly.
 - `california-rebate-sources.csv`: seed list of California rebate sources (program, administrator, type, territory, categories, contractor list, status, URL) used to build the program cards.
 
 ## Plan
 
-Plan doc: https://claude.ai/artifact/ANVFzBFR26THvN3red8Umm
+[PLAN.md](PLAN.md): user experience, data pipeline, architecture, demo scope, who qualifies and what each program pays, and the starter source list. Exported from the live plan doc (https://claude.ai/artifact/ANVFzBFR26THvN3red8Umm) on Dec 12, 2026.
