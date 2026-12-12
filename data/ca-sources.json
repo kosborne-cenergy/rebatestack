@@ -9,9 +9,12 @@
     "program_paths": "select_paths regexes for rebate/program pages",
     "announcement_paths": "select_paths regexes for news/press/program-update pages (the 'what is new' watch)",
     "seed_urls": "known starting pages, filled in on Build Day",
-    "verified": "false until confirmed live",
+    "verified": "true only when an official program page with incentive content was read live (Tavily /extract) and saved; see verified_evidence",
     "contractor_paths": "select_paths regexes for approved/participating contractor finders, contractor enrollment + training pages, and how-to-apply / application portal pages",
-    "name": "display name (jurisdiction strip, trace rail)"
+    "name": "display name (jurisdiction strip, trace rail)",
+    "verified_at": "YYYY-MM-DD of that read",
+    "verified_evidence": "up to 3 official pages that proved it, each with the fixture file holding its text",
+    "verified_note": "what was checked and why a source is NOT verified yet"
   },
   "sources": [
     {
@@ -40,7 +43,7 @@
       "seed_urls": [
         "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -48,6 +51,21 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+          "saved_in": "fixtures/92618/pages.json"
+        },
+        {
+          "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+          "saved_in": "fixtures/95814/pages.json"
+        }
       ]
     },
     {
@@ -177,7 +195,7 @@
         "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
         "https://www.energy.ca.gov/solicitations/2026-10/rfp-26-501-homes-pay-performance-statewide-implementer"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -185,6 +203,21 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://www.energy.ca.gov/solicitations/2026-10/rfp-26-501-homes-pay-performance-statewide-implementer",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://www.energy.ca.gov/programs-and-topics/programs/inflation-reduction-act-residential-energy-rebate-programs-california",
+          "saved_in": "fixtures/92618/pages.json"
+        }
       ]
     },
     {
@@ -212,7 +245,7 @@
         "https://techcleanca.com/heat-pump-data/budget-report/",
         "https://techcleanca.com/incentives/sanfernandovalley/"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -220,6 +253,21 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://techcleanca.com/incentives/heehrarebates/",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://techcleanca.com/incentives/",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://techcleanca.com/incentives/sanfernandovalley/",
+          "saved_in": "fixtures/92805/pages.json"
+        }
       ]
     },
     {
@@ -599,7 +647,8 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
-      ]
+      ],
+      "verified_note": "2026-12-12: cityofirvine.org/sustainability is live, but its Rebates & Incentives link redirects to the same page, which lists no city-run homeowner rebate (only an SCE contractor training). Cool Irvine Program page not yet checked."
     },
     {
       "id": "city-anaheim",
@@ -764,7 +813,7 @@
         "https://www.sce.com/factsheet/ConsolidatedHeatPumpPrograms",
         "https://www.sce.com/save-money/income-qualified-programs/energy-savings-assistance-program"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -772,6 +821,13 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.sce.com/factsheet/ConsolidatedHeatPumpPrograms",
+          "saved_in": "fixtures/92618/pages.json"
+        }
       ]
     },
     {
@@ -833,7 +889,7 @@
       "seed_urls": [
         "https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -841,6 +897,17 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://www.socalgas.com/sites/default/files/2026-03/SCG-HEER-Application.pdf.pdf",
+          "saved_in": "fixtures/92618/pages.json"
+        }
       ]
     },
     {
@@ -907,7 +974,7 @@
         "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency",
         "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -915,6 +982,21 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+          "saved_in": "fixtures/95814/pages.json"
+        },
+        {
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Go-Electric/Residential-Go-Electric",
+          "saved_in": "fixtures/95814/pages.json"
+        },
+        {
+          "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
+          "saved_in": "fixtures/95814/pages.json"
+        }
       ]
     },
     {
@@ -944,7 +1026,7 @@
         "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
         "https://www.anaheim.net/DocumentCenter/View/70621/Home-Incentives-Program-Application"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -952,6 +1034,17 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+          "saved_in": "fixtures/92805/pages.json"
+        }
       ]
     },
     {
@@ -989,7 +1082,7 @@
         "https://www.aqmd.gov/go-zero/go-zero-training",
         "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -997,6 +1090,21 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/oct-nov-dec-2026/popular-go-zero-incentive-program-expanded-with--60-million-in-new-funding",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://www.aqmd.gov/go-zero",
+          "saved_in": "fixtures/92805/pages.json"
+        },
+        {
+          "url": "https://www.aqmd.gov/home/go-zero-faqs",
+          "saved_in": "fixtures/92805/pages.json"
+        }
       ]
     },
     {
@@ -1104,7 +1212,7 @@
       "seed_urls": [
         "https://www.airquality.org/residents/incentive-programs"
       ],
-      "verified": false,
+      "verified": true,
       "contractor_paths": [
         "/.*contractor.*",
         "/.*find-a-.*",
@@ -1112,6 +1220,13 @@
         "/.*how-to-apply.*",
         "/.*application.*",
         "/.*enroll.*"
+      ],
+      "verified_at": "2026-12-12",
+      "verified_evidence": [
+        {
+          "url": "https://www.airquality.org/residents/incentive-programs",
+          "saved_in": "fixtures/95814/pages.json"
+        }
       ]
     }
   ],
