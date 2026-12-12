@@ -14,6 +14,26 @@ Read the [PRD](PRD.md) first. **Scope: California ZIPs only (proof of concept).*
 
 Next.js App Router + TypeScript, one repo, deploy to Vercel (or localhost for the demo). The server-only API route streams SSE events. No database.
 
+## PRD is frozen at v1.3. Build to this cutline.
+
+**Tier 1 — must work end to end by 2:30**
+- Irvine (92618) and Anaheim (92805), heat pump, property owner: runs live in `hybrid` mode.
+- Trace rail streams both live Tavily calls: the restricted announcement `/search` and the `/extract` re-check.
+- Cited cards: Open · Excluded / conflict · Closed (HEEHRA, federal §25C), each with contractor rule + finder link + who files.
+- Live / cached switch works with Wi-Fi off.
+
+**Tier 2 — only after Tier 1 is green**
+- Third demo ZIP (SMUD or Bay Area).
+- AI answer sheet for one program (GO ZERO single-family).
+- Funds-left meter.
+- Verifying sources beyond the core 6–8.
+
+**Hard rules**
+- Only Lane A edits `lib/types.ts`. Need a field? Ask in the Lane A issue.
+- Lane E builds against `fixtures/sample-report.json` until the 1:45 integration.
+- Push small and often: every working step gets a PR, so `main` never drifts more than an hour from what's on your laptop.
+- The last 45 minutes belong to the demo recording. No feature work.
+
 ## Lanes
 
 | Lane | Owner | Builds | Owns these files | PRD steps |
