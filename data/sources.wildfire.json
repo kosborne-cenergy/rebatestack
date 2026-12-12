@@ -1,0 +1,115 @@
+{
+  "note": "Proposed registry sources for wildfire home-hardening programs (lane C, 2026-12-12). NOT merged into data/ca-sources.json. covers.counties lists ONLY counties where a program on the source's pages is live or was live; covers_evidence quotes the official page that names them.",
+  "sources": [
+    {
+      "id": "cwmp",
+      "name": "California Wildfire Mitigation Program (Cal OES + CAL FIRE)",
+      "layer": "state",
+      "domain": "caloes.ca.gov",
+      "covers": {
+        "counties": [
+          "Lake",
+          "Shasta",
+          "Siskiyou",
+          "El Dorado",
+          "Tuolumne"
+        ]
+      },
+      "goals": [
+        "smb_efficiency"
+      ],
+      "program_paths": [
+        "/office-of-the-director/operations/recovery-directorate/hazard-mitigation/california-wildfire-mitigation-program/.*",
+        "/wp-content/uploads/CWMP/.*"
+      ],
+      "announcement_paths": [
+        "/wp-content/uploads/CWMP/.*Status-Report.*"
+      ],
+      "contractor_paths": [],
+      "seed_urls": [
+        "https://www.caloes.ca.gov/office-of-the-director/operations/recovery-directorate/hazard-mitigation/california-wildfire-mitigation-program/cwmp-about-page",
+        "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf"
+      ],
+      "verified": false,
+      "role": "State-run pilot; only in designated project areas inside the listed counties. San Diego County's project areas are under source sdcounty-fire-cwmp. Riverside County is named as 'program development underway' and is not covered until a live program is read.",
+      "covers_evidence": [
+        {
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "The CWMPA has established local FEMA HMGP programs in San Diego, Shasta, Lake, Tuolumne, and El Dorado Counties, with program development underway in Siskiyou and Riverside Counties."
+        },
+        {
+          "url": "https://www.caloes.ca.gov/wp-content/uploads/CWMP/CWMP-Monthly-Status-Report-July-2026.pdf",
+          "quote": "The Siskiyou County project in West Mount Shasta is a State-only funded project that focuses primarily on defensible space and Zone 0."
+        }
+      ]
+    },
+    {
+      "id": "sdcounty-fire-cwmp",
+      "name": "County of San Diego Fire — CWMP home hardening pilot",
+      "layer": "county",
+      "domain": "sandiegocounty.gov",
+      "covers": {
+        "counties": [
+          "San Diego"
+        ]
+      },
+      "goals": [
+        "smb_efficiency"
+      ],
+      "program_paths": [
+        "/service/get-help-protecting-your-home-from-wildfire.*",
+        "/content/sdc/sdcfa/crr-main-menu/.*"
+      ],
+      "announcement_paths": [],
+      "contractor_paths": [],
+      "seed_urls": [
+        "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire"
+      ],
+      "verified": false,
+      "role": "County-run CWMP pilot; only in the Dulzura, Campo and Potrero project areas — confirm your address.",
+      "covers_evidence": [
+        {
+          "url": "https://www.sandiegocounty.gov/service/get-help-protecting-your-home-from-wildfire",
+          "quote": "The state chose three San Diego County communities for the pilot."
+        }
+      ]
+    },
+    {
+      "id": "fsc-san-diego",
+      "name": "Fire Safe Council of San Diego County",
+      "layer": "program_administrator",
+      "domain": "firesafesdcounty.org",
+      "covers": {
+        "counties": [
+          "San Diego"
+        ]
+      },
+      "goals": [
+        "smb_efficiency"
+      ],
+      "program_paths": [
+        "/dsap.*",
+        "/compliance.*",
+        "/hap.*"
+      ],
+      "announcement_paths": [],
+      "contractor_paths": [],
+      "seed_urls": [
+        "https://firesafesdcounty.org/dsap",
+        "https://firesafesdcounty.org/compliance/"
+      ],
+      "verified": false,
+      "role": "Nonprofit; programs funded by SDG&E. DSAP only in the council's south-county priority area (not Fallbrook); Compliance Assistance countywide.",
+      "covers_evidence": [
+        {
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "This program is offered by the Fire Safe Council of San Diego County in partnership with the Resource Conservation District of Greater San Diego County."
+        },
+        {
+          "url": "https://firesafesdcounty.org/dsap",
+          "quote": "which may be able to help you even if you live in a part of San Diego County not within our 2026 DSAP service area."
+        }
+      ]
+    }
+  ]
+}
