@@ -10,7 +10,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "acceptance": "tsx scripts/acceptance.ts",
-    "check-links": "tsx scripts/check-links.ts"
+    "check-links": "tsx scripts/check-links.ts",
+    "ui-smoke": "tsx scripts/ui-smoke.ts"
   },
   "dependencies": {
     "next": "16.5.1",
@@ -22,6 +23,7 @@
     "server-only": "latest"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
