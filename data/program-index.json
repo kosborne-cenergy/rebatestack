@@ -3,82 +3,6 @@
   "sources": 4,
   "programs": [
     {
-      "program_id": "apu-heat-pump-mini-split",
-      "name": "Heat Pump Ductless Mini Split Rebate",
-      "agency": "Anaheim Public Utilities",
-      "level": "utility",
-      "goal": "heat_pump",
-      "amount": {
-        "type": "per_unit",
-        "value": 200,
-        "unit": "ton"
-      },
-      "eligibility": {
-        "applicant": [
-          "property_owner"
-        ],
-        "property_type": [
-          "single_family",
-          "multifamily"
-        ],
-        "income_qualified_only": false
-      },
-      "status": "open",
-      "status_as_of": null,
-      "deadline": null,
-      "requires_preapproval": false,
-      "contractor": {
-        "required": "unknown"
-      },
-      "funding": {
-        "published": false
-      },
-      "application": {
-        "who_submits": "customer",
-        "portal_url": "https://apu.conservationrebates.com/",
-        "documents": [
-          "original paid sales receipt or invoice with brand name, model number, purchase price and date"
-        ],
-        "window": "within 1 year of purchase"
-      },
-      "cannot_combine_with": [],
-      "evidence": [
-        {
-          "field": "amount",
-          "quote": "$200 per Ton",
-          "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
-          "verified": true
-        },
-        {
-          "field": "status",
-          "quote": "The incentive offer is on a first-come, first-serve basis and is effective until funding is expended or the program is discontinued by Anaheim Public Utilities.",
-          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
-          "verified": true
-        },
-        {
-          "field": "eligibility",
-          "quote": "A residential dwelling is defined a single family home, condominium, apartment, or mobile home permanently located within APU service area.",
-          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
-          "verified": true
-        },
-        {
-          "field": "application",
-          "quote": "Apply online by clicking the link and creating an account.",
-          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
-          "verified": true
-        },
-        {
-          "field": "application",
-          "quote": "Applicant must submit application within 1 year of purchase of the product.",
-          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
-          "verified": true
-        }
-      ],
-      "notes": "Must be a replacement system with minimum 14.3 SEER2 or 15+ SEER; limit of one application per measure type per service address every 5 years; residential use only, no new construction.",
-      "indexed_at": "2026-12-12T20:19:51.922Z",
-      "source_id": "anaheim-pu"
-    },
-    {
       "program_id": "apu-heat-pump-hvac",
       "name": "Heat Pump HVAC Rebate",
       "agency": "Anaheim Public Utilities",
@@ -117,7 +41,9 @@
         ],
         "window": "within 1 year of purchase"
       },
-      "cannot_combine_with": [],
+      "cannot_combine_with": [
+        "apu-heat-pump-mini-split"
+      ],
       "evidence": [
         {
           "field": "amount",
@@ -155,15 +81,93 @@
       "source_id": "anaheim-pu"
     },
     {
+      "program_id": "apu-heat-pump-mini-split",
+      "name": "Heat Pump Ductless Mini Split Rebate",
+      "agency": "Anaheim Public Utilities",
+      "level": "utility",
+      "goal": "heat_pump",
+      "amount": {
+        "type": "per_unit",
+        "value": 200,
+        "unit": "ton"
+      },
+      "eligibility": {
+        "applicant": [
+          "property_owner"
+        ],
+        "property_type": [
+          "single_family",
+          "multifamily"
+        ],
+        "income_qualified_only": false
+      },
+      "status": "open",
+      "status_as_of": null,
+      "deadline": null,
+      "requires_preapproval": false,
+      "contractor": {
+        "required": "unknown"
+      },
+      "funding": {
+        "published": false
+      },
+      "application": {
+        "who_submits": "customer",
+        "portal_url": "https://apu.conservationrebates.com/",
+        "documents": [
+          "original paid sales receipt or invoice with brand name, model number, purchase price and date"
+        ],
+        "window": "within 1 year of purchase"
+      },
+      "cannot_combine_with": [
+        "apu-heat-pump-hvac"
+      ],
+      "evidence": [
+        {
+          "field": "amount",
+          "quote": "$200 per Ton",
+          "url": "https://www.anaheim.net/2579/Heating-Cooling-Systems",
+          "verified": true
+        },
+        {
+          "field": "status",
+          "quote": "The incentive offer is on a first-come, first-serve basis and is effective until funding is expended or the program is discontinued by Anaheim Public Utilities.",
+          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+          "verified": true
+        },
+        {
+          "field": "eligibility",
+          "quote": "A residential dwelling is defined a single family home, condominium, apartment, or mobile home permanently located within APU service area.",
+          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Apply online by clicking the link and creating an account.",
+          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+          "verified": true
+        },
+        {
+          "field": "application",
+          "quote": "Applicant must submit application within 1 year of purchase of the product.",
+          "url": "https://www.anaheim.net/1481/Rebate-Guidelines-Application",
+          "verified": true
+        }
+      ],
+      "notes": "Must be a replacement system with minimum 14.3 SEER2 or 15+ SEER; limit of one application per measure type per service address every 5 years; residential use only, no new construction.",
+      "indexed_at": "2026-12-12T20:19:51.922Z",
+      "source_id": "anaheim-pu"
+    },
+    {
       "program_id": "aqmd-go-zero-single-family",
       "name": "GO ZERO Single Family Rebate",
       "agency": "South Coast AQMD",
       "level": "air_district",
       "goal": "heat_pump",
       "amount": {
-        "type": "per_unit",
-        "value": 500,
-        "unit": "heat pump"
+        "type": "fixed",
+        "value": 1000,
+        "unit": "heat pump, 3+ tons (general, not overburdened communities)"
       },
       "eligibility": {
         "applicant": [
@@ -198,12 +202,6 @@
       "cannot_combine_with": [],
       "evidence": [
         {
-          "field": "amount",
-          "quote": "$500 per heat pump under 3 tons, including mini-split and window units, for general (not overburdened communities)",
-          "url": "https://www.aqmd.gov/home/go-zero-faqs",
-          "verified": true
-        },
-        {
           "field": "application",
           "quote": "How do I designate an installer to apply and receive the rebate?",
           "url": "https://www.aqmd.gov/home/go-zero-faqs",
@@ -228,12 +226,6 @@
           "verified": true
         },
         {
-          "field": "amount",
-          "quote": "earning a rebate up to $2,000 with the GO ZERO incentive program",
-          "url": "https://gozeroprogram.com/",
-          "verified": true
-        },
-        {
           "field": "status",
           "quote": "Below you can access the rebate portal and begin the process",
           "url": "https://gozeroprogram.com/",
@@ -243,6 +235,12 @@
           "field": "application",
           "quote": "Want to authorize your installation contractor to apply for your rebate and receive the funds on your behalf?",
           "url": "https://gozeroprogram.com/",
+          "verified": true
+        },
+        {
+          "field": "amount",
+          "quote": "$1,000 per heat pump 3 tons or more for general (not overburdened communities)",
+          "url": "https://www.aqmd.gov/home/go-zero-faqs",
           "verified": true
         }
       ],
